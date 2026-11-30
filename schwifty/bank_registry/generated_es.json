@@ -3937,6 +3937,14 @@
   {
     "country_code": "ES",
     "primary": true,
+    "bic": "BBVAESMM",
+    "bank_code": "2059",
+    "name": "CAIXA D'ESTALVIS DE SABADELL",
+    "short_name": "CAIXA SABADELL"
+  },
+  {
+    "country_code": "ES",
+    "primary": true,
     "bic": "CAHMESMM",
     "bank_code": "2060",
     "name": "CAJA DE AHORROS Y SOCORROS DE SAGUNTO",
@@ -4061,6 +4069,22 @@
     "status": "merged",
     "successor_bank_code": "2104",
     "legacy_name": "CAJA GRAL.AHORROS Y PTOS.DE LA PROVINCIA DE SORIA"
+  },
+  {
+    "country_code": "ES",
+    "primary": true,
+    "bic": "BBVAESMM",
+    "bank_code": "2073",
+    "name": "CAIXA D'ESTALVIS DE TARRAGONA",
+    "short_name": "CAIXA TARRAGONA"
+  },
+  {
+    "country_code": "ES",
+    "primary": true,
+    "bic": "BBVAESMM",
+    "bank_code": "2074",
+    "name": "CAIXA D'ESTALVIS DE TERRASSA",
+    "short_name": "CAIXA TERRASSA"
   },
   {
     "country_code": "ES",
@@ -4777,6 +4801,16 @@
     "country_code": "ES",
     "primary": true,
     "bic": "CAIXESBB",
+    "bank_code": "2030",
+    "name": "CAIXA D'ESTALVIS DE GIRONA",
+    "short_name": "CAIXAGIRONA",
+    "status": "merged",
+    "successor_bank_code": "2100"
+  },
+  {
+    "country_code": "ES",
+    "primary": true,
+    "bic": "CAIXESBB",
     "bank_code": "2032",
     "name": "CAJA DE AHORRO PROVINCIAL DE GUADALAJARA",
     "short_name": "C. GUADALAJARA",
@@ -4836,6 +4870,24 @@
   {
     "country_code": "ES",
     "primary": true,
+    "bic": "BBVAESMM",
+    "bank_code": "2040",
+    "name": "CAIXA D'ESTALVIS COMARCAL DE MANLLEU",
+    "short_name": "CAIXA MANLLEU"
+  },
+  {
+    "country_code": "ES",
+    "primary": true,
+    "bic": "BBVAESMM",
+    "bank_code": "2041",
+    "name": "CAIXA D'ESTALVIS DE MANRESA",
+    "short_name": "CAIXA MANRESA",
+    "status": "merged",
+    "successor_bank_code": "2013"
+  },
+  {
+    "country_code": "ES",
+    "primary": true,
     "bic": "",
     "bank_code": "2044",
     "name": "CAJA DE AHORROS DE NOVELDA",
@@ -4876,60 +4928,6 @@
     "bic": "REVOESM2XXX",
     "name": "REVOLUT BANK UAB",
     "short_name": "REVOLUT BANK UAB"
-  },
-  {
-    "country_code": "ES",
-    "primary": true,
-    "bank_code": "2030",
-    "bic": "CAIXESBB",
-    "name": "CAIXA D'ESTALVIS DE GIRONA",
-    "short_name": "CAIXAGIRONA",
-    "status": "delisted"
-  },
-  {
-    "country_code": "ES",
-    "primary": true,
-    "bank_code": "2040",
-    "bic": "BBVAESMM",
-    "name": "CAIXA D'ESTALVIS COMARCAL DE MANLLEU",
-    "short_name": "CAIXA MANLLEU",
-    "status": "delisted"
-  },
-  {
-    "country_code": "ES",
-    "primary": true,
-    "bank_code": "2041",
-    "bic": "BBVAESMM",
-    "name": "CAIXA D'ESTALVIS DE MANRESA",
-    "short_name": "CAIXA MANRESA",
-    "status": "delisted"
-  },
-  {
-    "country_code": "ES",
-    "primary": true,
-    "bank_code": "2059",
-    "bic": "BBVAESMM",
-    "name": "CAIXA D'ESTALVIS DE SABADELL",
-    "short_name": "CAIXA SABADELL",
-    "status": "delisted"
-  },
-  {
-    "country_code": "ES",
-    "primary": true,
-    "bank_code": "2073",
-    "bic": "BBVAESMM",
-    "name": "CAIXA D'ESTALVIS DE TARRAGONA",
-    "short_name": "CAIXA TARRAGONA",
-    "status": "delisted"
-  },
-  {
-    "country_code": "ES",
-    "primary": true,
-    "bank_code": "2074",
-    "bic": "BBVAESMM",
-    "name": "CAIXA D'ESTALVIS DE TERRASSA",
-    "short_name": "CAIXA TERRASSA",
-    "status": "delisted"
   },
   {
     "country_code": "ES",
