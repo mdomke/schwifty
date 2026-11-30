@@ -108,8 +108,8 @@
     "primary": true,
     "bic": "BARCITMM",
     "bank_code": "03051",
-    "name": "BARCLAYS BANK IRELAND PUBLIC LIMITED COMPANY",
-    "short_name": "BARCLAYS BANK IRELAND PUBLIC LIMITED COMPANY"
+    "name": "BARCLAYS EUROPE SE",
+    "short_name": "BARCLAYS EUROPE SE"
   },
   {
     "country_code": "IT",
@@ -446,14 +446,6 @@
     "bank_code": "03268",
     "name": "BANCA SELLA - S.P.A.",
     "short_name": "BANCA SELLA - S.P.A."
-  },
-  {
-    "country_code": "IT",
-    "primary": true,
-    "bic": "BTERITM1",
-    "bank_code": "03269",
-    "name": "BANCA DELLA NUOVA TERRA S.P.A.",
-    "short_name": "BANCA DELLA NUOVA TERRA S.P.A."
   },
   {
     "country_code": "IT",
@@ -4596,6 +4588,17 @@
     "status": "merged",
     "successor_bank_code": "03211",
     "legacy_name": "BANCA GALILEO S.P.A."
+  },
+  {
+    "country_code": "IT",
+    "primary": true,
+    "bic": "BPSAIT31",
+    "bank_code": "03269",
+    "name": "BIBANCA S.P.A.",
+    "short_name": "BIBANCA S.P.A.",
+    "status": "merged",
+    "successor_bank_code": "05676",
+    "legacy_name": "BANCA DELLA NUOVA TERRA S.P.A."
   },
   {
     "country_code": "IT",
