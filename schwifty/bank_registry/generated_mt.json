@@ -212,8 +212,8 @@
     "primary": true,
     "bic": "MBWMMTMT",
     "bank_code": "MBWM",
-    "name": "Medirect Bank (Malta) plc",
-    "short_name": "Medirect Bank (Malta) plc"
+    "name": "MEDIRECT BANK (MALTA) PLC",
+    "short_name": "MEDIRECT BANK (MALTA) PLC"
   },
   {
     "country_code": "MT",
@@ -244,8 +244,8 @@
     "primary": true,
     "bic": "MMEBMTMT",
     "bank_code": "MMEB",
-    "name": "HSBC BANK MALTA PLC",
-    "short_name": "HSBC BANK MALTA PLC"
+    "name": "HSBC BANK MALTA",
+    "short_name": "HSBC BANK MALTA"
   },
   {
     "country_code": "MT",

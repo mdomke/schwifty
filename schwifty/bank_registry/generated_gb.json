@@ -540,8 +540,8 @@
     "primary": true,
     "bic": "AIMLGB21XXX",
     "bank_code": "AIML",
-    "name": "AXA INVESTMENT MANAGERS GS LIMITED",
-    "short_name": "AXA INVESTMENT MANAGERS GS LIMITED"
+    "name": "BNP PARIBAS ASSET MANAGEMENT DEALING SERVICES UK LIMITED",
+    "short_name": "BNP PARIBAS ASSET MANAGEMENT DEALING SERVICES UK LIMITED"
   },
   {
     "country_code": "GB",
@@ -978,14 +978,6 @@
   {
     "country_code": "GB",
     "primary": true,
-    "bic": "ANWSGB22XXX",
-    "bank_code": "ANWS",
-    "name": "ANGLIAN WATER SERVICES LIMITED",
-    "short_name": "ANGLIAN WATER SERVICES LIMITED"
-  },
-  {
-    "country_code": "GB",
-    "primary": true,
     "bic": "ANZBGB2LXXX",
     "bank_code": "ANZB",
     "name": "AUSTRALIA AND NEW ZEALAND BANKING GROUP LIMITED",
@@ -1022,14 +1014,6 @@
     "bank_code": "APAH",
     "name": "ALPHA FX LIMITED",
     "short_name": "ALPHA FX LIMITED"
-  },
-  {
-    "country_code": "GB",
-    "primary": true,
-    "bic": "APAYGB22XXX",
-    "bank_code": "APAY",
-    "name": "TRUSTUK PAYMENTS LTD",
-    "short_name": "TRUSTUK PAYMENTS LTD"
   },
   {
     "country_code": "GB",
@@ -1492,8 +1476,8 @@
     "primary": true,
     "bic": "AXAMGB21XXX",
     "bank_code": "AXAM",
-    "name": "AXA INVESTMENT MANAGERS UK LIMITED",
-    "short_name": "AXA INVESTMENT MANAGERS UK LIMITED"
+    "name": "BNP PARIBAS ASSET MANAGEMENT (UK) LIMITED",
+    "short_name": "BNP PARIBAS ASSET MANAGEMENT (UK) LIMITED"
   },
   {
     "country_code": "GB",
@@ -1508,8 +1492,8 @@
     "primary": true,
     "bic": "AXIAGB21XXX",
     "bank_code": "AXIA",
-    "name": "AXA INVESTMENT MANAGERS UK LIMITED",
-    "short_name": "AXA INVESTMENT MANAGERS UK LIMITED"
+    "name": "BNP PARIBAS ASSET MANAGEMENT (UK) LIMITED",
+    "short_name": "BNP PARIBAS ASSET MANAGEMENT (UK) LIMITED"
   },
   {
     "country_code": "GB",
@@ -2028,8 +2012,8 @@
     "primary": true,
     "bic": "BEAZGB2LXXX",
     "bank_code": "BEAZ",
-    "name": "BEAZLEY PLC",
-    "short_name": "BEAZLEY PLC"
+    "name": "ZURICH BEAZLEY HOLDINGS LIMITED",
+    "short_name": "ZURICH BEAZLEY HOLDINGS LIMITED"
   },
   {
     "country_code": "GB",
@@ -5308,16 +5292,16 @@
     "primary": false,
     "bic": "CRKNGB22XXX",
     "bank_code": "CRKN",
-    "name": "MERCER RISK MANAGEMENT LIMITED",
-    "short_name": "MERCER RISK MANAGEMENT LIMITED"
+    "name": "MARSH INVESTMENT MANAGEMENT (UK) LIMITED",
+    "short_name": "MARSH INVESTMENT MANAGEMENT (UK) LIMITED"
   },
   {
     "country_code": "GB",
     "primary": true,
     "bic": "CRKNGB33XXX",
     "bank_code": "CRKN",
-    "name": "MERCER RISK MANAGEMENT LIMITED",
-    "short_name": "MERCER RISK MANAGEMENT LIMITED"
+    "name": "MARSH INVESTMENT MANAGEMENT (UK) LIMITED",
+    "short_name": "MARSH INVESTMENT MANAGEMENT (UK) LIMITED"
   },
   {
     "country_code": "GB",
@@ -6188,8 +6172,8 @@
     "primary": true,
     "bic": "DSSMGB2LXXX",
     "bank_code": "DSSM",
-    "name": "DS SMITH LIMITED",
-    "short_name": "DS SMITH LIMITED"
+    "name": "DS SMITH PLC",
+    "short_name": "DS SMITH PLC"
   },
   {
     "country_code": "GB",
@@ -8678,14 +8662,6 @@
     "bank_code": "GSLT",
     "name": "GOLDMAN SACHS INTERNATIONAL BANK",
     "short_name": "GOLDMAN SACHS INTERNATIONAL BANK"
-  },
-  {
-    "country_code": "GB",
-    "primary": true,
-    "bic": "GSPEGB21XXX",
-    "bank_code": "GSPE",
-    "name": "BLACK DIAMOND CAPITAL MANAGEMENT LIMITED",
-    "short_name": "BLACK DIAMOND CAPITAL MANAGEMENT LIMITED"
   },
   {
     "country_code": "GB",
@@ -15476,8 +15452,8 @@
     "primary": true,
     "bic": "PHOEGB22XXX",
     "bank_code": "PHOE",
-    "name": "PHOENIX GROUP MANAGEMENT SERVICES LIMITED",
-    "short_name": "PHOENIX GROUP MANAGEMENT SERVICES LIMITED"
+    "name": "STANDARD LIFE MANAGEMENT SERVICES LIMITED",
+    "short_name": "STANDARD LIFE MANAGEMENT SERVICES LIMITED"
   },
   {
     "country_code": "GB",
@@ -18292,24 +18268,24 @@
     "primary": false,
     "bic": "SKRLGB22XXX",
     "bank_code": "SKRL",
-    "name": "SKRILL LIMITED",
-    "short_name": "SKRILL LIMITED"
+    "name": "PAYSAFE FINANCIAL SERVICES LIMITED",
+    "short_name": "PAYSAFE FINANCIAL SERVICES LIMITED"
   },
   {
     "country_code": "GB",
     "primary": false,
     "bic": "SKRLGB23XXX",
     "bank_code": "SKRL",
-    "name": "SKRILL LIMITED",
-    "short_name": "SKRILL LIMITED"
+    "name": "PAYSAFE FINANCIAL SERVICES LIMITED",
+    "short_name": "PAYSAFE FINANCIAL SERVICES LIMITED"
   },
   {
     "country_code": "GB",
     "primary": false,
     "bic": "SKRLGB2LXXX",
     "bank_code": "SKRL",
-    "name": "SKRILL LIMITED",
-    "short_name": "SKRILL LIMITED"
+    "name": "PAYSAFE FINANCIAL SERVICES LIMITED",
+    "short_name": "PAYSAFE FINANCIAL SERVICES LIMITED"
   },
   {
     "country_code": "GB",
@@ -18348,8 +18324,8 @@
     "primary": true,
     "bic": "SLIMGB21XXX",
     "bank_code": "SLIM",
-    "name": "AXA INVESTMENT MANAGERS UK LIMITED",
-    "short_name": "AXA INVESTMENT MANAGERS UK LIMITED"
+    "name": "BNP PARIBAS ASSET MANAGEMENT (UK) LIMITED",
+    "short_name": "BNP PARIBAS ASSET MANAGEMENT (UK) LIMITED"
   },
   {
     "country_code": "GB",
@@ -18582,14 +18558,6 @@
     "bank_code": "SPEJ",
     "name": "SPEIRS & JEFFREY LIMITED",
     "short_name": "SPEIRS & JEFFREY LIMITED"
-  },
-  {
-    "country_code": "GB",
-    "primary": true,
-    "bic": "SPELGB21XXX",
-    "bank_code": "SPEL",
-    "name": "J.P. MORGAN TRUSTEE & ADMINISTRATION SERVICES LIMITED",
-    "short_name": "J.P. MORGAN TRUSTEE & ADMINISTRATION SERVICES LIMITED"
   },
   {
     "country_code": "GB",
@@ -19260,8 +19228,8 @@
     "primary": true,
     "bic": "TCALGB21XXX",
     "bank_code": "TCAL",
-    "name": "Dolomite Capital Advisors LLP",
-    "short_name": "Dolomite Capital Advisors LLP"
+    "name": "DOLOMITE CAPITAL ADVISORS LLP",
+    "short_name": "DOLOMITE CAPITAL ADVISORS LLP"
   },
   {
     "country_code": "GB",
@@ -20754,14 +20722,6 @@
   {
     "country_code": "GB",
     "primary": true,
-    "bic": "VACUGB21XXX",
-    "bank_code": "VACU",
-    "name": "VOYAGER ALLIANCE CREDIT UNION LIMITED",
-    "short_name": "VOYAGER ALLIANCE CREDIT UNION LIMITED"
-  },
-  {
-    "country_code": "GB",
-    "primary": true,
     "bic": "VADUGB22XXX",
     "bank_code": "VADU",
     "name": "VALIDUS RISK MANAGEMENT LIMITED",
@@ -21380,8 +21340,8 @@
     "primary": true,
     "bic": "WIMEGB21XXX",
     "bank_code": "WIME",
-    "name": "MERCER LIMITED",
-    "short_name": "MERCER LIMITED"
+    "name": "MARSH (MERCER) UK LIMITED",
+    "short_name": "MARSH (MERCER) UK LIMITED"
   },
   {
     "country_code": "GB",
@@ -21779,10 +21739,37 @@
   {
     "country_code": "GB",
     "primary": true,
+    "bic": "ANWSGB22XXX",
+    "bank_code": "ANWS",
+    "name": "ANGLIAN WATER SERVICES LIMITED",
+    "short_name": "ANGLIAN WATER SERVICES LIMITED",
+    "status": "delisted"
+  },
+  {
+    "country_code": "GB",
+    "primary": true,
+    "bic": "APAYGB22XXX",
+    "bank_code": "APAY",
+    "name": "TRUSTUK PAYMENTS LTD",
+    "short_name": "TRUSTUK PAYMENTS LTD",
+    "status": "delisted"
+  },
+  {
+    "country_code": "GB",
+    "primary": true,
     "bic": "GFGTGB2LXXX",
     "bank_code": "GFGT",
     "name": "GLOBAL FASHION GROUP TRM LIMITED",
     "short_name": "GLOBAL FASHION GROUP TRM LIMITED",
+    "status": "delisted"
+  },
+  {
+    "country_code": "GB",
+    "primary": true,
+    "bic": "GSPEGB21XXX",
+    "bank_code": "GSPE",
+    "name": "BLACK DIAMOND CAPITAL MANAGEMENT LIMITED",
+    "short_name": "BLACK DIAMOND CAPITAL MANAGEMENT LIMITED",
     "status": "delisted"
   },
   {
@@ -21806,6 +21793,15 @@
   {
     "country_code": "GB",
     "primary": true,
+    "bic": "SPELGB21XXX",
+    "bank_code": "SPEL",
+    "name": "J.P. MORGAN TRUSTEE & ADMINISTRATION SERVICES LIMITED",
+    "short_name": "J.P. MORGAN TRUSTEE & ADMINISTRATION SERVICES LIMITED",
+    "status": "delisted"
+  },
+  {
+    "country_code": "GB",
+    "primary": true,
     "bic": "SVIMGB21XXX",
     "bank_code": "SVIM",
     "name": "GVQ INVESTMENT MANAGEMENT LIMITED",
@@ -21819,6 +21815,15 @@
     "bank_code": "SWED",
     "name": "Swedbank AB",
     "short_name": "Swedbank AB",
+    "status": "delisted"
+  },
+  {
+    "country_code": "GB",
+    "primary": true,
+    "bic": "VACUGB21XXX",
+    "bank_code": "VACU",
+    "name": "VOYAGER ALLIANCE CREDIT UNION LIMITED",
+    "short_name": "VOYAGER ALLIANCE CREDIT UNION LIMITED",
     "status": "delisted"
   },
   {
