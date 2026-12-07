@@ -212,8 +212,8 @@
     "primary": true,
     "bic": "EBPBROB2XXX",
     "bank_code": "EBPB",
-    "name": "EBURY PARTNERS BELGIUM",
-    "short_name": "EBURY PARTNERS BELGIUM"
+    "name": "EBURY PARTNERS BELGIUM NV BRUXELLES - SUCURSALA BUCURESTI",
+    "short_name": "EBURY PARTNERS BELGIUM NV BRUXELLES - SUCURSALA BUCURESTI"
   },
   {
     "country_code": "RO",
@@ -452,8 +452,8 @@
     "primary": true,
     "bic": "REVOROBBXXX",
     "bank_code": "REVO",
-    "name": "Revolut Bank UAB",
-    "short_name": "Revolut Bank UAB"
+    "name": "Revolut Bank UAB Vilnius, sucursala Bucure\u0219ti",
+    "short_name": "Revolut Bank UAB Vilnius, sucursala Bucure\u0219ti"
   },
   {
     "country_code": "RO",

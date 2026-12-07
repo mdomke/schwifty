@@ -226,6 +226,14 @@
   {
     "country_code": "CZ",
     "primary": true,
+    "bic": "PNTBCZPP",
+    "bank_code": "7101",
+    "name": "Penta Bank, a. s., pobo\u010dka \u010cesk\u00e1 republika",
+    "short_name": "Penta Bank, a. s., pobo\u010dka \u010cesk\u00e1 republika"
+  },
+  {
+    "country_code": "CZ",
+    "primary": true,
     "bic": "DEUTCZPX",
     "bank_code": "7910",
     "name": "Deutsche Bank Aktiengesellschaft Filiale Prag, organiza\u010dn\u00ed slo\u017eka",

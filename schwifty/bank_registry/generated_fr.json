@@ -2492,8 +2492,8 @@
     "primary": true,
     "bic": "",
     "bank_code": "16208",
-    "name": "GE SCF",
-    "short_name": "GE SCF"
+    "name": "AFL SCF",
+    "short_name": "AFL SCF"
   },
   {
     "country_code": "FR",
@@ -3004,8 +3004,8 @@
     "primary": true,
     "bic": "QNTOFRP1",
     "bank_code": "16958",
-    "name": "QONTO",
-    "short_name": "QONTO"
+    "name": "QONTO SA",
+    "short_name": "QONTO SA"
   },
   {
     "country_code": "FR",
@@ -4050,10 +4050,10 @@
   {
     "country_code": "FR",
     "primary": true,
-    "bic": "",
+    "bic": "REVOFRP2",
     "bank_code": "17988",
-    "name": "REVOLUT BANK S.A.",
-    "short_name": "REVOLUT BANK S.A."
+    "name": "Revolut Bank UAB",
+    "short_name": "Revolut Bank UAB"
   },
   {
     "country_code": "FR",
@@ -5652,8 +5652,8 @@
     "primary": true,
     "bic": "REVOFRP2",
     "bank_code": "28233",
-    "name": "Revolut Bank UAB",
-    "short_name": "Revolut Bank UAB"
+    "name": "REVOLUT BANK S.A.",
+    "short_name": "REVOLUT BANK S.A."
   },
   {
     "country_code": "FR",
@@ -6094,6 +6094,14 @@
     "bank_code": "32333",
     "name": "Wells Fargo Bank International Unlimited Company",
     "short_name": "Wells Fargo Bank International Unlimited Company"
+  },
+  {
+    "country_code": "FR",
+    "primary": true,
+    "bic": "",
+    "bank_code": "32433",
+    "name": "Paynetics AD",
+    "short_name": "Paynetics AD"
   },
   {
     "country_code": "FR",
