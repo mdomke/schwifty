@@ -28,6 +28,11 @@ Added
 
 Fixed
 ~~~~~
+* ``scripts/get_bank_registry_hr.py`` reads every BIC of a bank code when the list of the Croatian
+  National Bank gives several of them on separate lines. Since Hrvatska poštanska banka took over
+  Croatia banka, its code ``2390001`` lists both ``HPBZHR2X`` and ``CROAHR2X``, which the script
+  read as a single invalid BIC, so the update of the registry failed (#386). ``CROAHR2X`` is now a
+  secondary BIC of ``2390001``, and Croatia banka's code ``2485003`` is delisted.
 * ``scripts/get_bank_registry_se.py`` reads the Excel copy of the clearing number table that
   Bankinfrastruktur i Sverige links instead of the CSV file since November 2026. Only clearing
   numbers with an IBAN conversion method are taken from it, as before (#379).
