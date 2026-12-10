@@ -986,11 +986,34 @@ class Algorithm57(SelectedVariant):
         return self.Variant2()
 
 
+MIN_SIX_DIGIT_ACCOUNT_CODE = 100_000
+
+
+def validate_min_account_code(account_code: str, method: str) -> str:
+    """Return ``account_code`` if it has at least six significant digits.
+
+    Methods 58 and 68 only define account codes with six or more digits, so shorter ones
+    are invalid.
+    """
+    validate_account_code(account_code)
+    if not (account_code.isascii() and account_code.isdigit()):
+        raise InvalidAccountCode("Account code must only contain digits")
+    if int(account_code) < MIN_SIX_DIGIT_ACCOUNT_CODE:
+        raise InvalidBBANChecksum(f"Method {method} requires an account code of at least 6 digits")
+    return account_code
+
+
 @register
 class Algorithm58(Algorithm02):
+    """Method 02 over positions 5 to 9, for account codes with at least six digits."""
+
     name = "58"
     positions = Positions(start=5, end=9, check_digit=10)
     weights: ClassVar[list[int]] = [2, 3, 4, 5, 6]
+
+    @override
+    def get_digits(self, account_code: str) -> str:
+        return super().get_digits(validate_min_account_code(account_code, self.name))
 
 
 @register
@@ -1143,7 +1166,9 @@ class Algorithm68(Algorithm00):
 
     @override
     def validate(self, components: list[str], expected: str) -> bool:
-        account_code = validate_account_code(components[0])
+        # Account codes have 6 to 10 digits without leading zeros. This is checked here and
+        # not in ``get_digits``, since variant 2 computes over a rewritten account code.
+        account_code = validate_min_account_code(components[0], self.name)
         if 400_000_000 <= int(account_code) <= 499_999_999:
             return True
         if super().validate(components, expected) is False:
