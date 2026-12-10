@@ -1,3 +1,7 @@
+import contextlib
+import copy
+import pickle
+import threading
 from typing import ClassVar
 
 import pytest
@@ -1485,6 +1489,63 @@ def test_german_checksum_56_invalid_remainder() -> None:
             algo.compute([account_code])
     assert algo.compute(["9000000130"]) == "7"
     assert algo.compute(["9000000040"]) == "8"
+
+
+@pytest.mark.parametrize(
+    ("method", "account_code", "other_account_code"),
+    [
+        # 1000000130 has remainder 0 and thus check digit 0, 1000000050 has remainder 1.
+        ("02", "1000000130", "1000000050"),
+        # 9000000137 starts with 9, so its remainder 0 gives check digit 7. 1000000090
+        # doesn't start with 9, so its remainder 0 gives no check digit.
+        ("56", "9000000137", "1000000090"),
+    ],
+)
+def test_german_checksum_is_thread_safe(
+    monkeypatch: pytest.MonkeyPatch, method: str, account_code: str, other_account_code: str
+) -> None:
+    # The registered algorithms are shared by all threads. Let another thread check a
+    # different account code right between computing the remainder and reconciling it.
+    algo = algorithms[f"DE:{method}"]
+    assert isinstance(algo, WeightedModulus)
+    algo_cls = type(algo)
+    reconcile = algo_cls.reconcile
+    interrupted = False
+
+    def check_other_account_code() -> None:
+        with contextlib.suppress(InvalidBBANChecksum):
+            algo.validate([other_account_code], "")
+
+    def reconcile_after_other_thread(self: WeightedModulus, checksum: int) -> int:
+        nonlocal interrupted
+        if not interrupted:
+            interrupted = True
+            thread = threading.Thread(target=check_other_account_code)
+            thread.start()
+            thread.join()
+        return reconcile(self, checksum)
+
+    monkeypatch.setattr(algo_cls, "reconcile", reconcile_after_other_thread)
+
+    assert algo.validate([account_code], "")
+    assert interrupted
+
+
+def test_german_checksum_copy_and_pickle() -> None:
+    algo = algorithms["DE:56"]
+    for clone in (copy.copy(algo), copy.deepcopy(algo), pickle.loads(pickle.dumps(algo))):  # noqa: S301
+        assert type(clone) is type(algo)
+        assert clone.validate(["9000000137"], "") is True
+
+
+def test_german_checksum_unpickle_earlier_version() -> None:
+    # Earlier versions pickled the remainder and starts_with_nine as instance attributes.
+    data = (
+        b"\x80\x02cschwifty.checksum.germany\nAlgorithm56\nq\x00)\x81q\x01}q\x02(X\t\x00\x00\x00"
+        b"remainderq\x03K\x00X\x10\x00\x00\x00starts_with_nineq\x04\x89ub."
+    )
+    algo = pickle.loads(data)  # noqa: S301
+    assert algo.validate(["9000000137"], "") is True
 
 
 def test_german_checksum_66_solve() -> None:
