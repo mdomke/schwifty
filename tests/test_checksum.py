@@ -941,6 +941,44 @@ def test_german_checksum_68_solve() -> None:
     assert algo.validate(["0987654324"], "") is True
 
 
+@pytest.mark.parametrize(
+    ("algorithm_name", "account_code"),
+    [
+        ("DE:58", "0000001430"),
+        ("DE:58", "0000050547"),
+        ("DE:68", "0000004028"),
+        ("DE:68", "0000034132"),
+    ],
+)
+def test_german_checksum_58_68_short_account_code(algorithm_name: str, account_code: str) -> None:
+    # Methods 58 and 68 define account codes with at least 6 digits only. The check digits of
+    # these shorter account codes would otherwise match.
+    algo = algorithms[algorithm_name]
+    with pytest.raises(InvalidBBANChecksum):
+        algo.validate([account_code], "")
+    assert algo.solve([account_code]) is None
+    # Account codes with exactly 6 digits are still checked.
+    assert algo.solve(["0000100000"]) is not None
+
+
+@pytest.mark.parametrize(
+    ("algorithm_name", "account_code"),
+    [("DE:58", "12A4567890"), ("DE:68", "12A4567890"), ("DE:C3", "9A00000000")],
+)
+def test_german_checksum_58_68_non_digit_account_code(
+    algorithm_name: str, account_code: str
+) -> None:
+    with pytest.raises(InvalidAccountCode):
+        algorithms[algorithm_name].validate([account_code], "")
+
+
+@pytest.mark.parametrize("algorithm_name", ["DE:68", "DE:D2"])
+def test_german_checksum_68_variant_2_short_rewritten_account_code(algorithm_name: str) -> None:
+    # Variant 2 of method 68 leaves out positions 7 and 8. The account code is valid,
+    # although it has fewer than 6 digits once they are set to 0.
+    assert algorithms[algorithm_name].validate(["0008079830"], "") is True
+
+
 def test_german_digit_sum_above_99() -> None:
     assert digit_sum(199) == 19
 

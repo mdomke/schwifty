@@ -39,6 +39,9 @@ Fixed
 * The ``pattern`` of the JSON schema that Pydantic generates for ``BIC`` fields is anchored, so
   that JSON Schema validators no longer accept strings that merely contain a valid BIC, such as
   ``XGENODEM1`` (#382).
+* The German checksum methods 58 and 68 reject account codes with fewer than 6 digits, which the
+  Bundesbank specification doesn't allow for these methods. Their check digits were checked like
+  those of longer account codes before, so for example ``0000001430`` passed method 58.
 
 `2026.11.4`_ - 2026/11/23
 -------------------------
