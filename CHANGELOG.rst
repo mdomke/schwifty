@@ -28,6 +28,10 @@ Added
 
 Fixed
 ~~~~~
+* The German checksum methods no longer give wrong results when several threads validate IBANs
+  or BBANs at the same time. The registered methods are shared by all threads and kept the
+  remainder of a running check on the instance, so a concurrent check could overwrite it and a
+  valid account code was rejected or an invalid one accepted.
 * ``scripts/get_bank_registry_se.py`` reads the Excel copy of the clearing number table that
   Bankinfrastruktur i Sverige links instead of the CSV file since November 2026. Only clearing
   numbers with an IBAN conversion method are taken from it, as before (#379).

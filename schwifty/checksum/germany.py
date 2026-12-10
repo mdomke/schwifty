@@ -9,10 +9,12 @@ from __future__ import annotations
 
 import abc
 import string
+import threading
 from contextlib import suppress
 from dataclasses import dataclass
 from itertools import cycle
 from typing import ClassVar
+from typing import Self
 
 from schwifty import checksum
 from schwifty._compat import override
@@ -85,7 +87,26 @@ class WeightedModulus(checksum.Algorithm):
     weights: ClassVar[list[int]]
 
     def __init__(self) -> None:
-        self.remainder: int = 0
+        # The registered algorithms are module-level singletons that every thread shares.
+        # Keep the state of a running computation per thread, so that concurrent checks
+        # can't overwrite each other's remainder between ``compute`` and ``reconcile``.
+        self._state = threading.local()
+
+    @property
+    def remainder(self) -> int:
+        return getattr(self._state, "remainder", 0)
+
+    @remainder.setter
+    def remainder(self, value: int) -> None:
+        self._state.remainder = value
+
+    def __reduce__(self) -> tuple[type[Self], tuple[()]]:
+        # The per-thread state can't be pickled or copied and is not needed by a copy.
+        return (type(self), ())
+
+    def __setstate__(self, state: dict[str, object]) -> None:
+        # Objects pickled by earlier versions carry their remainder in ``__dict__``.
+        self.__init__()
 
     @override
     def compute(self, components: list[str]) -> str:
@@ -898,13 +919,13 @@ class Algorithm56(WeightedMod11):
     positions = Positions(start=1, end=9, check_digit=10)
     weights: ClassVar[list[int]] = [2, 3, 4, 5, 6, 7, 2, 3, 4]
 
-    def __init__(self) -> None:
-        super().__init__()
-        self.starts_with_nine: bool = False
+    @property
+    def starts_with_nine(self) -> bool:
+        return getattr(self._state, "starts_with_nine", False)
 
     @override
     def compute(self, components: list[str]) -> str:
-        self.starts_with_nine = validate_account_code(components[0])[0] == "9"
+        self._state.starts_with_nine = validate_account_code(components[0])[0] == "9"
         return super().compute(components)
 
     @override
