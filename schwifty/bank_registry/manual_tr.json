@@ -414,5 +414,117 @@
     "bank_code": "00157",
     "bic": "ENASTRIS",
     "primary": true
+  },
+  {
+    "country_code": "TR",
+    "name": "Misyon Yat\u0131r\u0131m Bankas\u0131 A.\u015e.",
+    "short_name": "Misyon Yat\u0131r\u0131m Bankas\u0131 A.\u015e.",
+    "bank_code": "00153",
+    "bic": "MYNSTRIS",
+    "primary": true
+  },
+  {
+    "country_code": "TR",
+    "name": "Colendi Bank A.\u015e.",
+    "short_name": "Colendi Bank A.\u015e.",
+    "bank_code": "00158",
+    "bic": "CLNDTRIS",
+    "primary": true
+  },
+  {
+    "country_code": "TR",
+    "name": "Fups Bank A.\u015e.",
+    "short_name": "Fups Bank A.\u015e.",
+    "bank_code": "00159",
+    "bic": "",
+    "primary": true
+  },
+  {
+    "country_code": "TR",
+    "name": "Ziraat Dinamik Banka A.\u015e.",
+    "short_name": "Ziraat Dinamik Banka A.\u015e.",
+    "bank_code": "00160",
+    "bic": "ZDBATRIS",
+    "primary": true
+  },
+  {
+    "country_code": "TR",
+    "name": "Aytemiz Yat\u0131r\u0131m Bankas\u0131 A.\u015e.",
+    "short_name": "Aytemiz Yat\u0131r\u0131m Bankas\u0131 A.\u015e.",
+    "bank_code": "00161",
+    "bic": "AYBNTRIS",
+    "primary": true
+  },
+  {
+    "country_code": "TR",
+    "name": "Albaraka T\u00fcrk Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "short_name": "Albaraka T\u00fcrk Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "bank_code": "00203",
+    "bic": "BTFHTRIS",
+    "primary": true
+  },
+  {
+    "country_code": "TR",
+    "name": "Kuveyt T\u00fcrk Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "short_name": "Kuveyt T\u00fcrk Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "bank_code": "00205",
+    "bic": "KTEFTRIS",
+    "primary": true
+  },
+  {
+    "country_code": "TR",
+    "name": "T\u00fcrkiye Finans Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "short_name": "T\u00fcrkiye Finans Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "bank_code": "00206",
+    "bic": "AFKBTRIS",
+    "primary": true
+  },
+  {
+    "country_code": "TR",
+    "name": "Ziraat Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "short_name": "Ziraat Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "bank_code": "00209",
+    "bic": "ZKBATRIS",
+    "primary": true
+  },
+  {
+    "country_code": "TR",
+    "name": "Vak\u0131f Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "short_name": "Vak\u0131f Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "bank_code": "00210",
+    "bic": "VAKFTRIS",
+    "primary": true
+  },
+  {
+    "country_code": "TR",
+    "name": "T\u00fcrkiye Emlak Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "short_name": "T\u00fcrkiye Emlak Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "bank_code": "00211",
+    "bic": "EMLATRIS",
+    "primary": true
+  },
+  {
+    "country_code": "TR",
+    "name": "Hayat Finans Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "short_name": "Hayat Finans Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "bank_code": "00212",
+    "bic": "HTYBTRIS",
+    "primary": true
+  },
+  {
+    "country_code": "TR",
+    "name": "T.O.M. Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "short_name": "T.O.M. Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "bank_code": "00213",
+    "bic": "TKNSTRIS",
+    "primary": true
+  },
+  {
+    "country_code": "TR",
+    "name": "D\u00fcnya Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "short_name": "D\u00fcnya Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "bank_code": "00214",
+    "bic": "ADABTRIS",
+    "primary": true
   }
 ]

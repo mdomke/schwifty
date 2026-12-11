@@ -331,6 +331,7 @@ def test_bic_structure_is_validated_over_full_string() -> None:
         ("SE", "500", "ESSESESS"),
         ("SI", "01050", "BSLJSI2XFNB"),
         ("SK", "0900", "GIBASKBX"),
+        ("TR", "00205", "KTEFTRIS"),  # participation bank
     ],
 )
 def test_bic_from_bank_code(country: str, bank_code: str, bic: str) -> None:
