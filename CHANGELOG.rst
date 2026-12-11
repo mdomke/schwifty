@@ -25,6 +25,12 @@ Added
   ``BIC.candidates_from_bank_code()``, ``registry.get_banks_by_country()`` and
   ``registry.get_banks_by_code()`` accept country and bank codes in lowercase and with whitespace,
   like the ``IBAN`` and ``BIC`` constructors already do (#383).
+* Added the participation banks of Turkey (Albaraka Türk, Kuveyt Türk, Türkiye Finans, Ziraat
+  Katılım, Vakıf Katılım, Türkiye Emlak Katılım, Hayat Finans, T.O.M. Katılım and Dünya Katılım)
+  and the banks Misyon Yatırım Bankası, Colendi Bank, Fups Bank, Ziraat Dinamik Banka and Aytemiz
+  Yatırım Bankası to the Turkish bank registry. The bank codes come from the list of FAST
+  participants of the Central Bank of the Republic of Türkiye, the BICs from the banks and the
+  Banks Association of Türkiye.
 
 Fixed
 ~~~~~
