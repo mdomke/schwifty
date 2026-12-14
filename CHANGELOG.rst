@@ -28,6 +28,10 @@ Added
 
 Fixed
 ~~~~~
+* The German checksum methods no longer give wrong results when several threads validate IBANs
+  or BBANs at the same time. The registered methods are shared by all threads and kept the
+  remainder of a running check on the instance, so a concurrent check could overwrite it and a
+  valid account code was rejected or an invalid one accepted.
 * ``scripts/get_bank_registry_hr.py`` reads every BIC of a bank code when the list of the Croatian
   National Bank gives several of them on separate lines. Since Hrvatska poštanska banka took over
   Croatia banka, its code ``2390001`` lists both ``HPBZHR2X`` and ``CROAHR2X``, which the script
