@@ -315,6 +315,7 @@ def test_bic_structure_is_validated_over_full_string() -> None:
         ("GE", "BG", "BAGAGE22"),
         ("HU", "107", "CIBHHUHB"),
         ("HR", "2485003", "CROAHR2X"),
+        ("HR", "2390001", "HPBZHR2X"),  # primary BIC, not CROAHR2X of the bank it took over
         ("IT", "01015", "SARDIT31"),  # generated
         ("IT", "01030", "PASCITMM"),  # curated
         ("LV", "RIKO", "RIKOLV2X"),
@@ -383,6 +384,7 @@ def test_bic_from_unknown_bank_code() -> None:
         ("DK", "0040", ["NDEADKKK"]),
         ("HU", "107", ["CIBHHUHB"]),
         ("HR", "2485003", ["CROAHR2X"]),
+        ("HR", "2390001", ["HPBZHR2X", "CROAHR2X"]),
         ("LV", "RIKO", ["RIKOLV2X"]),
         ("ME", "907", ["CBCGMEPG"]),
         ("NL", "ADYB", ["ADYBNL2A"]),

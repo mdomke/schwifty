@@ -32,6 +32,11 @@ Fixed
   or BBANs at the same time. The registered methods are shared by all threads and kept the
   remainder of a running check on the instance, so a concurrent check could overwrite it and a
   valid account code was rejected or an invalid one accepted.
+* ``scripts/get_bank_registry_hr.py`` reads every BIC of a bank code when the list of the Croatian
+  National Bank gives several of them on separate lines. Since Hrvatska poštanska banka took over
+  Croatia banka, its code ``2390001`` lists both ``HPBZHR2X`` and ``CROAHR2X``, which the script
+  read as a single invalid BIC, so the update of the registry failed (#386). ``CROAHR2X`` is now a
+  secondary BIC of ``2390001``, and Croatia banka's code ``2485003`` is delisted.
 * ``registry.get_iban_spec()`` now cleans the country code like the other registry lookups, so
   the BBAN entry points that use it (``BBAN.from_components()`` and ``BBAN.random()``) accept
   lowercase or whitespace-padded input instead of raising ``InvalidCountryCode``.
