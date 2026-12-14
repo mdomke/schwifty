@@ -12,8 +12,8 @@
     "primary": true,
     "bic": "ABRUIE21",
     "bank_code": "ABRU",
-    "name": "Abbeyfeale Credit Union Ltd",
-    "short_name": "Abbeyfeale Credit Union Ltd"
+    "name": "ABBEYFEALE CREDIT UNION LIMITED",
+    "short_name": "ABBEYFEALE CREDIT UNION LIMITED"
   },
   {
     "country_code": "IE",
@@ -60,8 +60,8 @@
     "primary": true,
     "bic": "ANUNIE21",
     "bank_code": "ANUN",
-    "name": "A.N.S.A.C. Credit Union Ltd",
-    "short_name": "A.N.S.A.C. Credit Union Ltd"
+    "name": "ANSAC Credit Union Ltd",
+    "short_name": "ANSAC Credit Union Ltd"
   },
   {
     "country_code": "IE",
@@ -76,8 +76,8 @@
     "primary": true,
     "bic": "ARRUIE21",
     "bank_code": "ARRU",
-    "name": "Arklow Credit Union Ltd",
-    "short_name": "Arklow Credit Union Ltd"
+    "name": "Arklow Credit Union Limited",
+    "short_name": "Arklow Credit Union Limited"
   },
   {
     "country_code": "IE",
@@ -268,8 +268,8 @@
     "primary": true,
     "bic": "BLDOIE21",
     "bank_code": "BLDO",
-    "name": "BALTINGLASS CREDIT UNION LTD",
-    "short_name": "BALTINGLASS CREDIT UNION LTD"
+    "name": "BALTINGLASS CREDIT UNION LIMITED",
+    "short_name": "BALTINGLASS CREDIT UNION LIMITED"
   },
   {
     "country_code": "IE",
@@ -332,8 +332,8 @@
     "primary": true,
     "bic": "BLTNIE21",
     "bank_code": "BLTN",
-    "name": "Ballygall Credit Union",
-    "short_name": "Ballygall Credit Union"
+    "name": "BALLYGALL CREDIT UNION LIMITED",
+    "short_name": "BALLYGALL CREDIT UNION LIMITED"
   },
   {
     "country_code": "IE",
@@ -356,16 +356,16 @@
     "primary": true,
     "bic": "BNPAIE2D",
     "bank_code": "BNPA",
-    "name": "BNP PARIBAS DUBLIN BRANCH",
-    "short_name": "BNP PARIBAS DUBLIN BRANCH"
+    "name": "BNP PARIBAS IRELAND DUBLIN BRANCH",
+    "short_name": "BNP PARIBAS IRELAND DUBLIN BRANCH"
   },
   {
     "country_code": "IE",
     "primary": true,
     "bic": "BNRUIE21",
     "bank_code": "BNRU",
-    "name": "Bantry Credit Union Limited",
-    "short_name": "Bantry Credit Union Limited"
+    "name": "BANTRY CREDIT UNION LTD",
+    "short_name": "BANTRY CREDIT UNION LTD"
   },
   {
     "country_code": "IE",
@@ -532,8 +532,8 @@
     "primary": true,
     "bic": "CCRNIE21",
     "bank_code": "CCRN",
-    "name": "St Colmans Claremorris Credit Union Ltd",
-    "short_name": "St Colmans Claremorris Credit Union Ltd"
+    "name": "ST COLMANS CLAREMORRIS CREDIT UNION LTD",
+    "short_name": "ST COLMANS CLAREMORRIS CREDIT UNION LTD"
   },
   {
     "country_code": "IE",
@@ -612,8 +612,8 @@
     "primary": true,
     "bic": "CITCIE2D",
     "bank_code": "CITC",
-    "name": "CITCO BANK NEDERLAND DUBLIN BRANCH",
-    "short_name": "CITCO BANK NEDERLAND DUBLIN BRANCH"
+    "name": "CITCO NEDERLAND",
+    "short_name": "CITCO NEDERLAND"
   },
   {
     "country_code": "IE",
@@ -652,16 +652,16 @@
     "primary": true,
     "bic": "CLDOIE21",
     "bank_code": "CLDO",
-    "name": "St Columbas Credit Union Limited",
-    "short_name": "St Columbas Credit Union Limited"
+    "name": "ST COLUMBAS CREDIT UNION LIMITED",
+    "short_name": "ST COLUMBAS CREDIT UNION LIMITED"
   },
   {
     "country_code": "IE",
     "primary": true,
     "bic": "CLEUIE21",
     "bank_code": "CLEU",
-    "name": "Clonmel Credit Union Ltd",
-    "short_name": "Clonmel Credit Union Ltd"
+    "name": "Clonmel Credit Union Limited",
+    "short_name": "Clonmel Credit Union Limited"
   },
   {
     "country_code": "IE",
@@ -694,6 +694,14 @@
     "bank_code": "CLRO",
     "name": "Clones Credit Union Limited",
     "short_name": "Clones Credit Union Limited"
+  },
+  {
+    "country_code": "IE",
+    "primary": true,
+    "bic": "CNORIE22",
+    "bank_code": "CNOR",
+    "name": "The Northern Trust Company, Ireland Branch",
+    "short_name": "The Northern Trust Company, Ireland Branch"
   },
   {
     "country_code": "IE",
@@ -868,8 +876,8 @@
     "primary": true,
     "bic": "DEEUIE21",
     "bank_code": "DEEU",
-    "name": "DERG CREDIT UNION LTD",
-    "short_name": "DERG CREDIT UNION LTD"
+    "name": "Derg Credit Union Ltd",
+    "short_name": "Derg Credit Union Ltd"
   },
   {
     "country_code": "IE",
@@ -916,16 +924,16 @@
     "primary": true,
     "bic": "DTCUIE21",
     "bank_code": "DTCU",
-    "name": "DONEGAL TOWN CREDIT UNION LIMITED",
-    "short_name": "DONEGAL TOWN CREDIT UNION LIMITED"
+    "name": "Donegal Town Credit Union Ltd",
+    "short_name": "Donegal Town Credit Union Ltd"
   },
   {
     "country_code": "IE",
     "primary": true,
     "bic": "DUCIIE21",
     "bank_code": "DUCI",
-    "name": "DUNDALK CU",
-    "short_name": "DUNDALK CU"
+    "name": "NORTH EAST CREDIT UNION LIMITED",
+    "short_name": "NORTH EAST CREDIT UNION LIMITED"
   },
   {
     "country_code": "IE",
@@ -1172,8 +1180,8 @@
     "primary": true,
     "bic": "IPBSIE2D",
     "bank_code": "IPBS",
-    "name": "IRISH LIFE AND PERMANENT PLC",
-    "short_name": "IRISH LIFE AND PERMANENT PLC"
+    "name": "PERMANENT TSB PUBLIC LIMITED COMPANY",
+    "short_name": "PERMANENT TSB PUBLIC LIMITED COMPANY"
   },
   {
     "country_code": "IE",
@@ -1220,8 +1228,8 @@
     "primary": true,
     "bic": "KCRUIE21",
     "bank_code": "KCRU",
-    "name": "KANTURK CREDIT UNION LTD",
-    "short_name": "KANTURK CREDIT UNION LTD"
+    "name": "KANTURK CREDIT UNION LIMITED",
+    "short_name": "KANTURK CREDIT UNION LIMITED"
   },
   {
     "country_code": "IE",
@@ -1292,8 +1300,8 @@
     "primary": true,
     "bic": "KPDCIE21",
     "bank_code": "KPDC",
-    "name": "Kilcock-Kilcloon and District Credit Union Limited",
-    "short_name": "Kilcock-Kilcloon and District Credit Union Limited"
+    "name": "Kilcock-Kilcloon and District Credit Union Ltd",
+    "short_name": "Kilcock-Kilcloon and District Credit Union Ltd"
   },
   {
     "country_code": "IE",
@@ -1332,8 +1340,8 @@
     "primary": true,
     "bic": "LDCUIE21",
     "bank_code": "LDCU",
-    "name": "LARKHILL AND DISTRICT CREDIT UNION LTD",
-    "short_name": "LARKHILL AND DISTRICT CREDIT UNION LTD"
+    "name": "LARKHILL AND DISTRICT CREDIT UNION LIMITED",
+    "short_name": "LARKHILL AND DISTRICT CREDIT UNION LIMITED"
   },
   {
     "country_code": "IE",
@@ -1348,16 +1356,16 @@
     "primary": true,
     "bic": "LECOIE21",
     "bank_code": "LECO",
-    "name": "Letterkenny Credit Union Limited",
-    "short_name": "Letterkenny Credit Union Limited"
+    "name": "LETTERKENNY CREDIT UNION LTD",
+    "short_name": "LETTERKENNY CREDIT UNION LTD"
   },
   {
     "country_code": "IE",
     "primary": true,
     "bic": "LICIIE21",
     "bank_code": "LICI",
-    "name": "LISTOWEL CREDIT UNION LTD",
-    "short_name": "LISTOWEL CREDIT UNION LTD"
+    "name": "Listowel Credit Union Ltd",
+    "short_name": "Listowel Credit Union Ltd"
   },
   {
     "country_code": "IE",
@@ -1412,16 +1420,16 @@
     "primary": true,
     "bic": "MCCRIE21",
     "bank_code": "MCCR",
-    "name": "Clonakilty & Dunmanway Credit Union Ltd",
-    "short_name": "Clonakilty & Dunmanway Credit Union Ltd"
+    "name": "Clonakilty & Dunmanway Credit Union Limited",
+    "short_name": "Clonakilty & Dunmanway Credit Union Limited"
   },
   {
     "country_code": "IE",
     "primary": true,
     "bic": "MDCIIE21",
     "bank_code": "MDCI",
-    "name": "MALAHIDE AND DISTRICT CREDIT UNION LTD",
-    "short_name": "MALAHIDE AND DISTRICT CREDIT UNION LTD"
+    "name": "Malahide and District Credit Union Ltd",
+    "short_name": "Malahide and District Credit Union Ltd"
   },
   {
     "country_code": "IE",
@@ -1436,8 +1444,8 @@
     "primary": true,
     "bic": "MICIIE21",
     "bank_code": "MICI",
-    "name": "St Michaels Credit Union Limited",
-    "short_name": "St Michaels Credit Union Limited"
+    "name": "St Michaels Credit union Limited",
+    "short_name": "St Michaels Credit union Limited"
   },
   {
     "country_code": "IE",
@@ -1588,16 +1596,16 @@
     "primary": true,
     "bic": "NLACIE21",
     "bank_code": "NLAC",
-    "name": "North Midlands Credit Union Limited",
-    "short_name": "North Midlands Credit Union Limited"
+    "name": "North Midlands Credit Union Ltd",
+    "short_name": "North Midlands Credit Union Ltd"
   },
   {
     "country_code": "IE",
     "primary": true,
     "bic": "NRCUIE21",
     "bank_code": "NRCU",
-    "name": "NEW ROSS CREDIT UNION LTD",
-    "short_name": "NEW ROSS CREDIT UNION LTD"
+    "name": "NEW ROSS CREDIT UNION LIMITED",
+    "short_name": "NEW ROSS CREDIT UNION LIMITED"
   },
   {
     "country_code": "IE",
@@ -1676,8 +1684,8 @@
     "primary": true,
     "bic": "PRCUIE21",
     "bank_code": "PRCU",
-    "name": "COMMUNITY CREDIT UNION LIMITED",
-    "short_name": "COMMUNITY CREDIT UNION LIMITED"
+    "name": "PHOENIX CREDIT UNION LIMITED",
+    "short_name": "PHOENIX CREDIT UNION LIMITED"
   },
   {
     "country_code": "IE",
@@ -1716,8 +1724,8 @@
     "primary": true,
     "bic": "RDCUIE21",
     "bank_code": "RDCU",
-    "name": "HERITAGE CREDIT UNION LIMITED",
-    "short_name": "HERITAGE CREDIT UNION LIMITED"
+    "name": "HERITAGE CREDIT UNION LTD",
+    "short_name": "HERITAGE CREDIT UNION LTD"
   },
   {
     "country_code": "IE",
@@ -1756,8 +1764,8 @@
     "primary": true,
     "bic": "RORNIE21",
     "bank_code": "RORN",
-    "name": "PREMIER CREDIT UNION LIMITED",
-    "short_name": "PREMIER CREDIT UNION LIMITED"
+    "name": "Premier Credit Union Limited",
+    "short_name": "Premier Credit Union Limited"
   },
   {
     "country_code": "IE",
@@ -1828,8 +1836,8 @@
     "primary": true,
     "bic": "SLCNIE21",
     "bank_code": "SLCN",
-    "name": "SLANE CREDIT UNION LIMITED",
-    "short_name": "SLANE CREDIT UNION LIMITED"
+    "name": "Slane Credit Union Limited",
+    "short_name": "Slane Credit Union Limited"
   },
   {
     "country_code": "IE",
@@ -1892,16 +1900,16 @@
     "primary": true,
     "bic": "TDCNIE21",
     "bank_code": "TDCN",
-    "name": "TUBBERCURRY AND DISTRICT CREDIT UNION LIMITED",
-    "short_name": "TUBBERCURRY AND DISTRICT CREDIT UNION LIMITED"
+    "name": "Tubbercurry & District Credit Union Limited",
+    "short_name": "Tubbercurry & District Credit Union Limited"
   },
   {
     "country_code": "IE",
     "primary": true,
     "bic": "TDCOIE21",
     "bank_code": "TDCO",
-    "name": "Tallaght & Firhouse Credit Union Ltd",
-    "short_name": "Tallaght & Firhouse Credit Union Ltd"
+    "name": "Tallaght & Firhouse Credit Union Limited",
+    "short_name": "Tallaght & Firhouse Credit Union Limited"
   },
   {
     "country_code": "IE",
@@ -1980,8 +1988,8 @@
     "primary": true,
     "bic": "TUCNIE21",
     "bank_code": "TUCN",
-    "name": "TULLOW CREDIT UNION LIMITED",
-    "short_name": "TULLOW CREDIT UNION LIMITED"
+    "name": "Tullow Credit Union Limited",
+    "short_name": "Tullow Credit Union Limited"
   },
   {
     "country_code": "IE",
@@ -2044,8 +2052,8 @@
     "primary": true,
     "bic": "WECUIE21",
     "bank_code": "WECU",
-    "name": "Wexford Credit Union Limited",
-    "short_name": "Wexford Credit Union Limited"
+    "name": "WEXFORD CREDIT UNION LIMITED",
+    "short_name": "WEXFORD CREDIT UNION LIMITED"
   },
   {
     "country_code": "IE",
