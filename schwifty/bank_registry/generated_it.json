@@ -108,8 +108,8 @@
     "primary": true,
     "bic": "BARCITMM",
     "bank_code": "03051",
-    "name": "BARCLAYS BANK IRELAND PUBLIC LIMITED COMPANY",
-    "short_name": "BARCLAYS BANK IRELAND PUBLIC LIMITED COMPANY"
+    "name": "BARCLAYS EUROPE SE",
+    "short_name": "BARCLAYS EUROPE SE"
   },
   {
     "country_code": "IT",
@@ -450,14 +450,6 @@
   {
     "country_code": "IT",
     "primary": true,
-    "bic": "BTERITM1",
-    "bank_code": "03269",
-    "name": "BANCA DELLA NUOVA TERRA S.P.A.",
-    "short_name": "BANCA DELLA NUOVA TERRA S.P.A."
-  },
-  {
-    "country_code": "IT",
-    "primary": true,
     "bic": "ALLFITMM",
     "bank_code": "03271",
     "name": "ALLFUNDS BANK S.A.",
@@ -686,14 +678,6 @@
     "bank_code": "03389",
     "name": "BANCO SANTANDER S.A.",
     "short_name": "BANCO SANTANDER S.A."
-  },
-  {
-    "country_code": "IT",
-    "primary": true,
-    "bic": "ITTPIT2M",
-    "bank_code": "03395",
-    "name": "ILLIMITY BANK S.P.A.",
-    "short_name": "ILLIMITY BANK S.P.A."
   },
   {
     "country_code": "IT",
@@ -1454,6 +1438,14 @@
     "bank_code": "06045",
     "name": "CASSA DI RISPARMIO DI BOLZANO S.P.A. - SUDTIROLER SPARKASSE AG",
     "short_name": "CASSA DI RISPARMIO DI BOLZANO S.P.A. - SUDTIROLER SPARKASSE AG"
+  },
+  {
+    "country_code": "IT",
+    "primary": true,
+    "bic": "",
+    "bank_code": "06074",
+    "name": "MONZO BANK EUROPE DESIGNATED ACTIVITY COMPANY",
+    "short_name": "MONZO BANK EUROPE DESIGNATED ACTIVITY COMPANY"
   },
   {
     "country_code": "IT",
@@ -4600,10 +4592,21 @@
   {
     "country_code": "IT",
     "primary": true,
-    "bic": "ITTPIT2M",
+    "bic": "BPSAIT31",
+    "bank_code": "03269",
+    "name": "BIBANCA S.P.A.",
+    "short_name": "BIBANCA S.P.A.",
+    "status": "merged",
+    "successor_bank_code": "05676",
+    "legacy_name": "BANCA DELLA NUOVA TERRA S.P.A."
+  },
+  {
+    "country_code": "IT",
+    "primary": true,
+    "bic": "IFISIT2V",
     "bank_code": "03278",
-    "name": "ILLIMITY BANK S.P.A.",
-    "short_name": "ILLIMITY BANK S.P.A.",
+    "name": "BANCA IFIS S.P.A.",
+    "short_name": "IFIS S.P.A.",
     "status": "merged",
     "successor_bank_code": "03395",
     "legacy_name": "BANCA EMILVENETA S.P.A."
@@ -5031,6 +5034,17 @@
     "name": "STIFEL EUROPE BANK AG",
     "short_name": "STIFEL EUROPE BANK AG",
     "status": "closed"
+  },
+  {
+    "country_code": "IT",
+    "primary": true,
+    "bic": "IFISIT2V",
+    "bank_code": "03395",
+    "name": "BANCA IFIS S.P.A.",
+    "short_name": "IFIS S.P.A.",
+    "status": "merged",
+    "successor_bank_code": "03205",
+    "legacy_name": "ILLIMITY BANK S.P.A."
   },
   {
     "country_code": "IT",

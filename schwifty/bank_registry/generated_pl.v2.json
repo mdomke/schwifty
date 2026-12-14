@@ -2979,29 +2979,6 @@
     {
       "country_code": "PL",
       "primary": true,
-      "bic": "BMPBPLPPXXX",
-      "name": "UniCredit S.A. Sp\u00f3\u0142ka Akcyjna Oddzia\u0142 w Polsce",
-      "short_name": "UniCredit S.A. Sp\u00f3\u0142ka Akcyjna Oddzia\u0142 w Polsce",
-      "bank_codes": [
-        "29100006",
-        "29100019",
-        "29100022",
-        "29100048"
-      ]
-    },
-    {
-      "country_code": "PL",
-      "primary": true,
-      "bic": "BMPBPLP2XXX",
-      "name": "UniCredit S.A. Sp\u00f3\u0142ka Akcyjna Oddzia\u0142 w Polsce",
-      "short_name": "UniCredit S.A. Sp\u00f3\u0142ka Akcyjna Oddzia\u0142 w Polsce",
-      "bank_codes": [
-        "29100035"
-      ]
-    },
-    {
-      "country_code": "PL",
-      "primary": true,
       "bic": "GBGCPLPKXXX",
       "name": "VeloBank Sp\u00f3\u0142ka Akcyjna",
       "short_name": "VeloBank Sp\u00f3\u0142ka Akcyjna",
@@ -3113,6 +3090,29 @@
     {
       "country_code": "PL",
       "primary": true,
+      "bic": "BMPBPLPPXXX",
+      "name": "UniCredit S.p.A. Sp\u00f3\u0142ka Akcyjna II Oddzia\u0142 w Polsce",
+      "short_name": "UniCredit S.p.A. Sp\u00f3\u0142ka Akcyjna II Oddzia\u0142 w Polsce",
+      "bank_codes": [
+        "29100006",
+        "29100019",
+        "29100022",
+        "29100048"
+      ]
+    },
+    {
+      "country_code": "PL",
+      "primary": true,
+      "bic": "BMPBPLP2XXX",
+      "name": "UniCredit S.p.A. Sp\u00f3\u0142ka Akcyjna II Oddzia\u0142 w Polsce",
+      "short_name": "UniCredit S.p.A. Sp\u00f3\u0142ka Akcyjna II Oddzia\u0142 w Polsce",
+      "bank_codes": [
+        "29100035"
+      ]
+    },
+    {
+      "country_code": "PL",
+      "primary": true,
       "bic": "NBPLPLPWXXX",
       "name": "Zak\u0142ad Ubezpiecze\u0144 Spo\u0142ecznych",
       "short_name": "Zak\u0142ad Ubezpiecze\u0144 Spo\u0142ecznych",
@@ -3144,8 +3144,8 @@
       "country_code": "PL",
       "primary": true,
       "bic": "",
-      "name": "UNIFIEDPOST PAYMENTS SP\u00d3\u0141KA AKCYJNA ODDZIA\u0141 W POLSCE",
-      "short_name": "UNIFIEDPOST PAYMENTS SP\u00d3\u0141KA AKCYJNA ODDZIA\u0141 W POLSCE",
+      "name": "Unifiedpost Payments Sp\u00f3\u0142ka Akcyjna Oddzia\u0142 w Polsce",
+      "short_name": "Unifiedpost Payments Sp\u00f3\u0142ka Akcyjna Oddzia\u0142 w Polsce",
       "bank_codes": [
         "61600001"
       ]
@@ -3339,8 +3339,8 @@
       "country_code": "PL",
       "primary": true,
       "bic": "SKOKPLPWXXX",
-      "name": "Sp\u00f3\u0142dzielcza Kasa Oszcz\u0119dno\u015bciowo-Kredytowa ?Centrum?",
-      "short_name": "Sp\u00f3\u0142dzielcza Kasa Oszcz\u0119dno\u015bciowo-Kredytowa ?Centrum?",
+      "name": "Sp\u00f3\u0142dzielcza Kasa Oszcz\u0119dno\u015bciowo-Kredytowa \"Centrum\"",
+      "short_name": "Sp\u00f3\u0142dzielcza Kasa Oszcz\u0119dno\u015bciowo-Kredytowa \"Centrum\"",
       "bank_codes": [
         "71150008"
       ]
@@ -8307,8 +8307,8 @@
       "country_code": "PL",
       "primary": true,
       "bic": "GBWCPLPPXXX",
-      "name": "Bank Sp\u00f3\u0142dzielczy Ziemi \u0141owickiej w \u0141owiczu",
-      "short_name": "Bank Sp\u00f3\u0142dzielczy Ziemi \u0141owickiej w \u0141owiczu",
+      "name": "\u0141owicki Bank Sp\u00f3\u0142dzielczy",
+      "short_name": "\u0141owicki Bank Sp\u00f3\u0142dzielczy",
       "bank_codes": [
         "80220000",
         "92840005",
