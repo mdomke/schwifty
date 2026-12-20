@@ -30,6 +30,24 @@ def test_random_normalizes_country_code(country_code: str) -> None:
 
 
 @pytest.mark.parametrize(
+    ("country_code", "bank_code", "variant"),
+    [
+        ("DE", "37040044", " 3704 0044 "),
+        ("GB", "NWBK", "nwbk"),
+        ("GB", "NWBK", " n w b k "),
+    ],
+)
+def test_random_normalizes_bank_code(country_code: str, bank_code: str, variant: str) -> None:
+    expected = IBAN.random(country_code, random=Random(7), bank_code=bank_code)  # noqa: S311
+    assert IBAN.random(country_code, random=Random(7), bank_code=variant) == expected  # noqa: S311
+
+
+def test_random_normalizes_account_code() -> None:
+    iban = IBAN.random("DE", bank_code="37040044", account_code="0532 0130 00")
+    assert iban.compact == "DE89370400440532013000"
+
+
+@pytest.mark.parametrize(
     ("canonical", "variant"),
     [
         (("DE", "43060967"), ("de", "43060967")),
