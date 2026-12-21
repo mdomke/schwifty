@@ -252,8 +252,8 @@
     "primary": true,
     "bic": "FRGNFR21",
     "bank_code": "10930",
-    "name": "Fonds r\u00e9gional de garantie Hauts de France",
-    "short_name": "Fonds r\u00e9gional de garantie Hauts de France"
+    "name": "HAUTS-DE-FRANCE GARANTIE",
+    "short_name": "HAUTS-DE-FRANCE GARANTIE"
   },
   {
     "country_code": "FR",
@@ -588,8 +588,8 @@
     "primary": true,
     "bic": "",
     "bank_code": "11783",
-    "name": "WISEED",
-    "short_name": "WISEED"
+    "name": "WICAP W",
+    "short_name": "WICAP W"
   },
   {
     "country_code": "FR",
@@ -2492,8 +2492,8 @@
     "primary": true,
     "bic": "",
     "bank_code": "16208",
-    "name": "GE SCF",
-    "short_name": "GE SCF"
+    "name": "AFL SCF",
+    "short_name": "AFL SCF"
   },
   {
     "country_code": "FR",
@@ -3004,8 +3004,8 @@
     "primary": true,
     "bic": "QNTOFRP1",
     "bank_code": "16958",
-    "name": "QONTO",
-    "short_name": "QONTO"
+    "name": "QONTO SA",
+    "short_name": "QONTO SA"
   },
   {
     "country_code": "FR",
@@ -4050,10 +4050,10 @@
   {
     "country_code": "FR",
     "primary": true,
-    "bic": "",
+    "bic": "REVOFRP2",
     "bank_code": "17988",
-    "name": "REVOLUT BANK S.A.",
-    "short_name": "REVOLUT BANK S.A."
+    "name": "Revolut Bank UAB",
+    "short_name": "Revolut Bank UAB"
   },
   {
     "country_code": "FR",
@@ -4270,6 +4270,14 @@
     "bank_code": "18160",
     "name": "Caisse de cr\u00e9dit municipal de Nancy",
     "short_name": "Caisse de cr\u00e9dit municipal de Nancy"
+  },
+  {
+    "country_code": "FR",
+    "primary": true,
+    "bic": "",
+    "bank_code": "18168",
+    "name": "BITSTACK DIGITAL ASSETS SAS",
+    "short_name": "BITSTACK DIGITAL ASSETS SAS"
   },
   {
     "country_code": "FR",
@@ -4938,6 +4946,14 @@
   {
     "country_code": "FR",
     "primary": true,
+    "bic": "",
+    "bank_code": "19783",
+    "name": "IVESTA FAMILY OFFICE",
+    "short_name": "IVESTA FAMILY OFFICE"
+  },
+  {
+    "country_code": "FR",
+    "primary": true,
     "bic": "AGRIMQMX",
     "bank_code": "19806",
     "name": "Caisse r\u00e9gionale de cr\u00e9dit agricole mutuel de la Martinique et de la Guyane",
@@ -5554,14 +5570,6 @@
   {
     "country_code": "FR",
     "primary": true,
-    "bic": "",
-    "bank_code": "27533",
-    "name": "SMBC Bank International plc",
-    "short_name": "SMBC Bank International plc"
-  },
-  {
-    "country_code": "FR",
-    "primary": true,
     "bic": "BUNQFRP2",
     "bank_code": "27633",
     "name": "BUNQ B.V",
@@ -5652,8 +5660,8 @@
     "primary": true,
     "bic": "REVOFRP2",
     "bank_code": "28233",
-    "name": "Revolut Bank UAB",
-    "short_name": "Revolut Bank UAB"
+    "name": "REVOLUT BANK S.A.",
+    "short_name": "REVOLUT BANK S.A."
   },
   {
     "country_code": "FR",
@@ -5932,8 +5940,8 @@
     "primary": true,
     "bic": "BARCFRPC",
     "bank_code": "30588",
-    "name": "Barclays Bank Ireland",
-    "short_name": "Barclays Bank Ireland"
+    "name": "Barclays Europe SE",
+    "short_name": "Barclays Europe SE"
   },
   {
     "country_code": "FR",
@@ -6094,6 +6102,14 @@
     "bank_code": "32333",
     "name": "Wells Fargo Bank International Unlimited Company",
     "short_name": "Wells Fargo Bank International Unlimited Company"
+  },
+  {
+    "country_code": "FR",
+    "primary": true,
+    "bic": "",
+    "bank_code": "32433",
+    "name": "Paynetics AD",
+    "short_name": "Paynetics AD"
   },
   {
     "country_code": "FR",
@@ -6662,6 +6678,15 @@
     "name": "PREPAID FINANCIAL SERVICES LTD",
     "short_name": "PREPAID FINANCIAL SERVICES LTD",
     "primary": true,
+    "status": "delisted"
+  },
+  {
+    "country_code": "FR",
+    "primary": true,
+    "bic": "",
+    "bank_code": "27533",
+    "name": "SMBC Bank International plc",
+    "short_name": "SMBC Bank International plc",
     "status": "delisted"
   },
   {
