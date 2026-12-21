@@ -162,6 +162,14 @@
   {
     "country_code": "LV",
     "primary": true,
+    "bic": "MONQLV22XXX",
+    "bank_code": "MONQ",
+    "name": "SIA \"MONELIQ EUROPE\"",
+    "short_name": "SIA \"MONELIQ EUROPE\""
+  },
+  {
+    "country_code": "LV",
+    "primary": true,
     "bic": "BLIBLV22XXX",
     "bank_code": "BLIB",
     "name": "AKCIJU SABIEDR\u012aBA \"BALTIC INTERNATIONAL BANK\"",
