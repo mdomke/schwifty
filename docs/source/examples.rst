@@ -211,9 +211,9 @@ use case, turn the warning into an error:
 
    >>> import warnings
    >>> warnings.simplefilter('error', NationalChecksumNotVerified)
-   >>> IBAN('HU42 1177 3016 1111 1018 0000 0000', validate_bban=True)
+   >>> IBAN('SE45 5000 0000 0583 9825 7466', validate_bban=True)
    ...
-   NationalChecksumNotVerified: No national checksum algorithm is registered for HU ...
+   NationalChecksumNotVerified: No national checksum algorithm is registered for SE ...
 
 For BICs it is checked if the country-code and the length is valid and if the structure matches the
 ISO 9362 specification.
