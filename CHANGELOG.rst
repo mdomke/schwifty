@@ -60,6 +60,10 @@ Fixed
 * The German checksum methods 58 and 68 reject account codes with fewer than 6 digits, which the
   Bundesbank specification doesn't allow for these methods. Their check digits were checked like
   those of longer account codes before, so for example ``0000001430`` passed method 58.
+* Icelandic IBANs of individuals whose national identification number (*kennitala*) has no
+  calculated check digit are no longer rejected when the BBAN is validated. Registers Iceland has
+  issued the numbers of individuals without one since 2026-12-14. The numbers of organisations are
+  still checked.
 
 `2026.11.4`_ - 2026/11/23
 -------------------------

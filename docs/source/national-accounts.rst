@@ -91,7 +91,8 @@ The national check digits of the following countries are validated:
    * - Germany
      - The check digit method of each bank, as published by the Deutsche Bundesbank
    * - Iceland
-     - Check digit of the account holder's national identification number (*kennitala*)
+     - Check digit of the account holder's national identification number (*kennitala*), only for
+       organisations. The numbers of individuals have been issued without one since December 2026
    * - Italy, San Marino
      - CIN (*Control Internal Number*)
    * - Mauritania, Tunisia
