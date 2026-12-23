@@ -13,6 +13,15 @@ CHECK_DIGIT_INDEX = 8
 
 @checksum.register("IS")
 class DefaultAlgorithm(checksum.Algorithm):
+    """Check digit of the account holder's national identification number (kennitala).
+
+    The numbers of individuals have been issued without a calculated check digit since 2026-12-14,
+    so only those of organisations, which start with 4 to 7, are checked.
+
+    See https://www.skra.is/folk/eg-i-thjodskra/um-kennitolur/kennitolur-an-vartolu/ for more
+    information
+    """
+
     name = "default"
     accepts: ClassVar[list[Component]] = [
         Component.ACCOUNT_HOLDER_ID,
@@ -28,13 +37,15 @@ class DefaultAlgorithm(checksum.Algorithm):
     @override
     def validate(self, components: list[str], expected: str) -> bool:
         [account_holder_id] = components
+        if account_holder_id[0] not in "4567":
+            return True
         return self.compute(components) == account_holder_id[CHECK_DIGIT_INDEX]
 
     @override
     def solve(self, components: list[str]) -> list[str] | None:
         # The check digit sits at a fixed position in the account holder id and does
         # not feed back into its own computation, so trying every value there yields
-        # the single valid one -- or none when the id requires a check digit of 10.
+        # the single calculated one -- or none when the id requires a check digit of 10.
         [account_holder_id] = components
         for digit in string.digits:
             candidate = (
@@ -42,6 +53,6 @@ class DefaultAlgorithm(checksum.Algorithm):
                 + digit
                 + account_holder_id[CHECK_DIGIT_INDEX + 1 :]
             )
-            if self.validate([candidate], ""):
+            if self.compute([candidate]) == digit:
                 return [candidate]
         return None

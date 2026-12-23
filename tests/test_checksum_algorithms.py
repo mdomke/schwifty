@@ -8,6 +8,7 @@ mod-97-10 group) plus the shared helpers in :mod:`schwifty.checksum`.
 
 import pytest
 
+from schwifty import IBAN
 from schwifty.checksum import algorithms
 from schwifty.checksum import iso7064
 from schwifty.checksum import luhn
@@ -161,6 +162,46 @@ def test_iceland_checksum() -> None:
     assert algo.validate(["5510730349"], "") is False
 
 
+@pytest.mark.parametrize(
+    "account_holder_id",
+    [
+        # Test numbers without a check digit, published by Registers Iceland (Þjóðskrá)
+        "2811913049",
+        "0209804299",
+        "0404044400",
+        "1005148220",
+        "2412198560",
+        "3003228340",
+        # Example of the planned format for system ID numbers, published by Registers Iceland
+        "8923501739",
+        # The number of an individual that still has a check digit
+        "1201603389",
+    ],
+)
+def test_iceland_checksum_skips_individuals(account_holder_id: str) -> None:
+    assert algorithms["IS:default"].validate([account_holder_id], "") is True
+
+    iban = IBAN.generate(
+        "IS",
+        bank_code="0159",
+        account_type="26",
+        account_code="007654",
+        account_holder_id=account_holder_id,
+    )
+    assert iban.validate(validate_bban=True) is True
+
+
+@pytest.mark.parametrize(
+    "account_holder_id", ["4510730369", "5510730339", "6510730309", "7510730389"]
+)
+def test_iceland_checksum_checks_organisations(account_holder_id: str) -> None:
+    algo = algorithms["IS:default"]
+    wrong_digit = (int(account_holder_id[8]) + 1) % 10
+    invalid = f"{account_holder_id[:8]}{wrong_digit}{account_holder_id[9]}"
+    assert algo.validate([account_holder_id], "") is True
+    assert algo.validate([invalid], "") is False
+
+
 def test_iceland_checksum_solve() -> None:
     algo = algorithms["IS:default"]
     assert algo.solve(["5510730309"]) == ["5510730339"]
@@ -170,9 +211,9 @@ def test_iceland_checksum_unsolvable_holder_id() -> None:
     # This holder id would require the check digit 10, which no single
     # digit can supply, so it can never validate and cannot be solved.
     algo = algorithms["IS:default"]
-    assert algo.compute(["0000000600"]) == "10"
-    assert algo.validate(["0000000600"], "") is False
-    assert algo.solve(["0000000600"]) is None
+    assert algo.compute(["4000000000"]) == "10"
+    assert algo.validate(["4000000000"], "") is False
+    assert algo.solve(["4000000000"]) is None
 
 
 def test_poland_checksum() -> None:
