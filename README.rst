@@ -48,7 +48,7 @@ Features
 
 **National account numbers**
 
-* `validate`_ and compute the `national check digits`_ of domestic account numbers for 24 countries,
+* `validate`_ and compute the `national check digits`_ of domestic account numbers for 25 countries,
   with or without an IBAN, e.g. the check digit methods of German banks, the French RIB key or
   the Spanish *dígitos de control*
 

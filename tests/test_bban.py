@@ -52,6 +52,24 @@ def test_validate_national_checksum_kosovo() -> None:
         IBAN.from_bban("XK", "1212012345678907", validate_bban=True)
 
 
+def test_validate_croatian_national_checksum() -> None:
+    # The 7th digit checks the bank code and the last digit checks the account code.
+    assert BBAN("HR", "10010051863000160").validate_national_checksum() is True
+    for corrupted in ("10010061863000160", "10010051863000161"):
+        with pytest.raises(InvalidBBANChecksum):
+            BBAN("HR", corrupted).validate_national_checksum()
+        with pytest.raises(InvalidBBANChecksum):
+            IBAN.from_bban("HR", corrupted, validate_bban=True)
+
+
+@pytest.mark.parametrize("use_registry", [True, False])
+def test_random_croatian_bban_has_valid_national_checksum(use_registry: bool) -> None:
+    random = Random(42)  # noqa: S311
+    for _ in range(50):
+        bban = BBAN.random("HR", random=random, use_registry=use_registry)
+        assert bban.validate_national_checksum() is True
+
+
 @pytest.mark.parametrize("country_code", ["HU", "SE"])
 def test_validate_national_checksum_reports_a_missing_algorithm(country_code: str) -> None:
     # Both countries declare a national check-digit field (HU: 23-24, SE: 19-20) but have no

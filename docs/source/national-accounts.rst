@@ -80,6 +80,9 @@ The national check digits of the following countries are validated:
    * - Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia, Portugal, Serbia, Slovenia,
        Timor-Leste
      - ISO 7064 MOD 97-10 over the BBAN
+   * - Croatia
+     - ISO 7064 MOD 11,10, one check digit at the end of the bank code and one at the end of the
+       account code
    * - Czech Republic, Slovakia
      - Weighted MOD 11 over the account number prefix and the account number
    * - Estonia

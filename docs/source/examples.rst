@@ -186,7 +186,7 @@ and possibly the branch-code have the correct country-specific format. E.g.:
   ...
   InvalidChecksumDigits: Invalid checksum digits
 
-``schwifty`` can also validate the national check digits within the BBAN for 24 countries (see
+``schwifty`` can also validate the national check digits within the BBAN for 25 countries (see
 :doc:`national-accounts`). This validation is opt-in and can be used by providing the
 ``validate_bban`` parameter to the :class:`.IBAN` constructor or the :meth:`.IBAN.validate`-method.
 

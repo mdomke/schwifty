@@ -31,6 +31,10 @@ Added
   Yatırım Bankası to the Turkish bank registry. The bank codes come from the list of FAST
   participants of the Central Bank of the Republic of Türkiye, the BICs from the banks and the
   Banks Association of Türkiye.
+* The national check digits of Croatian account numbers are validated and computed. The bank code
+  and the account code both end with an ISO 7064 MOD 11,10 check digit, as defined in the decision
+  on transaction accounts of the Croatian National Bank (NN 13/2025). They were accepted without
+  being looked at before.
 
 Fixed
 ~~~~~
