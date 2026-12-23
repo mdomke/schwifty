@@ -105,9 +105,9 @@ The national check digits of the following countries are validated:
        code
 
 German banks choose one of the check digit methods defined by the Deutsche Bundesbank, which the
-bank registry records as :attr:`.Bank.checksum_algo`. Of the 91 methods in use, ``schwifty``
-implements the 54 that cover about 98% of all active German bank codes. The check digits of bank
-codes whose method isn't implemented are accepted as they are.
+bank registry records as :attr:`.Bank.checksum_algo`. ``schwifty`` implements every method that the
+registry uses, so the check digits of every active German bank code are verified. A test fails if a
+registry update introduces a method that isn't implemented yet.
 
 Where a country's BBAN format declares national check digits, but ``schwifty`` has no algorithm for
 them, e.g. in Hungary, the digits are accepted as they are. The check that didn't happen is
