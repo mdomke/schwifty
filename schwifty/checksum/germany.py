@@ -492,8 +492,10 @@ class Algorithm16(Algorithm06):
         [account_code] = components
         check_digit = self.compute(components)
         index = self.positions.check_digit - 1
-        if self.remainder == 1 and account_code[index - 1] == account_code[index]:
-            return True
+        if self.remainder == 1:
+            # There is no check digit for this remainder. The digit at its place has to
+            # repeat the one before it instead, so a 0 is only valid after another 0.
+            return account_code[index - 1] == account_code[index]
         return check_digit == account_code[index]
 
 

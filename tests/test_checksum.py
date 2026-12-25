@@ -639,6 +639,9 @@ def test_german_checksum_success(account_code: str, algorithm_name: str) -> None
         # Remainder 1 and a second digit outside {8, 9} is rejected.
         ("0000000060", "DE:25"),
         ("0000061011", "DE:23"),
+        # Remainder 1 only accepts a repeated digit, so 0 is not a check digit here.
+        ("0000000060", "DE:16"),
+        ("0000060012", "DE:23"),
         ("0001234567", "DE:13"),
         # Method 63 only accepts a leading zero.
         ("1123456600", "DE:63"),
