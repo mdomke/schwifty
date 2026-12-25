@@ -173,6 +173,9 @@ Fixed
 * :func:`schwifty.registry.get_banks_by_bic` finds the banks of a BIC given in lowercase, such as
   ``bkauatww`` or ``bkauatwwxxx``. It used to return an empty list for them, while
   :func:`schwifty.registry.get_sepa_schemes` already accepted lowercase BICs.
+* The German checksum methods ``16`` and ``23`` reject account codes with a remainder of 1 whose
+  check digit doesn't repeat the digit before it. A check digit of 0 used to be accepted for
+  them as well.
 
 `2026.11.3`_ - 2026/11/17
 -------------------------
