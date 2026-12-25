@@ -34,6 +34,11 @@ Added
 
 Fixed
 ~~~~~
+* ``IBAN``, ``BIC`` and ``BBAN`` no longer convert non-string values with ``str()`` in ``==`` and
+  ``<`` comparisons. Inheriting ``str``'s comparison and hash methods directly keeps ``==``/``!=``
+  and hash semantics consistent (so a numeric ``BBAN`` no longer compares both equal and unequal to
+  an ``int``), delegates properly to reflected methods like ``unittest.mock.ANY``, and raises
+  ``TypeError`` consistently when ordering against non-strings.
 * The German checksum methods no longer give wrong results when several threads validate IBANs
   or BBANs at the same time. The registered methods are shared by all threads and kept the
   remainder of a running check on the instance, so a concurrent check could overwrite it and a
