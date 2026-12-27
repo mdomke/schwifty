@@ -34,6 +34,8 @@ Added
 
 Fixed
 ~~~~~
+* ``registry.get_banks_by_bic()`` and ``registry.get_sepa_schemes()`` now accept BICs with
+  whitespace, such as the output of ``BIC.formatted``. Both lookups used to miss these BICs.
 * The German checksum methods no longer give wrong results when several threads validate IBANs
   or BBANs at the same time. The registered methods are shared by all threads and kept the
   remainder of a running check on the instance, so a concurrent check could overwrite it and a
