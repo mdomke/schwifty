@@ -92,6 +92,34 @@ def _split_branch_code(
         components[Component.BANK_CODE] = bank_code[:bank_code_length]
 
 
+def _validate_components(
+    country_code: str,
+    spec: IBANSpec,
+    values: Mapping[str, str],
+    *,
+    reject_foreign: bool = True,
+) -> None:
+    """Reject component names that would otherwise be silently dropped.
+
+    An unknown name is usually a typo, and a component the country's BBAN
+    does not have (such as a branch code for DE) cannot be honoured either;
+    generating a BBAN without it would produce a different account than the
+    caller asked for. Empty values are accepted, since ``IBAN.generate()``
+    always passes ``branch_code``, empty when not given.
+    """
+    for name, value in values.items():
+        if name not in {component.value for component in Component}:
+            raise exceptions.SchwiftyException(f"Unknown BBAN component {name!r}")
+        if (
+            reject_foreign
+            and common.clean(value)
+            and (not spec.has_positions or spec.positions[Component(name)].is_empty)
+        ):
+            raise exceptions.SchwiftyException(
+                f"{name!r} is not a BBAN component of {country_code}"
+            )
+
+
 _LENGTH_ERRORS = {
     Component.BANK_CODE: exceptions.InvalidBankCode,
     Component.BRANCH_CODE: exceptions.InvalidBranchCode,
@@ -166,6 +194,7 @@ class BBAN(common.Base):
         """
         country_code = common.clean(country_code)
         spec = _get_bban_spec(country_code)
+        _validate_components(country_code, spec, values, reject_foreign=spec.has_positions)
         if not spec.has_positions:
             raise exceptions.SchwiftyException(f"BBAN generation for {country_code} not supported")
 
@@ -239,6 +268,7 @@ class BBAN(common.Base):
 
         xeger = Xeger(random)
         spec = _get_bban_spec(country_code)
+        _validate_components(country_code, spec, values)
         bank: Bank | None
         lookup_by = spec.bic_lookup_components or [Component.BANK_CODE]
         if spec.has_positions and all(component in values for component in lookup_by):

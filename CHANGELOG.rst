@@ -60,6 +60,10 @@ Fixed
 * The German checksum methods 58 and 68 reject account codes with fewer than 6 digits, which the
   Bundesbank specification doesn't allow for these methods. Their check digits were checked like
   those of longer account codes before, so for example ``0000001430`` passed method 58.
+* ``BBAN.from_components()``, ``BBAN.random()``, ``IBAN.generate()`` and ``IBAN.random()`` reject
+  unknown component names and components the country's BBAN does not have, such as a
+  ``branch_code`` for ``DE``, instead of silently dropping them and generating a BBAN for a
+  different account than the caller asked for.
 
 `2026.11.4`_ - 2026/11/23
 -------------------------

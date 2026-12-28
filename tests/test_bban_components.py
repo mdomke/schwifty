@@ -199,3 +199,35 @@ def test_bban_random_with_seed_is_reproducible() -> None:
     assert first == second
     assert first.country_code == "ES"
     assert first.validate_national_checksum() is True
+
+
+def test_from_components_rejects_unknown_component() -> None:
+    # A misspelled component name must not be silently dropped, generating
+    # a BBAN (and IBAN) for a different account than the caller asked for.
+    with pytest.raises(exceptions.SchwiftyException, match="Unknown BBAN component 'acount_code'"):
+        BBAN.from_components("DE", bank_code="37040044", acount_code="0532013000")
+
+
+def test_generate_rejects_component_the_country_does_not_have() -> None:
+    # German BBANs have no branch code, so passing one must not be ignored.
+    with pytest.raises(
+        exceptions.SchwiftyException, match="'branch_code' is not a BBAN component of DE"
+    ):
+        IBAN.generate("DE", "37040044", "0532013000", branch_code="123456")
+
+
+def test_random_rejects_unknown_and_foreign_components() -> None:
+    with pytest.raises(exceptions.SchwiftyException, match="Unknown BBAN component 'acount_code'"):
+        BBAN.random("DE", acount_code="0532013000")
+    with pytest.raises(
+        exceptions.SchwiftyException, match="'branch_code' is not a BBAN component of DE"
+    ):
+        IBAN.random(country_code="DE", branch_code="123456")
+
+
+def test_from_components_accepts_empty_foreign_component() -> None:
+    # IBAN.generate() always passes branch_code, empty when not given.
+    bban = BBAN.from_components(
+        "DE", bank_code="37040044", branch_code="", account_code="0532013000"
+    )
+    assert str(bban) == "370400440532013000"
