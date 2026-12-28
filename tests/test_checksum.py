@@ -1148,6 +1148,22 @@ def test_german_checksum_57_variant_4_has_no_check_digit() -> None:
 
 
 @pytest.mark.parametrize(
+    ("account_code", "valid"),
+    [
+        # Variant 4: positions 3-4 between 01 and 12, positions 7-9 below 500.
+        ("1801001000", True),
+        ("1812001000", True),
+        ("1800001000", False),
+        ("1813001000", False),
+        ("1806004990", True),
+        ("1806005000", False),
+    ],
+)
+def test_german_checksum_57_variant_4_bounds(account_code: str, valid: bool) -> None:
+    assert algorithms["DE:57"].validate([account_code], "") is valid
+
+
+@pytest.mark.parametrize(
     ("account_code", "solved"),
     [
         # 6 and 7 digits: base number at positions 5 to 9, check digit at position 10.
