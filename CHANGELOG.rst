@@ -34,6 +34,9 @@ Added
 
 Fixed
 ~~~~~
+* The national accounts documentation said that ``schwifty`` implements 54 of the 91 German check
+  digit methods and covers about 98% of the active bank codes. Every method that the registry uses
+  is implemented, so the check digits of all active German bank codes are verified.
 * The German checksum methods no longer give wrong results when several threads validate IBANs
   or BBANs at the same time. The registered methods are shared by all threads and kept the
   remainder of a running check on the instance, so a concurrent check could overwrite it and a
