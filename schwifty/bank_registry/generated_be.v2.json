@@ -467,6 +467,16 @@
     {
       "country_code": "BE",
       "primary": true,
+      "bic": "",
+      "name": "Uitwisselingscentrum en Verrekening (U.C.V./C.E.C.)",
+      "short_name": "Uitwisselingscentrum en Verrekening (U.C.V./C.E.C.)",
+      "bank_codes": [
+        "139"
+      ]
+    },
+    {
+      "country_code": "BE",
+      "primary": true,
       "bic": "BCMCBEBB",
       "name": "Bancontact Payconiq Company",
       "short_name": "Bancontact Payconiq Company",

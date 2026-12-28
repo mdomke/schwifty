@@ -2795,14 +2795,6 @@
     "primary": false,
     "bic": "",
     "bank_code": "300346",
-    "name": "Відділення \"Центр-Одеське\" Акціонерного товариства \"Сенс Банк\"",
-    "short_name": "Joint-Stock Company \"Sense Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "300346",
     "name": "Відділення \"ЦГО-Ужгород\" Акціонерного товариства \"Сенс Банк\"",
     "short_name": "Joint-Stock Company \"Sense Bank\""
   },
@@ -4803,14 +4795,6 @@
     "primary": false,
     "bic": "",
     "bank_code": "305482",
-    "name": "Територіально відокремлене безбалансове відділення №10003/0491 філії - Дніпропетровського обласного управління акціонерного товариства \"Державний ощадний банк України\"",
-    "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "305482",
     "name": "Територіально відокремлене безбалансове відділення №10003/0427 філії - Дніпропетровського обласного управління акціонерного товариства \"Державний ощадний банк України\"",
     "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
   },
@@ -6419,14 +6403,6 @@
     "primary": false,
     "bic": "",
     "bank_code": "322669",
-    "name": "Територіально відокремлене безбалансове відділення №10026/022 філії - Головного управління по м. Києву та Київській області акціонерного товариства \"Державний ощадний банк України\"",
-    "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "322669",
     "name": "Територіально відокремлене безбалансове відділення №10026/0593 філії - Головного управління по м. Києву та Київській області акціонерного товариства \"Державний ощадний банк України\"",
     "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
   },
@@ -6763,6 +6739,14 @@
     "primary": false,
     "bic": "",
     "bank_code": "322669",
+    "name": "Територіально відокремлене безбалансове відділення №10026/062 філії - Головного управління по м.Києву та Київській області акціонерного товариства \"Державний ощадний банк України\"",
+    "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "322669",
     "name": "Територіально відокремлене безбалансове відділення №10026/0573 філії - Головного управління по м.Києву та Київській області акціонерного товариства \"Державний ощадний банк України\"",
     "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
   },
@@ -6892,14 +6876,6 @@
     "bic": "",
     "bank_code": "322669",
     "name": "Територіально відокремлене безбалансове відділення №10026/0688 філії - Головного управління по м. Києву та Київській області акціонерного товариства \"Державний ощадний банк України\"",
-    "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "322669",
-    "name": "Територіально відокремлене безбалансове відділення №10026/0189 філії - Головного управління по м. Києву та Київській області акціонерного товариства \"Державний ощадний банк України\"",
     "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
   },
   {
@@ -9059,14 +9035,6 @@
     "primary": false,
     "bic": "",
     "bank_code": "328845",
-    "name": "Територіально відокремлене безбалансове відділення №10015/0540 філії - Одеського обласного управління акціонерного товариства \"Державний ощадний банк України\"",
-    "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "328845",
     "name": "Територіально відокремлене безбалансове відділення №10015/0589 філії - Одеського обласного управління акціонерного товариства \"Державний ощадний банк України\"",
     "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
   },
@@ -9243,14 +9211,6 @@
     "primary": false,
     "bic": "",
     "bank_code": "328845",
-    "name": "Територіально відокремлене безбалансове відділення №10015/0603 філії - Одеського обласного управління акціонерного товариства \"Державний ощадний банк України\"",
-    "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "328845",
     "name": "Територіально відокремлене безбалансове відділення №10015/0386 філії - Одеського обласного управління акціонерного товариства \"Державний ощадний банк України\"",
     "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
   },
@@ -9420,14 +9380,6 @@
     "bic": "",
     "bank_code": "328845",
     "name": "Територіально відокремлене безбалансове відділення №10015/0568 філії - Одеського обласного управління акціонерного товариства \"Державний ощадний банк України\"",
-    "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "328845",
-    "name": "Територіально відокремлене безбалансове відділення №10015/0340 філії - Одеського обласного управління акціонерного товариства \"Державний ощадний банк України\"",
     "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
   },
   {
@@ -9691,14 +9643,6 @@
     "primary": false,
     "bic": "",
     "bank_code": "331467",
-    "name": "Територіально відокремлене безбалансове відділення №10016/0213 філії - Полтавського обласного управління акціонерного товариства \"Державний ощадний банк України\"",
-    "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "331467",
     "name": "Територіально відокремлене безбалансове відділення №10016/0125 філії - Полтавського обласного управління акціонерного товариства \"Державний ощадний банк України\"",
     "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
   },
@@ -9916,14 +9860,6 @@
     "bic": "",
     "bank_code": "333368",
     "name": "Територіально відокремлене безбалансове відділення №10017/090 філії - Рівненського обласного управління акціонерного товариства \"Державний ощадний банк України\"",
-    "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "333368",
-    "name": "Територіально відокремлене безбалансове відділення №10017/097 філії - Рівненського обласного управління акціонерного товариства \"Державний ощадний банк України\"",
     "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
   },
   {
@@ -10196,14 +10132,6 @@
     "bic": "",
     "bank_code": "333368",
     "name": "Територіально відокремлене безбалансове відділення №10017/037 філії - Рівненського обласного управління акціонерного товариства \"Державний ощадний банк України\"",
-    "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "335106",
-    "name": "Територіально відокремлене безбалансове відділення №10004/0284 філії - Донецького обласного управління акціонерного товариства \"Державний ощадний банк України\"",
     "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
   },
   {
@@ -11883,14 +11811,6 @@
     "primary": false,
     "bic": "",
     "bank_code": "354507",
-    "name": "Територіально відокремлене безбалансове відділення № 10023/056 філії - Черкаського обласного управління акціонерного товариства \"Державний ощадний банк України\"",
-    "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "354507",
     "name": "Територіально відокремлене безбалансове відділення № 10023/01 філії - Черкаського обласного управління акціонерного товариства \"Державний ощадний банк України\"",
     "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
   },
@@ -12100,14 +12020,6 @@
     "bic": "",
     "bank_code": "354507",
     "name": "Територіально відокремлене безбалансове відділення № 10023/043 філії - Черкаського обласного управління акціонерного товариства \"Державний ощадний банк України\"",
-    "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "354507",
-    "name": "Територіально відокремлене безбалансове відділення №10023/0367 філії - Черкаського обласного управління акціонерного товариства \"Державний ощадний банк України\"",
     "short_name": "Joint Stock Company \"State Savings Bank of Ukraine\""
   },
   {
@@ -12404,14 +12316,6 @@
     "bic": "",
     "bank_code": "300506",
     "name": "Відділення №42  АКЦІОНЕРНОГО ТОВАРИСТВА \"ПЕРШИЙ ІНВЕСТИЦІЙНИЙ БАНК\" м.Одеса",
-    "short_name": "JOINT STOCK COMPANY \"FIRST INVESTMENT BANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "300506",
-    "name": "Відділення №17 АКЦІОНЕРНОГО ТОВАРИСТВА \"ПЕРШИЙ ІНВЕСТИЦІЙНИЙ БАНК\" м. Київ",
     "short_name": "JOINT STOCK COMPANY \"FIRST INVESTMENT BANK\""
   },
   {
@@ -14304,6 +14208,14 @@
     "primary": false,
     "bic": "",
     "bank_code": "305299",
+    "name": "Відділення \"Черкаське №48\" акціонерного товариства комерційного банку \"ПриватБанк\"",
+    "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "305299",
     "name": "Відділення \"Західне №20\" акціонерного товариства комерційного банку \"ПриватБанк\"",
     "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
   },
@@ -14432,14 +14344,6 @@
     "primary": false,
     "bic": "",
     "bank_code": "305299",
-    "name": "Відділення №43 акціонерного товариства комерційного банку \"ПриватБанк\"",
-    "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "305299",
     "name": "Відділення \"П'яте столичне №22\" акціонерного товариства комерційного банку \"ПриватБанк\"",
     "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
   },
@@ -14537,14 +14441,6 @@
     "bic": "",
     "bank_code": "305299",
     "name": "Відділення \"Чернігівське №20\" акціонерного товариства комерційного банку \"ПриватБанк\"",
-    "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "305299",
-    "name": "Відділення \"Івано-Франківське №12\" акціонерного товариства комерційного банку \"ПриватБанк\"",
     "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
   },
   {
@@ -14753,14 +14649,6 @@
     "bic": "",
     "bank_code": "305299",
     "name": "Відділення \"Тернопільське №14\" акціонерного товариства комерційного банку \"ПриватБанк\"",
-    "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "305299",
-    "name": "Відділення \"Івано-Франківське №14\" акціонерного товариства комерційного банку \"ПриватБанк\"",
     "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
   },
   {
@@ -16208,14 +16096,6 @@
     "primary": false,
     "bic": "",
     "bank_code": "305299",
-    "name": "Відділення \"Закарпатське №9\" акціонерного товариства комерційного банку \"ПриватБанк\"",
-    "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "305299",
     "name": "Відділення \"Чернігівське №45\" акціонерного товариства комерційного банку \"ПриватБанк\"",
     "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
   },
@@ -16353,14 +16233,6 @@
     "bic": "",
     "bank_code": "305299",
     "name": "Відділення \"Кропивницьке №3\" акціонерного товариства комерційного банку \"ПриватБанк\"",
-    "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "305299",
-    "name": "Відділення \"Північно-західне №29\" акціонерного товариства комерційного банку \"ПриватБанк\"",
     "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
   },
   {
@@ -16648,14 +16520,6 @@
     "primary": false,
     "bic": "",
     "bank_code": "305299",
-    "name": "Відділення \"Третє Столичне №53\" акціонерного товариства комерційного банку \"ПриватБанк\"",
-    "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "305299",
     "name": "Відділення \"Сумське №3\" акціонерного товариства комерційного банку \"ПриватБанк\"",
     "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
   },
@@ -16729,14 +16593,6 @@
     "bic": "",
     "bank_code": "305299",
     "name": "Відділення \"Харківське №14\"  акціонерного товариства комерційного банку \"ПриватБанк\"",
-    "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "305299",
-    "name": "Відділення \"Одеське №74\" акціонерного товариства комерційного банку \"ПриватБанк\"",
     "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
   },
   {
@@ -17168,23 +17024,7 @@
     "primary": false,
     "bic": "",
     "bank_code": "305299",
-    "name": "Відділення \"Північно-західне №40\" акціонерного товариства комерційного банку \"ПриватБанк\"",
-    "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "305299",
     "name": "Відділення \"Premium Центр Столичний \"Поділ\" акціонерного товариства комерційного банку \"ПриватБанк\"",
-    "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "305299",
-    "name": "Відділення \"Харківське №42\"  акціонерного товариства комерційного банку \"ПриватБанк\"",
     "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
   },
   {
@@ -17649,14 +17489,6 @@
     "bic": "",
     "bank_code": "305299",
     "name": "Відділення \"Одеське №88\" акціонерного товариства комерційного банку \"ПриватБанк\"",
-    "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "305299",
-    "name": "Відділення \"Чернігівське №21\" акціонерного товариства комерційного банку \"ПриватБанк\"",
     "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
   },
   {
@@ -18992,14 +18824,6 @@
     "primary": false,
     "bic": "",
     "bank_code": "305299",
-    "name": "Відділення №146 акціонерного товариства комерційного банку \"ПриватБанк\"",
-    "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "305299",
     "name": "Відділення \"Четверте Столичне №35\" акціонерного товариства комерційного банку \"ПриватБанк\"",
     "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
   },
@@ -20328,14 +20152,6 @@
     "primary": false,
     "bic": "",
     "bank_code": "305299",
-    "name": "Відділення \"Івано-Франківське №18\" акціонерного товариства комерційного банку \"ПриватБанк\"",
-    "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "305299",
     "name": "Відділення \"Одеське №47\" акціонерного товариства комерційного банку \"ПриватБанк\"",
     "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
   },
@@ -20448,14 +20264,6 @@
     "primary": false,
     "bic": "",
     "bank_code": "305299",
-    "name": "Відділення \"Івано-Франківське №5\" акціонерного товариства комерційного банку \"ПриватБанк\"",
-    "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "305299",
     "name": "Відділення \"Хмельницьке №34\" акціонерного товариства комерційного банку \"ПриватБанк\"",
     "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
   },
@@ -20561,14 +20369,6 @@
     "bic": "",
     "bank_code": "305299",
     "name": "Відділення \"П'яте столичне №54\" акціонерного товариства комерційного банку \"ПриватБанк\"",
-    "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "305299",
-    "name": "Відділення \"Одеське №77\" акціонерного товариства комерційного банку \"ПриватБанк\"",
     "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
   },
   {
@@ -20904,14 +20704,6 @@
     "primary": false,
     "bic": "",
     "bank_code": "305299",
-    "name": "Відділення \"Четверте Столичне №92\" акціонерного товариства комерційного банку \"ПриватБанк\"",
-    "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "305299",
     "name": "Відділення \"Північно-західне №52\" акціонерного товариства комерційного банку \"ПриватБанк\"",
     "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
   },
@@ -20969,6 +20761,14 @@
     "bic": "",
     "bank_code": "305299",
     "name": "Відділення \"Четверте Столичне №28\" акціонерного товариства комерційного банку \"ПриватБанк\"",
+    "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "305299",
+    "name": "Відділення \"Березинка\" акціонерного товариства комерційного банку \"ПриватБанк\"",
     "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
   },
   {
@@ -21569,14 +21369,6 @@
     "bic": "",
     "bank_code": "305299",
     "name": "Відділення \"П'яте столичне №23\" акціонерного товариства комерційного банку \"ПриватБанк\"",
-    "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "305299",
-    "name": "Відділення \"Краматорське №1\"  акціонерного товариства комерційного банку \"ПриватБанк\"",
     "short_name": "Joint-Stock Company Commercial Bank \"PrivatBank\""
   },
   {
@@ -23643,14 +23435,6 @@
     "bic": "",
     "bank_code": "307770",
     "name": "ВІДДІЛЕННЯ \"ЦЕНТР ОБСЛУГОВУВАННЯ КЛІЄНТІВ №88 В М.ПОЛТАВА\" ПУБЛІЧНОГО АКЦІОНЕРНОГО ТОВАРИСТВА \"АКЦЕНТ-БАНК\"",
-    "short_name": "JOINT-STOCK COMPANY \"ACCENT-BANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "307770",
-    "name": "ВIДДIЛЕННЯ \"ЦЕНТР ОБСЛУГОВУВАННЯ КЛIЄНТIВ №537 В М.КИЇВ\" АКЦІОНЕРНОГО ТОВАРИСТВА \"АКЦЕНТ-БАНК\"",
     "short_name": "JOINT-STOCK COMPANY \"ACCENT-BANK\""
   },
   {
@@ -25870,14 +25654,6 @@
     "primary": false,
     "bic": "",
     "bank_code": "320478",
-    "name": "Відділення №277/20 ПУБЛІЧНОГО АКЦІОНЕРНОГО ТОВАРИСТВА АКЦІОНЕРНОГО БАНКУ \"УКРГАЗБАНК\"",
-    "short_name": "PUBLIC JOINT-STOCK COMPANY JOINT STOCK BANK \"UKRGASBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "320478",
     "name": "Відділення №219/15 ПУБЛІЧНОГО АКЦІОНЕРНОГО ТОВАРИСТВА АКЦІОНЕРНОГО БАНКУ \"УКРГАЗБАНК\"",
     "short_name": "PUBLIC JOINT-STOCK COMPANY JOINT STOCK BANK \"UKRGASBANK\""
   },
@@ -26159,14 +25935,6 @@
     "bic": "",
     "bank_code": "320478",
     "name": "Відділення №184/07 ПУБЛІЧНОГО АКЦІОНЕРНОГО ТОВАРИСТВА АКЦІОНЕРНОГО БАНКУ \"УКРГАЗБАНК\"",
-    "short_name": "PUBLIC JOINT-STOCK COMPANY JOINT STOCK BANK \"UKRGASBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "320478",
-    "name": "Відділення №320/04 ПУБЛІЧНОГО АКЦІОНЕРНОГО ТОВАРИСТВА АКЦІОНЕРНОГО БАНКУ \"УКРГАЗБАНК\"",
     "short_name": "PUBLIC JOINT-STOCK COMPANY JOINT STOCK BANK \"UKRGASBANK\""
   },
   {
@@ -27131,16 +26899,16 @@
     "primary": true,
     "bic": "",
     "bank_code": "321723",
-    "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"БТА БАНК\"",
-    "short_name": "JOINT-STOCK COMPANY \"BTA BANK\""
+    "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"НоваБанк\"",
+    "short_name": "JOINT-STOCK COMPANY \"NovaBank\""
   },
   {
     "country_code": "UA",
     "primary": false,
     "bic": "",
     "bank_code": "321723",
-    "name": "Відділення №1 АКЦІОНЕРНОГО ТОВАРИСТВА  \"БТА БАНК\"",
-    "short_name": "JOINT-STOCK COMPANY \"BTA BANK\""
+    "name": "Відділення №1 АКЦІОНЕРНОГО ТОВАРИСТВА  \"НоваБанк\"",
+    "short_name": "JOINT-STOCK COMPANY \"NovaBank\""
   },
   {
     "country_code": "UA",
@@ -28623,14 +28391,6 @@
     "primary": false,
     "bic": "",
     "bank_code": "325990",
-    "name": "Подільське відділення Акціонерного товариства «ОКСІ БАНК»",
-    "short_name": "Joint Stock Company \"OKCI BANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "325990",
     "name": "Ковельське відділення Акціонерного товариства \"ОКСІ БАНК\"",
     "short_name": "Joint Stock Company \"OKCI BANK\""
   },
@@ -29634,14 +29394,6 @@
     "primary": false,
     "bic": "",
     "bank_code": "331489",
-    "name": "Відділення № 31 Акціонерного товариства \"Полтава-банк\" в м. Полтава",
-    "short_name": "Joint Stock Company \"Poltava-bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "331489",
     "name": "Відділення \"Черкаське регіональне управління Акціонерного товариства \"Полтава-банк\"",
     "short_name": "Joint Stock Company \"Poltava-bank\""
   },
@@ -30189,14 +29941,6 @@
     "bic": "",
     "bank_code": "334851",
     "name": "ВІДДІЛЕННЯ №4 АКЦІОНЕРНОГО ТОВАРИСТВА \"ПЕРШИЙ УКРАЇНСЬКИЙ МІЖНАРОДНИЙ БАНК\" В М.КРИВИЙ РІГ",
-    "short_name": "JOINT STOCK COMPANY \"FIRST UKRAINIAN INTERNATIONAL BANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "334851",
-    "name": "ВІДДІЛЕННЯ №5 АКЦІОНЕРНОГО ТОВАРИСТВА \"ПЕРШИЙ УКРАЇНСЬКИЙ МІЖНАРОДНИЙ БАНК\" В М. ДНІПРО",
     "short_name": "JOINT STOCK COMPANY \"FIRST UKRAINIAN INTERNATIONAL BANK\""
   },
   {
@@ -31132,14 +30876,6 @@
     "primary": false,
     "bic": "",
     "bank_code": "334851",
-    "name": "ВІДДІЛЕННЯ № 53 АКЦІОНЕРНОГО ТОВАРИСТВА «ПЕРШИЙ УКРАЇНСЬКИЙ МІЖНАРОДНИЙ БАНК» В М.КИЇВ",
-    "short_name": "JOINT STOCK COMPANY \"FIRST UKRAINIAN INTERNATIONAL BANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "334851",
     "name": "ВІДДІЛЕННЯ №34 АКЦІОНЕРНОГО ТОВАРИСТВА \"ПЕРШИЙ УКРАЇНСЬКИЙ МІЖНАРОДНИЙ БАНК\" В М.КИЇВ",
     "short_name": "JOINT STOCK COMPANY \"FIRST UKRAINIAN INTERNATIONAL BANK\""
   },
@@ -31715,590 +31451,6 @@
   {
     "country_code": "UA",
     "primary": true,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Акціонерне товариство \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Харківське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Івано-Франківське відділення № 4 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Миколаївське відділення № 2 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Галицьке відділення  Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Одеське відділення №2 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Житомирське відділення №1 Публічного акціонерного товариства  \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Львівське відділення №1 Публічного акціонерного  товариства\"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Одеське відділення № 3 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Львівське відділення №5 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Київське відділення № 8 Акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Самбірське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Чернігівське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Київське відділення № 4 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Стрийське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Тернопільське відділення Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Дніпровське відділення № 5 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Чернівецьке відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Болехівське відділення Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Івано-Франківське відділення № 7 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Хмельницьке відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Калуське відділення Публічного акціонерного товариства  \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Надвірнянське відділення  Публічного акціонерного товариства \"ІдеяБанк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Черкаське відділення № 1 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Київське відділення № 10 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Київське відділення №5 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Харківське відділення №4 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Долинське відділення Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Луцьке відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Запорізьке відділення № 2 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Кропивницьке відділення № 1 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Львівське відділення №4 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Косівське відділення Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Богородчанське відділення Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Тлумацьке відділення Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Харківське відділення №6 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Івано-Франківське відділення №8 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Харківське відділення №2 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Ужгородське відділення №1 Публічного акціонерного товариства  \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Білоцерківське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Дрогобицьке відділення Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Павлоградське відділення №1 Акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Рівненське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Вінницьке відділення №2 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Відділення Публічного акціонерного товариства \"Ідея Банк\" у м. Дубно",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Снятинське відділення Публічного акціонерного товариства \"ІдеяБанк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Київське відділення №15 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Харківське відділення № 8 \"Бізнес-Центр\" Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Дніпровське відділення №2 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Одеське відділення №1 Публічного акціонерного товариства \"ІдеяБанк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Криворізьке відділення № 2 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Київське відділення № 7 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Запорізьке відділення № 1 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Київське відділення № 12 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Коломийське відділення  Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Бурштинське відділення Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Дніпровське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Львівське відділення №3 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Сумське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Криворізьке відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Київське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Київське відділення №13 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Полтавське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Харківське відділення № 5 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Кременчуцьке відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Відділення Публічного акціонерного товариства \"Ідея Банк\" у м. Мукачево",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Івано-Франківське відділення № 6 Публічного акціонерного товариства  \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Київське відділення № 6 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Дніпровське відділення №4 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Київське відділення №3 Публічного акціонерного товариства  \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Кам'янське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Київське відділення № 9 Публічного акціонерного товариства \"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "336310",
-    "name": "Шептицьке відділення Акціонерного товариства\"Ідея Банк\"",
-    "short_name": "Joint-Stock Company \"Idea Bank\""
-  },
-  {
-    "country_code": "UA",
-    "primary": true,
     "status": "closed",
     "bic": "",
     "bank_code": "339038",
@@ -32601,638 +31753,6 @@
     "bank_code": "339072",
     "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"РВС БАНК\"",
     "short_name": "АТ \"РВС БАНК\""
-  },
-  {
-    "country_code": "UA",
-    "primary": true,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Київське відділення №48 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Вінницьке відділення №104 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Луцьке відділення №44 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Львівське відділення № 99 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Запорізьке відділення №17 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Київське відділення №151 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Київське відділення №79 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Полтавське відділення №31 АКЦІОНЕРНОГО ТОВАРИСТВА  \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Харківське відділення №23 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Львівське відділення №111 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Львівське відділення № 102 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Львівське відділення №118 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Стрийське відділення №89 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Київське відділення №161АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Хмельницьке відділення №47 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Ужгородське відділення № 76  АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Дніпровське відділення №81 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Київське відділення №82 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Центральне ВІП відділення АКЦІОНЕРНОГО ТОВАРИСТВА “ТАСКОМБАНК”",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Дніпровське відділення №57 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Миколаївське відділення №19 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Львівське відділення №135 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Кам'янське відділення № 33 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Вінницьке відділення №58 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Уманське відділення №66 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Запорізьке відділення №5 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Київське відділення №65  АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Черкаське відділення №13 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Кропивницьке відділення №34 АКЦІОНЕРНОГО ТОВАРИСТВА  \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Запорізьке відділення №3 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Львівське відділення №22 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Дніпровське відділення №120 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Чернівецьке відділення №12 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Івано-Франківське відділення №49 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Львівське відділення № 106 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Житомирське відділення № 26 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Запорізьке відділення №4 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Полтавське відділення №116 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Дніпровське відділення №7 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Київське відділення №117 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Одеське відділення №56 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Харківське відділення №30 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Запорізьке відділення №24 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Сумське відділення №51 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Криворізьке відділення №124 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Київське відділення №46 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Мукачівське відділення №70 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Хустське відділення №94 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Тернопільське відділення №35 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Самарівське відділення №132 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Рівненське відділення №42 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Київське відділення №15 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Криворізьке відділення №18 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Київське відділення №68 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Київське відділення №163 АКЦІОНЕРНЕ ТОВАРИСТВО \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Київське відділення №52 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Одеське відділення №133 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Дніпровське відділення №77 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Кам'янець-Подільське відділення №160 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Білоцерківське відділення №50 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Львівське відділення №54 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Київське відділення № 165 АКЦІОНЕРНЕ ТОВАРИСТВО \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Київське відділення №69 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Одеське відділення №25 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Київське відділення №37 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Київське відділення №61  АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Харківське відділення №166 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Київське відділення №36 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Львівське відділення №32 АКЦІОНЕРНОГО ТОВАРИСТВА  \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Львівське відділення №114 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Подільське відділення № 27 АКЦІОНЕРНОГО ТОВАРИСТВА  \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Броварське відділення №67 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Виноградівське відділення №95 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Одеське відділення №16 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Центральне відділення АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Львівське відділення № 85 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Київське відділення № 88  АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "339500",
-    "name": "Кременчуцьке відділення №20 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
-    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\""
   },
   {
     "country_code": "UA",
@@ -35681,8 +34201,8 @@
     "primary": true,
     "bic": "",
     "bank_code": "370140",
-    "name": "ПРИВАТНЕ АКЦІОНЕРНЕ ТОВАРИСТВО  “ПЕРЕХІДНИЙ БАНК “ЮТЕ БАНК”",
-    "short_name": "PRIVATE JOINT STOCK COMPANY “BRIDGE BANK “IUTE BANK”"
+    "name": "АКЦІОНЕРНЕ ТОВАРИСТВО “ЮТЕ БАНК”",
+    "short_name": "JOINT STOCK COMPANY “IUTE BANK”"
   },
   {
     "country_code": "UA",
@@ -35900,22 +34420,6 @@
     "bic": "",
     "bank_code": "380281",
     "name": "Київське регіональне відділення АКЦІОНЕРНОГО ТОВАРИСТВА \"БАНК ІНВЕСТИЦІЙ ТА ЗАОЩАДЖЕНЬ\"",
-    "short_name": "JOINT STOCK COMPANY \"BANK FOR INVESTMENTS AND SAVINGS\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "380281",
-    "name": "Луцьке відділення №1 АКЦІОНЕРНОГО ТОВАРИСТВА \"БАНК ІНВЕСТИЦІЙ ТА ЗАОЩАДЖЕНЬ\"",
-    "short_name": "JOINT STOCK COMPANY \"BANK FOR INVESTMENTS AND SAVINGS\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "380281",
-    "name": "Київське відділення №10 АКЦІОНЕРНОГО ТОВАРИСТВА \"БАНК ІНВЕСТИЦІЙ ТА ЗАОЩАДЖЕНЬ\"",
     "short_name": "JOINT STOCK COMPANY \"BANK FOR INVESTMENTS AND SAVINGS\""
   },
   {
@@ -37053,14 +35557,6 @@
     "primary": false,
     "bic": "",
     "bank_code": "380634",
-    "name": "Відділення №157 у с. Зимна Вода ПУБЛІЧНОГО АКЦІОНЕРНОГО ТОВАРИСТВА \"КОМЕРЦІЙНИЙ БАНК \"АКОРДБАНК\"",
-    "short_name": "\"COMMERCIAL BANK \"ACCORDBANK\", PUBLIC JOINT-STOCK COMPANY"
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "380634",
     "name": "Відділення №106 КЕШ ЦЕНТР у м.Вінниці ПУБЛІЧНОГО АКЦІОНЕРНОГО ТОВАРИСТВА \"КОМЕРЦІЙНИЙ БАНК \"АКОРДБАНК\"",
     "short_name": "\"COMMERCIAL BANK \"ACCORDBANK\", PUBLIC JOINT-STOCK COMPANY"
   },
@@ -37669,6 +36165,14 @@
     "primary": false,
     "bic": "",
     "bank_code": "380634",
+    "name": "Відділення №189 у м. Рівне ПУБЛІЧНОГО АКЦІОНЕРНОГО ТОВАРИСТВА \"КОМЕРЦІЙНИЙ БАНК \"АКОРДБАНК\"",
+    "short_name": "\"COMMERCIAL BANK \"ACCORDBANK\", PUBLIC JOINT-STOCK COMPANY"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "380634",
     "name": "Відділення №70 у м.Кривому Розі ПУБЛІЧНОГО АКЦІОНЕРНОГО ТОВАРИСТВА \"КОМЕРЦІЙНИЙ БАНК \"АКОРДБАНК\"",
     "short_name": "\"COMMERCIAL BANK \"ACCORDBANK\", PUBLIC JOINT-STOCK COMPANY"
   },
@@ -37790,6 +36294,14 @@
     "bic": "",
     "bank_code": "380634",
     "name": "Відділення №170 у с. Софіївська Борщагівка ПУБЛІЧНОГО АКЦІОНЕРНОГО ТОВАРИСТВА \"КОМЕРЦІЙНИЙ БАНК \"АКОРДБАНК\"",
+    "short_name": "\"COMMERCIAL BANK \"ACCORDBANK\", PUBLIC JOINT-STOCK COMPANY"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "380634",
+    "name": "Відділення №186 у м. Луцьку ПУБЛІЧНОГО АКЦІОНЕРНОГО ТОВАРИСТВА \"КОМЕРЦІЙНИЙ БАНК \"АКОРДБАНК\"",
     "short_name": "\"COMMERCIAL BANK \"ACCORDBANK\", PUBLIC JOINT-STOCK COMPANY"
   },
   {
@@ -38062,14 +36574,6 @@
     "bic": "",
     "bank_code": "380645",
     "name": "Львівське відділення №1 АКЦІОНЕРНОГО ТОВАРИСТВА \"БАНК 3/4\"",
-    "short_name": "JOINT STOCK COMPANY \"BANK 3/4\""
-  },
-  {
-    "country_code": "UA",
-    "primary": false,
-    "bic": "",
-    "bank_code": "380645",
-    "name": "Відділення №4 АКЦІОНЕРНОГО ТОВАРИСТВА \"БАНК 3/4\"",
     "short_name": "JOINT STOCK COMPANY \"BANK 3/4\""
   },
   {
@@ -39127,6 +37631,663 @@
   },
   {
     "country_code": "UA",
+    "primary": true,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Акціонерне товариство \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Харківське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Івано-Франківське відділення № 4 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Миколаївське відділення № 2 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Галицьке відділення  Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Одеське відділення №2 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Житомирське відділення №1 Публічного акціонерного товариства  \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Львівське відділення №1 Публічного акціонерного  товариства\"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Одеське відділення № 3 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Львівське відділення №5 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Київське відділення № 8 Акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Самбірське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Чернігівське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Київське відділення № 4 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Стрийське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Тернопільське відділення Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Дніпровське відділення № 5 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Чернівецьке відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Болехівське відділення Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Івано-Франківське відділення № 7 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Хмельницьке відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Калуське відділення Публічного акціонерного товариства  \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Надвірнянське відділення  Публічного акціонерного товариства \"ІдеяБанк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Черкаське відділення № 1 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Київське відділення № 10 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Київське відділення №5 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Харківське відділення №4 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Долинське відділення Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Луцьке відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Запорізьке відділення № 2 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Кропивницьке відділення № 1 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Львівське відділення №4 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Косівське відділення Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Богородчанське відділення Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Тлумацьке відділення Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Харківське відділення №6 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Івано-Франківське відділення №8 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Харківське відділення №2 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Ужгородське відділення №1 Публічного акціонерного товариства  \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Білоцерківське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Дрогобицьке відділення Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Павлоградське відділення №1 Акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Рівненське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Вінницьке відділення №2 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Відділення Публічного акціонерного товариства \"Ідея Банк\" у м. Дубно",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Снятинське відділення Публічного акціонерного товариства \"ІдеяБанк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Київське відділення №15 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Харківське відділення № 8 \"Бізнес-Центр\" Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Дніпровське відділення №2 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Одеське відділення №1 Публічного акціонерного товариства \"ІдеяБанк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Криворізьке відділення № 2 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Київське відділення № 7 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Запорізьке відділення № 1 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Київське відділення № 12 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Коломийське відділення  Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Бурштинське відділення Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Дніпровське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Львівське відділення №3 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Сумське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Криворізьке відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Київське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Київське відділення №13 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Полтавське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Харківське відділення № 5 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Кременчуцьке відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Відділення Публічного акціонерного товариства \"Ідея Банк\" у м. Мукачево",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Івано-Франківське відділення № 6 Публічного акціонерного товариства  \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Київське відділення № 6 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Дніпровське відділення №4 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Київське відділення №3 Публічного акціонерного товариства  \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Кам'янське відділення №1 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Київське відділення № 9 Публічного акціонерного товариства \"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "336310",
+    "name": "Шептицьке відділення Акціонерного товариства\"Ідея Банк\"",
+    "short_name": "Joint-Stock Company \"Idea Bank\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
     "primary": false,
     "bic": null,
     "bank_code": "336677",
@@ -39456,6 +38617,717 @@
     "bank_code": "339016",
     "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"БАНК \"ПОРТАЛ\"",
     "short_name": "JSC \"BANK \"PORTAL\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": true,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Київське відділення №48 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Вінницьке відділення №104 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Луцьке відділення №44 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Львівське відділення № 99 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Запорізьке відділення №17 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Київське відділення №151 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Київське відділення №79 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Полтавське відділення №31 АКЦІОНЕРНОГО ТОВАРИСТВА  \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Харківське відділення №23 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Львівське відділення №111 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Львівське відділення № 102 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Львівське відділення №118 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Стрийське відділення №89 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Київське відділення №161АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Хмельницьке відділення №47 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Ужгородське відділення № 76  АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Дніпровське відділення №81 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Київське відділення №82 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Центральне ВІП відділення АКЦІОНЕРНОГО ТОВАРИСТВА “ТАСКОМБАНК”",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Дніпровське відділення №57 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Миколаївське відділення №19 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Львівське відділення №135 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Кам'янське відділення № 33 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Вінницьке відділення №58 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Уманське відділення №66 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Запорізьке відділення №5 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Київське відділення №65  АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Черкаське відділення №13 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Кропивницьке відділення №34 АКЦІОНЕРНОГО ТОВАРИСТВА  \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Запорізьке відділення №3 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Львівське відділення №22 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Дніпровське відділення №120 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Чернівецьке відділення №12 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Івано-Франківське відділення №49 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Львівське відділення № 106 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Житомирське відділення № 26 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Запорізьке відділення №4 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Полтавське відділення №116 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Дніпровське відділення №7 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Київське відділення №117 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Одеське відділення №56 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Харківське відділення №30 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Запорізьке відділення №24 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Сумське відділення №51 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Криворізьке відділення №124 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Київське відділення №46 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Мукачівське відділення №70 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Хустське відділення №94 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Тернопільське відділення №35 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Самарівське відділення №132 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Рівненське відділення №42 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Київське відділення №15 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Криворізьке відділення №18 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Київське відділення №68 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Київське відділення №163 АКЦІОНЕРНЕ ТОВАРИСТВО \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Київське відділення №52 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Одеське відділення №133 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Дніпровське відділення №77 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Кам'янець-Подільське відділення №160 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Білоцерківське відділення №50 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Львівське відділення №54 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Київське відділення № 165 АКЦІОНЕРНЕ ТОВАРИСТВО \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Київське відділення №69 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Одеське відділення №25 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Київське відділення №37 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Київське відділення №61  АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Харківське відділення №166 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Київське відділення №36 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Львівське відділення №32 АКЦІОНЕРНОГО ТОВАРИСТВА  \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Львівське відділення №114 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Подільське відділення № 27 АКЦІОНЕРНОГО ТОВАРИСТВА  \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Броварське відділення №67 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Виноградівське відділення №95 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Одеське відділення №16 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Центральне відділення АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Львівське відділення № 85 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Київське відділення № 88  АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
+    "status": "delisted"
+  },
+  {
+    "country_code": "UA",
+    "primary": false,
+    "bic": "",
+    "bank_code": "339500",
+    "name": "Кременчуцьке відділення №20 АКЦІОНЕРНОГО ТОВАРИСТВА \"ТАСКОМБАНК\"",
+    "short_name": "JOINT STOCK COMPANY \"TASCOMBANK\"",
     "status": "delisted"
   },
   {

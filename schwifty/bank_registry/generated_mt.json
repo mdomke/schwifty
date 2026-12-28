@@ -156,8 +156,8 @@
     "primary": true,
     "bic": "FNFIMTMM",
     "bank_code": "FNFI",
-    "name": "Finby Finance Limited",
-    "short_name": "Finby Finance Limited"
+    "name": "FINBY FINANCE LIMITED",
+    "short_name": "FINBY FINANCE LIMITED"
   },
   {
     "country_code": "MT",
@@ -244,8 +244,8 @@
     "primary": true,
     "bic": "MMEBMTMT",
     "bank_code": "MMEB",
-    "name": "HSBC BANK MALTA PLC",
-    "short_name": "HSBC BANK MALTA PLC"
+    "name": "HSBC BANK MALTA",
+    "short_name": "HSBC BANK MALTA"
   },
   {
     "country_code": "MT",
