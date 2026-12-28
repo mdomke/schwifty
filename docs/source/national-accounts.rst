@@ -94,7 +94,8 @@ The national check digits of the following countries are validated:
      - Weights 9-7-3-1, one check digit over the bank and branch code and one over the account
        number
    * - Iceland
-     - Check digit of the account holder's national identification number (*kennitala*)
+     - Check digit of the account holder's national identification number (*kennitala*), only for
+       organisations. The numbers of individuals have been issued without one since December 2026
    * - Italy, San Marino
      - CIN (*Control Internal Number*)
    * - Mauritania, Tunisia
