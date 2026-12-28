@@ -2,7 +2,7 @@
 
 The existing suite covers the German methods as well as the Belgian and
 Norwegian defaults in depth. This module covers the remaining registered
-algorithms (FR/MC, ES, IT/SM, CZ/SK, EE, FI, IS, PL and the ISO 7064
+algorithms (FR/MC, ES, HU, IT/SM, CZ/SK, EE, FI, IS, PL and the ISO 7064
 mod-97-10 group) plus the shared helpers in :mod:`schwifty.checksum`.
 """
 
@@ -51,6 +51,7 @@ def test_registered_non_german_algorithms() -> None:
         "ES",
         "FI",
         "FR",
+        "HU",
         "IS",
         "IT",
         "MC",
@@ -150,6 +151,27 @@ def test_finland_checksum() -> None:
     assert algo.compute(components) == "5"
     assert algo.validate(components, "5") is True
     assert algo.validate(components, "6") is False
+
+
+@pytest.mark.parametrize(
+    ("components", "check_digit"),
+    [
+        (["117", "7301", "6111110180000000"], "0"),  # 16 digits, example of the IBAN registry
+        (["100", "3200", "0010760190000000"], "0"),  # 16 digits, tax authority
+        (["100", "3200", "0060592390906005"], "6"),  # 24 digits, tax authority
+        (["109", "1800", "1000000047012000"], "8"),  # 24 digits, UniCredit
+    ],
+)
+def test_hungary_checksum(components: list[str], check_digit: str) -> None:
+    algo = algorithms["HU:default"]
+    assert algo.compute(components) == check_digit
+    assert algo.validate(components, check_digit) is True
+    assert algo.validate(components, str((int(check_digit) + 1) % 10)) is False
+    # The first digit of the account code is the check digit of the bank and branch code.
+    bank_code, branch_code, account_code = components
+    wrong = str((int(account_code[0]) + 1) % 10) + account_code[1:]
+    assert algo.validate([bank_code, branch_code, wrong], check_digit) is False
+    assert algo.solve([bank_code, branch_code, wrong]) == components
 
 
 def test_iceland_checksum() -> None:
