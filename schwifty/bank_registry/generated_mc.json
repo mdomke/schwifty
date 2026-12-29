@@ -134,5 +134,13 @@
     "bank_code": "24349",
     "name": "Banque J. Safra Sarasin (Monaco) SA",
     "short_name": "Banque J. Safra Sarasin (Monaco) SA"
+  },
+  {
+    "country_code": "MC",
+    "primary": true,
+    "bic": "",
+    "bank_code": "92728",
+    "name": "UNION BANCAIRE PRIV\u00c9E, UBP (MONACO) S.A.M.",
+    "short_name": "UNION BANCAIRE PRIV\u00c9E, UBP (MONACO) S.A.M."
   }
 ]

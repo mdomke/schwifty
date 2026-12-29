@@ -711,6 +711,15 @@
     "checksum_algo": "17"
   },
   {
+    "bank_code": "10110601",
+    "name": "Quirin Privatbank",
+    "short_name": "Quirin Privatbank in Berlin",
+    "bic": "QUBKDEB2XXX",
+    "primary": true,
+    "country_code": "DE",
+    "checksum_algo": "09"
+  },
+  {
     "bank_code": "10120100",
     "name": "Weberbank",
     "short_name": "Weberbank",
@@ -3259,7 +3268,7 @@
     "bic": "MCRDDEHHXXX",
     "primary": true,
     "country_code": "DE",
-    "checksum_algo": "C3"
+    "checksum_algo": "09"
   },
   {
     "bank_code": "20030600",
@@ -4185,7 +4194,7 @@
     "bank_code": "20130600",
     "name": "BAWAG Niederlassung Deutschland",
     "short_name": "BAWAG Niederlassung DE",
-    "bic": "BARCDEHAXXX",
+    "bic": "SWBSDEHAXXX",
     "primary": true,
     "country_code": "DE",
     "checksum_algo": "09"
@@ -4310,8 +4319,8 @@
   },
   {
     "bank_code": "20230600",
-    "name": "Isbank Berlin",
-    "short_name": "Isbank Berlin",
+    "name": "Isbank Filiale Berlin",
+    "short_name": "Isbank Filiale Berlin",
     "bic": "ISBKDEFXXXX",
     "primary": true,
     "country_code": "DE",
@@ -6794,8 +6803,8 @@
   },
   {
     "bank_code": "25090900",
-    "name": "PSD Bank",
-    "short_name": "PSD Bank Hannover",
+    "name": "PSD Bank -alt-",
+    "short_name": "PSD Bank Hannover -alt-",
     "bic": "GENODEF1P09",
     "primary": true,
     "country_code": "DE",
@@ -8371,7 +8380,7 @@
   {
     "bank_code": "27032500",
     "name": "Bankhaus C. L. Seeliger",
-    "short_name": "Seeligerbank Wolfenb\u00fcttel",
+    "short_name": "Seeliger Bank",
     "bic": "BCLSDE21XXX",
     "primary": true,
     "country_code": "DE",
@@ -10962,8 +10971,8 @@
   },
   {
     "bank_code": "30160213",
-    "name": "Volksbank D\u00fcsseldorf Neuss",
-    "short_name": "VB D\u00fcsseldorf Neuss",
+    "name": "Volksbank D\u00fcsseldorf Neuss -alt-",
+    "short_name": "VB D\u00fcsseldorf Neuss -alt-",
     "bic": "GENODED1DNE",
     "primary": true,
     "country_code": "DE",
@@ -10971,8 +10980,8 @@
   },
   {
     "bank_code": "30160266",
-    "name": "Volksbank D\u00fcsseldorf Neuss (Gf GAA)",
-    "short_name": "VB D\u00fcsseldorf Neuss",
+    "name": "Volksbank D\u00fcsseldorf Neuss (Gf GAA) -alt-",
+    "short_name": "VB D\u00fcsseldorf Neuss -alt-",
     "bic": "GENODED1DNE",
     "primary": true,
     "country_code": "DE",
@@ -11160,8 +11169,8 @@
   },
   {
     "bank_code": "31062154",
-    "name": "Volksbank Br\u00fcggen-Nettetal",
-    "short_name": "Volksbank Br\u00fcggen-Nettetal",
+    "name": "Volksbank Br\u00fcggen-Nettetal -alt-",
+    "short_name": "VB Br\u00fcggen-Nettetal -alt-",
     "bic": "GENODED1KBN",
     "primary": true,
     "country_code": "DE",
@@ -11407,8 +11416,8 @@
   },
   {
     "bank_code": "32060362",
-    "name": "Volksbank Krefeld",
-    "short_name": "Volksbank Krefeld",
+    "name": "Volksbank D\u00fcsseldorf Krefeld Neuss",
+    "short_name": "VB D\u00fcsseldorf Krefeld Neuss",
     "bic": "GENODED1HTK",
     "primary": true,
     "country_code": "DE",
@@ -13223,8 +13232,8 @@
   },
   {
     "bank_code": "37069302",
-    "name": "Volksbank Heinsberg",
-    "short_name": "Volksbank Heinsberg",
+    "name": "Volksbank im Westen",
+    "short_name": "Volksbank im Westen",
     "bic": "GENODED1HRB",
     "primary": false,
     "country_code": "DE",
@@ -13290,8 +13299,8 @@
   },
   {
     "bank_code": "37069354",
-    "name": "Volksbank Heinsberg",
-    "short_name": "Volksbank Heinsberg",
+    "name": "Volksbank im Westen",
+    "short_name": "Volksbank im Westen",
     "bic": "GENODED1HRB",
     "primary": false,
     "country_code": "DE",
@@ -13339,8 +13348,8 @@
   },
   {
     "bank_code": "37069412",
-    "name": "Volksbank Heinsberg",
-    "short_name": "Volksbank Heinsberg",
+    "name": "Volksbank im Westen",
+    "short_name": "Volksbank im Westen",
     "bic": "GENODED1HRB",
     "primary": true,
     "country_code": "DE",
@@ -14616,8 +14625,8 @@
   },
   {
     "bank_code": "39060180",
-    "name": "Aachener Bank",
-    "short_name": "Aachener Bank",
+    "name": "Aachener Bank -alt-",
+    "short_name": "Aachener Bank -alt-",
     "bic": "GENODED1AAC",
     "primary": true,
     "country_code": "DE",
@@ -14625,8 +14634,8 @@
   },
   {
     "bank_code": "39061981",
-    "name": "Volksbank Heinsberg",
-    "short_name": "Volksbank Heinsberg",
+    "name": "Volksbank im Westen",
+    "short_name": "Volksbank im Westen",
     "bic": "GENODED1HRB",
     "primary": false,
     "country_code": "DE",
@@ -15381,8 +15390,8 @@
   },
   {
     "bank_code": "40153768",
-    "name": "Verbundsparkasse Emsdetten Ochtrup",
-    "short_name": "Sparkasse Emsdetten Ochtrup",
+    "name": "Verbundsparkasse Emsdetten Ochtrup -alt-",
+    "short_name": "Spk Emsdetten Ochtrup -alt-",
     "bic": "WELADED1EMS",
     "primary": true,
     "country_code": "DE",
@@ -15399,8 +15408,8 @@
   },
   {
     "bank_code": "40154476",
-    "name": "Stadtsparkasse Lengerich",
-    "short_name": "St Spk Lengerich",
+    "name": "Stadtsparkasse Lengerich -alt-",
+    "short_name": "St Spk Lengerich -alt-",
     "bic": "WELADED1LEN",
     "primary": true,
     "country_code": "DE",
@@ -15534,8 +15543,8 @@
   },
   {
     "bank_code": "40350005",
-    "name": "Stadtsparkasse Rheine",
-    "short_name": "St Spk Rheine",
+    "name": "Stadtsparkasse Rheine -alt-",
+    "short_name": "St Spk Rheine -alt-",
     "bic": "WELADED1RHN",
     "primary": true,
     "country_code": "DE",
@@ -18938,8 +18947,8 @@
   },
   {
     "bank_code": "48020151",
-    "name": "Hauck Aufh\u00e4user Lampe Privatbank",
-    "short_name": "Hauck Aufh\u00e4user Lampe",
+    "name": "ABN AMRO Bank, Frankfurt Branch",
+    "short_name": "ABN AMRO Bank",
     "bic": "LAMPDEDDXXX",
     "primary": false,
     "country_code": "DE",
@@ -19546,7 +19555,7 @@
     "bic": "INGDDEFFXXX",
     "primary": true,
     "country_code": "DE",
-    "checksum_algo": "C1"
+    "checksum_algo": "09"
   },
   {
     "bank_code": "50010700",
@@ -21028,8 +21037,8 @@
   },
   {
     "bank_code": "50090900",
-    "name": "PSD Bank Hessen-Th\u00fcringen",
-    "short_name": "PSD Bank Hessen-Th\u00fcringen",
+    "name": "PSD Bank Hessen-Th\u00fcringen -alt-",
+    "short_name": "PSD Bank Hessen -alt-",
     "bic": "GENODEF1P06",
     "primary": true,
     "country_code": "DE",
@@ -21512,8 +21521,8 @@
   },
   {
     "bank_code": "50230600",
-    "name": "Isbank",
-    "short_name": "Isbank Frankfurt Main",
+    "name": "Isbank Filiale Frankfurt",
+    "short_name": "Isbank Filiale Frankfurt",
     "bic": "ISBKDEFXXXX",
     "primary": true,
     "country_code": "DE",
@@ -22064,8 +22073,8 @@
   },
   {
     "bank_code": "50661639",
-    "name": "VR Bank Main-Kinzig-B\u00fcdingen",
-    "short_name": "VR Bk Main-Kinzig-B\u00fcdingen",
+    "name": "VR RegionalBank",
+    "short_name": "VR RegionalBank",
     "bic": "GENODEF1LSR",
     "primary": true,
     "country_code": "DE",
@@ -22199,8 +22208,8 @@
   },
   {
     "bank_code": "50763319",
-    "name": "VR Bank Fulda",
-    "short_name": "VR Bank Fulda",
+    "name": "VR Bank Fulda -alt-",
+    "short_name": "VR Bank Fulda -alt-",
     "bic": "GENODE51FUL",
     "primary": false,
     "country_code": "DE",
@@ -22774,8 +22783,8 @@
   },
   {
     "bank_code": "51091500",
-    "name": "Rheingauer Volksbank",
-    "short_name": "Rheingauer Volksbank",
+    "name": "Rheingauer Volksbank -alt-",
+    "short_name": "Rheingauer Volksbank -alt-",
     "bic": "GENODE51RGG",
     "primary": true,
     "country_code": "DE",
@@ -24002,8 +24011,8 @@
   },
   {
     "bank_code": "53060180",
-    "name": "VR Bank Fulda",
-    "short_name": "VR Bank Fulda",
+    "name": "VR Bank Fulda -alt-",
+    "short_name": "VR Bank Fulda -alt-",
     "bic": "GENODE51FUL",
     "primary": true,
     "country_code": "DE",
@@ -25683,8 +25692,8 @@
   },
   {
     "bank_code": "57062675",
-    "name": "Raiffeisenbank",
-    "short_name": "Raiffbk Niederwallmenach",
+    "name": "Raiffeisenbank -alt-",
+    "short_name": "RB Niederwallmenach -alt-",
     "bic": "GENODE51NWA",
     "primary": true,
     "country_code": "DE",
@@ -25963,8 +25972,8 @@
   },
   {
     "bank_code": "57092800",
-    "name": "Volksbank Rhein-Lahn-Limburg",
-    "short_name": "VB Rhein-Lahn-Limburg",
+    "name": "Volksbank Rheingau-Lahn-Limburg",
+    "short_name": "VB Rheingau-Lahn-Limburg",
     "bic": "GENODE51DIE",
     "primary": true,
     "country_code": "DE",
@@ -26255,8 +26264,8 @@
   },
   {
     "bank_code": "58561771",
-    "name": "Raiffeisenbank Mehring-Leiwen",
-    "short_name": "Raiffbk Mehring-Leiwen",
+    "name": "Raiffeisenbank Mehring-Leiwen -alt-",
+    "short_name": "Raiffbk Mehring-Leiwen-alt-",
     "bic": "GENODED1MLW",
     "primary": true,
     "country_code": "DE",
@@ -27786,8 +27795,8 @@
   },
   {
     "bank_code": "60069242",
-    "name": "Raiffeisenbank Gruibingen",
-    "short_name": "Raiffbk Gruibingen",
+    "name": "Raiffeisenbank Stauferland",
+    "short_name": "Raiffeisenbank Stauferland",
     "bic": "GENODES1RGR",
     "primary": true,
     "country_code": "DE",
@@ -27969,8 +27978,8 @@
   },
   {
     "bank_code": "60069457",
-    "name": "Raiffeisenbank Ottenbach",
-    "short_name": "Raiffbk Ottenbach",
+    "name": "Raiffeisenbank Ottenbach -alt-",
+    "short_name": "Raiffbk Ottenbach -alt-",
     "bic": "GENODES1OTT",
     "primary": true,
     "country_code": "DE",
@@ -28140,8 +28149,8 @@
   },
   {
     "bank_code": "60069673",
-    "name": "Abtsgm\u00fcnder Bank -Raiffeisen-",
-    "short_name": "Abtsgm\u00fcnder Bank",
+    "name": "Abtsgm\u00fcnder Bank -Raiffeisen- -alt-",
+    "short_name": "Abtsgm\u00fcnder Bank -alt-",
     "bic": "GENODES1ABR",
     "primary": true,
     "country_code": "DE",
@@ -29458,8 +29467,8 @@
   },
   {
     "bank_code": "61361722",
-    "name": "Raiffeisenbank Rosenstein",
-    "short_name": "Raiffeisenbank Rosenstein",
+    "name": "VR-Bank Rosenstein Abtsgm\u00fcnd",
+    "short_name": "VR-Bank RA, Heubach",
     "bic": "GENODES1HEU",
     "primary": true,
     "country_code": "DE",
@@ -33344,7 +33353,8 @@
     "bic": "GENODE61RAD",
     "primary": true,
     "country_code": "DE",
-    "checksum_algo": "06"
+    "checksum_algo": "06",
+    "status": "delisted"
   },
   {
     "bank_code": "69362032",
@@ -35206,8 +35216,8 @@
   },
   {
     "bank_code": "70169524",
-    "name": "Bankhaus RSA",
-    "short_name": "Bankhaus RSA",
+    "name": "Bankhaus RSA -alt-",
+    "short_name": "Bankhaus RSA -alt-",
     "bic": "GENODEF1RME",
     "primary": true,
     "country_code": "DE",
@@ -35450,8 +35460,8 @@
   },
   {
     "bank_code": "70230600",
-    "name": "Isbank Fil M\u00fcnchen",
-    "short_name": "Isbank M\u00fcnchen",
+    "name": "Isbank Filiale M\u00fcnchen",
+    "short_name": "Isbank Filiale M\u00fcnchen",
     "bic": "ISBKDEFXMUN",
     "primary": true,
     "country_code": "DE",
@@ -37498,7 +37508,8 @@
     "bic": "GENODEF1PFK",
     "primary": true,
     "country_code": "DE",
-    "checksum_algo": "88"
+    "checksum_algo": "88",
+    "status": "delisted"
   },
   {
     "bank_code": "74062490",
@@ -37973,8 +37984,8 @@
   },
   {
     "bank_code": "74390000",
-    "name": "VR-Bank Landshut",
-    "short_name": "VR-Bank Landshut",
+    "name": "VR-Bank Landshut -alt-",
+    "short_name": "VR-Bank Landshut -alt-",
     "bic": "GENODEF1LH1",
     "primary": true,
     "country_code": "DE",
@@ -38001,8 +38012,8 @@
   },
   {
     "bank_code": "74392300",
-    "name": "VR-Bank Isar-Vils",
-    "short_name": "VR-Bk Isar-Vils Vilsbiburg",
+    "name": "VR-Bank Landshut-Isar-Vils",
+    "short_name": "VR-Bk Landeshut-Isar-Vils",
     "bic": "GENODEF1VBV",
     "primary": true,
     "country_code": "DE",
@@ -38460,8 +38471,8 @@
   },
   {
     "bank_code": "75350000",
-    "name": "Sparkasse Oberpfalz Nord",
-    "short_name": "Spk Oberpfalz Nord",
+    "name": "Sparkasse N\u00f6rdliche Oberpfalz",
+    "short_name": "Spk N\u00f6rdliche Oberpfalz",
     "bic": "BYLADEM1WEN",
     "primary": true,
     "country_code": "DE",
@@ -38469,8 +38480,8 @@
   },
   {
     "bank_code": "75351960",
-    "name": "Vereinigte Sparkassen Eschenbach i d Opf",
-    "short_name": "Ver Spk Eschenbach",
+    "name": "Vereinigte Sparkassen Eschenbach i d Opf -alt-",
+    "short_name": "Ver Spk Eschenbach -alt-",
     "bic": "BYLADEM1ESB",
     "primary": true,
     "country_code": "DE",
@@ -38604,8 +38615,8 @@
   },
   {
     "bank_code": "76030600",
-    "name": "Isbank Fil N\u00fcrnberg",
-    "short_name": "Isbank N\u00fcrnberg",
+    "name": "Isbank Filiale N\u00fcrnberg",
+    "short_name": "Isbank Filiale N\u00fcrnberg",
     "bic": "ISBKDEFXNUR",
     "primary": true,
     "country_code": "DE",
@@ -38740,8 +38751,8 @@
   },
   {
     "bank_code": "76061025",
-    "name": "Raiffeisen Spar+Kreditbank Lauf a d Pegnitz",
-    "short_name": "Raiffbk Spar+Kreditbk Lauf",
+    "name": "Raiffeisen Spar+Kreditbank Lauf a d Pegnitz -alt-",
+    "short_name": "Raiff.Spar+Kreditbank -alt-",
     "bic": "GENODEF1LAU",
     "primary": true,
     "country_code": "DE",
@@ -38776,7 +38787,7 @@
   },
   {
     "bank_code": "76069378",
-    "name": "Raiffeisenbank",
+    "name": "Raiffeisenbank Bechhofen",
     "short_name": "Raiffeisenbank Bechhofen",
     "bic": "GENODEF1BEH",
     "primary": true,
@@ -40603,8 +40614,8 @@
   },
   {
     "bank_code": "79363151",
-    "name": "Raiffeisen-Volksbank Ha\u00dfberge",
-    "short_name": "Raiff-VB Ha\u00dfberge",
+    "name": "Raiffeisen-Volksbank Ha\u00dfberge -alt-",
+    "short_name": "Raiff-VB Ha\u00dfberge -alt-",
     "bic": "GENODEF1HAS",
     "primary": true,
     "country_code": "DE",
@@ -43722,8 +43733,8 @@
   },
   {
     "bank_code": "87069077",
-    "name": "Vereinigte Raiffeisenbank Burgst\u00e4dt",
-    "short_name": "Ver Raiffbk Burgst\u00e4dt",
+    "name": "Vereinigte Raiffeisenbank Burgst\u00e4dt -alt-",
+    "short_name": "Ver Raiffbk Burgst\u00e4dt -alt-",
     "bic": "GENODEF1BST",
     "primary": true,
     "country_code": "DE",
