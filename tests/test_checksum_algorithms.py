@@ -166,10 +166,10 @@ def test_finland_checksum() -> None:
 def test_croatia_checksum(components: list[str]) -> None:
     algo = algorithms["HR:default"]
     assert algo.accepts == [Component.BANK_CODE, Component.ACCOUNT_CODE]
-    bank_code, account_code = components
-    assert algo.compute(components) == account_code[-1]
+    assert algo.compute(components) == ""
     assert algo.validate(components, "") is True
     # The bank code and the account code have a check digit of their own.
+    bank_code, account_code = components
     wrong_bank_code = bank_code[:-1] + str((int(bank_code[-1]) + 1) % 10)
     wrong_account_code = account_code[:-1] + str((int(account_code[-1]) + 1) % 10)
     for corrupted in ([wrong_bank_code, account_code], [bank_code, wrong_account_code]):

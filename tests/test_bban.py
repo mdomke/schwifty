@@ -16,6 +16,7 @@ from schwifty.domain import SEPAScheme
 from schwifty.exceptions import GenerateRandomOverflowError
 from schwifty.exceptions import InvalidAccountCode
 from schwifty.exceptions import InvalidBBANChecksum
+from schwifty.exceptions import InvalidStructure
 from schwifty.exceptions import NationalChecksumNotVerified
 from schwifty.exceptions import SchwiftyException
 
@@ -67,6 +68,54 @@ def test_random_croatian_bban_has_valid_national_checksum(use_registry: bool) ->
     random = Random(42)  # noqa: S311
     for _ in range(50):
         bban = BBAN.random("HR", random=random, use_registry=use_registry)
+        assert bban.validate_national_checksum() is True
+
+
+def test_croatian_bban_with_letters_is_invalid() -> None:
+    # The structure isn't checked before the national checksum, so int() must not see the letters.
+    with pytest.raises(InvalidBBANChecksum):
+        BBAN("HR", "10010A51863000160").validate_national_checksum()
+    with pytest.raises(InvalidStructure):
+        IBAN.generate("HR", bank_code="1001005", account_code="18630OO16O")
+
+
+def test_random_croatian_bban_solves_what_is_not_pinned(monkeypatch: pytest.MonkeyPatch) -> None:
+    # A single attempt has to be enough, since only the generated component needs a check digit.
+    monkeypatch.setattr("schwifty.bban._MAX_RANDOM_ATTEMPTS", 1)
+    for values in ({"bank_code": "1001005"}, {"account_code": "1863000160"}):
+        for seed in range(50):
+            bban = BBAN.random("HR", random=Random(seed), use_registry=False, **values)  # noqa: S311
+            assert bban.validate_national_checksum() is True
+
+
+def test_random_takes_pinned_components_as_they_are() -> None:
+    # All values have a wrong check digit, which no attempt can repair. No other last digit would
+    # make the Czech prefix valid either.
+    bban = BBAN.random("HR", random=Random(42), use_registry=False, bank_code="1234567")  # noqa: S311
+    assert bban.bank_code == "1234567"
+    assert BBAN("HR", f"1001005{bban.account_code}").validate_national_checksum() is True
+    bban = BBAN.random("HR", random=Random(42), use_registry=False, account_code="1863000161")  # noqa: S311
+    assert bban.account_code == "1863000161"
+    assert BBAN("HR", f"{bban.bank_code}1863000160").validate_national_checksum() is True
+    bban = BBAN.random("HR", bank_code="1001005", account_code="1863000161")
+    assert bban == "10010051863000161"
+    assert BBAN.random("CZ", random=Random(42), branch_code="000060").branch_code == "000060"  # noqa: S311
+
+
+@pytest.mark.parametrize(
+    ("country_code", "values"),
+    [
+        ("CZ", {"branch_code": "19"}),
+        ("HU", {"bank_code": "117"}),
+        # The first digit of this account code only fits one in ten bank and branch codes.
+        ("HU", {"account_code": "1000000047012000"}),
+    ],
+)
+def test_random_with_pinned_component_has_valid_national_checksum(
+    country_code: str, values: dict[str, str]
+) -> None:
+    for seed in range(50):
+        bban = BBAN.random(country_code, random=Random(seed), use_registry=True, **values)  # noqa: S311
         assert bban.validate_national_checksum() is True
 
 

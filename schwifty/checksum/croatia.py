@@ -35,13 +35,16 @@ class DefaultAlgorithm(checksum.Algorithm):
 
     @override
     def compute(self, components: list[str]) -> str:
-        [_, account_code] = components
-        return check_digit(account_code[:-1])
+        # Both check digits are part of the given codes, there is no field of their own to fill.
+        return ""
 
     @override
     def validate(self, components: list[str], expected: str) -> bool:
         return self.solve(components) == components
 
     @override
-    def solve(self, components: list[str]) -> list[str]:
+    def solve(self, components: list[str]) -> list[str] | None:
+        # The structure of a BBAN isn't checked before its checksum, so there can be letters.
+        if not all(code.isdecimal() for code in components):
+            return None
         return [code[:-1] + check_digit(code[:-1]) for code in components]

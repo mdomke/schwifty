@@ -195,7 +195,7 @@ class IBAN(common.Base):
             random (Random): An alternative random number generator.
             use_registry (bool): Select a random bank from the existing bank registry if available.
             values: The country specific BBAN components that should be taken as is and not be
-                    generated.
+                    generated. This includes components with a wrong national check digit.
         Raises:
             GenerateRandomOverflowError: If no valid random value can be gerated after multiple
                                          tries.

@@ -31,10 +31,10 @@ Added
   Yatırım Bankası to the Turkish bank registry. The bank codes come from the list of FAST
   participants of the Central Bank of the Republic of Türkiye, the BICs from the banks and the
   Banks Association of Türkiye.
-* The national check digits of Croatian account numbers are validated and computed. The bank code
-  and the account code both end with an ISO 7064 MOD 11,10 check digit, as defined in the decision
-  on transaction accounts of the Croatian National Bank (NN 13/2025). They were accepted without
-  being looked at before.
+* The national check digits of Croatian account numbers are validated. The bank code and the account
+  code both end with an ISO 7064 MOD 11,10 check digit, as defined in the decision on transaction
+  accounts of the Croatian National Bank (NN 13/2025). They were accepted without being looked at
+  before. ``IBAN.generate()`` doesn't compute them, since they are part of the codes that it gets.
 
 Fixed
 ~~~~~
@@ -55,6 +55,11 @@ Fixed
   lowercase or whitespace-padded input instead of raising ``InvalidCountryCode``.
 * ``IBAN.random()`` and ``BBAN.random()`` clean the components passed as keyword arguments like
   ``IBAN.generate()`` does, so ``bank_code="3704 0044"`` no longer yields bank code ``03704004``.
+* ``IBAN.random()`` and ``BBAN.random()`` take the components passed as keyword arguments as they are,
+  also if their national check digit is wrong, instead of raising ``GenerateRandomOverflowError``.
+  If only some of the components with check digits are passed, the check digits of the others are
+  computed instead of generating random ones until they fit, e.g. for
+  ``BBAN.random("CZ", branch_code="19")``.
 * ``scripts/get_bank_registry_se.py`` reads the Excel copy of the clearing number table that
   Bankinfrastruktur i Sverige links instead of the CSV file since November 2026. Only clearing
   numbers with an IBAN conversion method are taken from it, as before (#379).
