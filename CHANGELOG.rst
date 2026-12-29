@@ -34,6 +34,8 @@ Added
 
 Fixed
 ~~~~~
+* ``registry.get_banks_by_bic()`` and ``registry.get_sepa_schemes()`` now accept BICs with
+  whitespace, such as the output of ``BIC.formatted``. Both lookups used to miss these BICs.
 * ``IBAN``, ``BIC`` and ``BBAN`` no longer convert non-string values with ``str()`` in ``==`` and
   ``<`` comparisons. Inheriting ``str``'s comparison and hash methods directly keeps ``==``/``!=``
   and hash semantics consistent (so a numeric ``BBAN`` no longer compares both equal and unequal to

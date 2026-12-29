@@ -102,9 +102,16 @@ _UNKNOWN_BIC = "ZZZZZZZZ"
 
 @pytest.mark.parametrize(
     "bic",
-    [_KNOWN_BIC, _KNOWN_BIC.lower(), _KNOWN_BIC + "XXX", (_KNOWN_BIC + "XXX").lower()],
+    [
+        _KNOWN_BIC,
+        _KNOWN_BIC.lower(),
+        _KNOWN_BIC + "XXX",
+        (_KNOWN_BIC + "XXX").lower(),
+        BIC(_KNOWN_BIC).formatted,
+        BIC(_KNOWN_BIC + "XXX").formatted.lower(),
+    ],
 )
-def test_bic_helpers_normalize_case_and_branch(bic: str) -> None:
+def test_bic_helpers_normalize_case_spacing_and_branch(bic: str) -> None:
     expected_banks = registry.get_banks_by_bic(_KNOWN_BIC)
     expected_schemes = registry.get_sepa_schemes(_KNOWN_BIC)
     assert expected_banks
