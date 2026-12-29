@@ -36,6 +36,9 @@ Fixed
 ~~~~~
 * ``registry.get_banks_by_bic()`` and ``registry.get_sepa_schemes()`` now accept BICs with
   whitespace, such as the output of ``BIC.formatted``. Both lookups used to miss these BICs.
+* The national accounts documentation said that ``schwifty`` implements 54 of the 91 German check
+  digit methods and covers about 98% of the active bank codes. Every method that the registry uses
+  is implemented, so the check digits of all active German bank codes are verified.
 * The German checksum methods no longer give wrong results when several threads validate IBANs
   or BBANs at the same time. The registered methods are shared by all threads and kept the
   remainder of a running check on the instance, so a concurrent check could overwrite it and a
@@ -48,6 +51,8 @@ Fixed
 * ``registry.get_iban_spec()`` now cleans the country code like the other registry lookups, so
   the BBAN entry points that use it (``BBAN.from_components()`` and ``BBAN.random()``) accept
   lowercase or whitespace-padded input instead of raising ``InvalidCountryCode``.
+* ``IBAN.random()`` and ``BBAN.random()`` clean the components passed as keyword arguments like
+  ``IBAN.generate()`` does, so ``bank_code="3704 0044"`` no longer yields bank code ``03704004``.
 * ``scripts/get_bank_registry_se.py`` reads the Excel copy of the clearing number table that
   Bankinfrastruktur i Sverige links instead of the CSV file since November 2026. Only clearing
   numbers with an IBAN conversion method are taken from it, as before (#379).
@@ -59,9 +64,16 @@ Fixed
 * The ``pattern`` of the JSON schema that Pydantic generates for ``BIC`` fields is anchored, so
   that JSON Schema validators no longer accept strings that merely contain a valid BIC, such as
   ``XGENODEM1`` (#382).
+* The national check digits of Hungarian account numbers are validated. They were accepted without
+  being looked at before, and ``IBAN.generate()`` left the last one at ``0`` instead of computing
+  it. The 8th digit checks the bank and branch code, the 24th the account number.
 * The German checksum methods 58 and 68 reject account codes with fewer than 6 digits, which the
   Bundesbank specification doesn't allow for these methods. Their check digits were checked like
   those of longer account codes before, so for example ``0000001430`` passed method 58.
+* Icelandic IBANs of individuals whose national identification number (*kennitala*) has no
+  calculated check digit are no longer rejected when the BBAN is validated. Registers Iceland has
+  issued the numbers of individuals without one since 2026-12-14. The numbers of organisations are
+  still checked.
 
 `2026.11.4`_ - 2026/11/23
 -------------------------
@@ -175,6 +187,9 @@ Fixed
 * :func:`schwifty.registry.get_banks_by_bic` finds the banks of a BIC given in lowercase, such as
   ``bkauatww`` or ``bkauatwwxxx``. It used to return an empty list for them, while
   :func:`schwifty.registry.get_sepa_schemes` already accepted lowercase BICs.
+* The German checksum methods ``16`` and ``23`` reject account codes with a remainder of 1 whose
+  check digit doesn't repeat the digit before it. A check digit of 0 used to be accepted for
+  them as well.
 
 `2026.11.3`_ - 2026/11/17
 -------------------------

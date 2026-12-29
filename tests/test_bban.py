@@ -52,9 +52,34 @@ def test_validate_national_checksum_kosovo() -> None:
         IBAN.from_bban("XK", "1212012345678907", validate_bban=True)
 
 
-@pytest.mark.parametrize("country_code", ["HU", "SE"])
+def test_validate_hungarian_national_checksum() -> None:
+    # Corporate income tax account of the Hungarian tax authority. Its IBAN has two national
+    # check digits: the 8th digit for the bank and branch code, the 24th for the account number.
+    bban = BBAN("HU", "100320000107601900000000")
+    assert bban.validate_national_checksum() is True
+    for corrupted in ("100320010107601900000000", "100320000107601800000000"):
+        with pytest.raises(InvalidBBANChecksum):
+            BBAN("HU", corrupted).validate_national_checksum()
+        with pytest.raises(InvalidBBANChecksum):
+            IBAN.from_bban("HU", corrupted, validate_bban=True)
+
+
+def test_generate_hungarian_national_checksum() -> None:
+    bban = BBAN.from_components(
+        "HU", bank_code="109", branch_code="1800", account_code="1000000047012000"
+    )
+    assert bban == "109180010000000470120008"
+
+
+def test_random_hungarian_bban_has_valid_national_checksum() -> None:
+    random = Random(42)  # noqa: S311
+    for _ in range(50):
+        assert BBAN.random("HU", random=random).validate_national_checksum() is True
+
+
+@pytest.mark.parametrize("country_code", ["AL", "SE"])
 def test_validate_national_checksum_reports_a_missing_algorithm(country_code: str) -> None:
-    # Both countries declare a national check-digit field (HU: 23-24, SE: 19-20) but have no
+    # Both countries declare a national check-digit field (AL: 7-8, SE: 19-20) but have no
     # algorithm registered for it, so their check digits were accepted without being looked
     # at (#310). A missing algorithm must not reject an otherwise valid BBAN, but the pass is
     # no longer silent.
@@ -78,8 +103,8 @@ def test_validate_national_checksum_without_declared_check_digits_is_silent() ->
 def test_random_does_not_report_an_unverifiable_national_checksum() -> None:
     # Generating a random BBAN is not a validation request: it neither reports a checksum it
     # cannot verify nor exhausts its retries over it.
-    bban = BBAN.random("HU", random=Random(42))  # noqa: S311
-    assert bban.country_code == "HU"
+    bban = BBAN.random("SE", random=Random(42))  # noqa: S311
+    assert bban.country_code == "SE"
 
 
 def test_validate_german_national_checksum() -> None:

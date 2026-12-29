@@ -245,7 +245,8 @@ class BBAN(common.Base):
             # Resolve the bank the way validation does: from the pinned lookup components, cut
             # to their length in the BBAN, so the check digit is solved for that bank's method.
             lookup_key = "".join(
-                values[component][: spec.positions[component].length] for component in lookup_by
+                common.clean(values[component])[: spec.positions[component].length]
+                for component in lookup_by
             )
             bank = _get_bank(country_code, lookup_key)
         else:
@@ -269,7 +270,7 @@ class BBAN(common.Base):
             components: dict[Component, str] = {}
             for key, range_ in ranges.items():
                 if (value := values.get(key)) is not None:
-                    components[key] = value
+                    components[key] = common.clean(value)
                 else:
                     bank_value = getattr(bank, key.value, None) if bank is not None else None
                     components[key] = (
