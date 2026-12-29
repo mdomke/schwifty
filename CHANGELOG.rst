@@ -34,6 +34,11 @@ Added
 
 Fixed
 ~~~~~
+* ``IBAN``, ``BIC`` and ``BBAN`` no longer convert non-string values with ``str()`` in ``==`` and
+  ``<`` comparisons. Inheriting ``str``'s comparison and hash methods directly keeps ``==``/``!=``
+  and hash semantics consistent (so a numeric ``BBAN`` no longer compares both equal and unequal to
+  an ``int``), delegates properly to reflected methods like ``unittest.mock.ANY``, and raises
+  ``TypeError`` consistently when ordering against non-strings.
 * The national accounts documentation said that ``schwifty`` implements 54 of the 91 German check
   digit methods and covers about 98% of the active bank codes. Every method that the registry uses
   is implemented, so the check digits of all active German bank codes are verified.
