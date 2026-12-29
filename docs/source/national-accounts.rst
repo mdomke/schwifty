@@ -60,8 +60,19 @@ digits for you. Missing leading zeros are added as well:
   >>> BBAN.from_components("DE", bank_code="37040044", account_code="532013000")
   <BBAN=370400440532013000>
 
+In some countries the check digits are part of the bank code or the account code instead of standing
+in a field of their own, e.g. in Croatia, where both codes end with one. They belong to the codes
+that you pass and are not computed, so that a mistyped account code doesn't turn into the account
+code of someone else:
+
+.. code-block:: pycon
+
+  >>> BBAN.from_components("HR", bank_code="1001005", account_code="1863000160")
+  <BBAN=10010051863000160>
+
 :meth:`.IBAN.generate` does the same when it creates an IBAN, and :meth:`.BBAN.random` generates
 random account numbers whose national check digits are valid, which is useful for test data.
+Components that you pass are taken as they are, also if their check digit is wrong.
 
 
 Supported countries
@@ -80,6 +91,9 @@ The national check digits of the following countries are validated:
    * - Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia, Portugal, Serbia, Slovenia,
        Timor-Leste
      - ISO 7064 MOD 97-10 over the BBAN
+   * - Croatia
+     - ISO 7064 MOD 11,10, one check digit at the end of the bank code and one at the end of the
+       account code
    * - Czech Republic, Slovakia
      - Weighted MOD 11 over the account number prefix and the account number
    * - Estonia

@@ -2,13 +2,14 @@
 
 The existing suite covers the German methods as well as the Belgian and
 Norwegian defaults in depth. This module covers the remaining registered
-algorithms (FR/MC, ES, HU, IT/SM, CZ/SK, EE, FI, IS, PL and the ISO 7064
+algorithms (FR/MC, ES, HR, HU, IT/SM, CZ/SK, EE, FI, IS, PL and the ISO 7064
 mod-97-10 group) plus the shared helpers in :mod:`schwifty.checksum`.
 """
 
 import pytest
 
 from schwifty import IBAN
+from schwifty import registry
 from schwifty.checksum import algorithms
 from schwifty.checksum import iso7064
 from schwifty.checksum import luhn
@@ -52,6 +53,7 @@ def test_registered_non_german_algorithms() -> None:
         "ES",
         "FI",
         "FR",
+        "HR",
         "HU",
         "IS",
         "IT",
@@ -152,6 +154,35 @@ def test_finland_checksum() -> None:
     assert algo.compute(components) == "5"
     assert algo.validate(components, "5") is True
     assert algo.validate(components, "6") is False
+
+
+@pytest.mark.parametrize(
+    "components",
+    [
+        ["1001005", "1863000160"],  # example of the IBAN registry
+        ["2360000", "1101234565"],  # Zagrebačka banka
+    ],
+)
+def test_croatia_checksum(components: list[str]) -> None:
+    algo = algorithms["HR:default"]
+    assert algo.accepts == [Component.BANK_CODE, Component.ACCOUNT_CODE]
+    assert algo.compute(components) == ""
+    assert algo.validate(components, "") is True
+    # The bank code and the account code have a check digit of their own.
+    bank_code, account_code = components
+    wrong_bank_code = bank_code[:-1] + str((int(bank_code[-1]) + 1) % 10)
+    wrong_account_code = account_code[:-1] + str((int(account_code[-1]) + 1) % 10)
+    for corrupted in ([wrong_bank_code, account_code], [bank_code, wrong_account_code]):
+        assert algo.validate(corrupted, "") is False
+        assert algo.solve(corrupted) == components
+
+
+def test_croatian_bank_codes_have_a_valid_check_digit() -> None:
+    algo = algorithms["HR:default"]
+    banks = registry.get_banks_by_country("HR")
+    assert banks
+    for bank in banks:
+        assert algo.validate([bank.bank_code, "1863000160"], "") is True
 
 
 @pytest.mark.parametrize(

@@ -92,6 +92,28 @@ def _split_branch_code(
         components[Component.BANK_CODE] = bank_code[:bank_code_length]
 
 
+def _solve_check_digits(
+    algo: Algorithm,
+    components: dict[Component, str],
+    ranges: dict[Component, Range],
+    values: Mapping[str | Component, Any],
+) -> bool:
+    """Give the ``components`` that the caller didn't pin with ``values`` valid check digits.
+
+    Returns ``False`` if all of them are generated and admit no valid ones.
+    """
+    generated = [component for component in algo.accepts if values.get(component) is None]
+    if not generated:
+        return True
+    solved = algo.solve([components[key].zfill(ranges[key].length) for key in algo.accepts])
+    if solved is None:
+        return len(generated) < len(algo.accepts)
+    for component, value in zip(algo.accepts, solved, strict=True):
+        if component in generated:
+            components[component] = value
+    return True
+
+
 _LENGTH_ERRORS = {
     Component.BANK_CODE: exceptions.InvalidBankCode,
     Component.BRANCH_CODE: exceptions.InvalidBranchCode,
@@ -225,7 +247,7 @@ class BBAN(common.Base):
             random (Random): An alternative random number generator.
             use_registry (bool): Select a random bank from the existing bank registry if available.
             values: The country specific BBAN components that should be taken as is and not be
-                    generated.
+                    generated. This includes components with a wrong national check digit.
         Raises:
             GenerateRandomOverflowError: If no valid random value can be gerated after multiple
                                          tries.
@@ -257,6 +279,7 @@ class BBAN(common.Base):
 
         ranges = spec.positions
         algo = _get_national_checksum_algorithm(country_code, bank)
+        candidate: BBAN | None = None
 
         # Most countries carry the national checksum in its own BBAN field, which
         # ``from_components`` fills in deterministically, so the first iteration
@@ -285,27 +308,29 @@ class BBAN(common.Base):
             # Turn the randomly generated check digit(s) into a valid one instead of
             # rejecting and retrying. Skipped when the caller pinned every component
             # the algorithm consumes, since there is nothing left to adjust.
-            if algo is not None and not any(
-                component.value in values for component in algo.accepts
-            ):
-                solved = algo.solve([components[component] for component in algo.accepts])
-                if solved is None:
-                    continue
-                for component, value in zip(algo.accepts, solved, strict=True):
-                    components[component] = value
+            if algo is not None and not _solve_check_digits(algo, components, ranges, values):
+                continue
 
             try:
-                bban = cls.from_components(
+                candidate = cls.from_components(
                     country_code, **{key.value: value for key, value in components.items()}
                 )
                 # Generating a value is not a validation request: where the national
                 # checksum cannot be verified there is nothing to retry for and nothing to
                 # report, so the check (and the warning it would emit) is left out.
-                if _get_national_checksum_algorithm(bban.country_code, bban.bank) is not None:
-                    bban.validate_national_checksum()
+                if _get_national_checksum_algorithm(country_code, candidate.bank) is not None:
+                    candidate.validate_national_checksum()
             except exceptions.SchwiftyException:
                 continue
-            return bban
+            return candidate
+
+        # No attempt can repair a wrong check digit in a component that the caller pinned.
+        if (
+            candidate is not None
+            and algo is not None
+            and any(values.get(component) is not None for component in algo.accepts)
+        ):
+            return candidate
         raise exceptions.GenerateRandomOverflowError
 
     def validate_national_checksum(self) -> bool:
