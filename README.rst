@@ -19,7 +19,7 @@ Gotta get schwifty with your IBANs
 (International Bank Account Numbers, ISO 13616), BICs (Business Identifier Codes, ISO 9362) and
 the national account numbers they are built from. It brings the knowledge needed to work with them
 along: the format of the account numbers of 127 countries, the national check digit algorithms of
-24 of them, bank registries for 47 countries generated from their official sources, and the SEPA
+26 of them, bank registries for 47 countries generated from their official sources, and the SEPA
 schemes that banks take part in.
 
 .. code-block:: pycon
@@ -48,7 +48,7 @@ Features
 
 **National account numbers**
 
-* `validate`_ and compute the `national check digits`_ of domestic account numbers for 25 countries,
+* `validate`_ and compute the `national check digits`_ of domestic account numbers for 26 countries,
   with or without an IBAN, e.g. the check digit methods of German banks, the French RIB key or
   the Spanish *dígitos de control*
 
