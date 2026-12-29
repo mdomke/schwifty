@@ -639,6 +639,9 @@ def test_german_checksum_success(account_code: str, algorithm_name: str) -> None
         # Remainder 1 and a second digit outside {8, 9} is rejected.
         ("0000000060", "DE:25"),
         ("0000061011", "DE:23"),
+        # Remainder 1 only accepts a repeated digit, so 0 is not a check digit here.
+        ("0000000060", "DE:16"),
+        ("0000060012", "DE:23"),
         ("0001234567", "DE:13"),
         # Method 63 only accepts a leading zero.
         ("1123456600", "DE:63"),
@@ -1145,6 +1148,22 @@ def test_german_checksum_57_variant_4_has_no_check_digit() -> None:
     assert algo.compute(["1909700805"]) == ""
     assert algo.solve(["1909700805"]) == ["1909700805"]
     assert algo.solve(["1813499124"]) is None
+
+
+@pytest.mark.parametrize(
+    ("account_code", "valid"),
+    [
+        # Variant 4: positions 3-4 between 01 and 12, positions 7-9 below 500.
+        ("1801001000", True),
+        ("1812001000", True),
+        ("1800001000", False),
+        ("1813001000", False),
+        ("1806004990", True),
+        ("1806005000", False),
+    ],
+)
+def test_german_checksum_57_variant_4_bounds(account_code: str, valid: bool) -> None:
+    assert algorithms["DE:57"].validate([account_code], "") is valid
 
 
 @pytest.mark.parametrize(

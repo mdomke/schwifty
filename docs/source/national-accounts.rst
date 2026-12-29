@@ -93,8 +93,12 @@ The national check digits of the following countries are validated:
      - RIB key (*clé RIB*)
    * - Germany
      - The check digit method of each bank, as published by the Deutsche Bundesbank
+   * - Hungary
+     - Weights 9-7-3-1, one check digit over the bank and branch code and one over the account
+       number
    * - Iceland
-     - Check digit of the account holder's national identification number (*kennitala*)
+     - Check digit of the account holder's national identification number (*kennitala*), only for
+       organisations. The numbers of individuals have been issued without one since December 2026
    * - Italy, San Marino
      - CIN (*Control Internal Number*)
    * - Mauritania, Tunisia
@@ -108,12 +112,12 @@ The national check digits of the following countries are validated:
        code
 
 German banks choose one of the check digit methods defined by the Deutsche Bundesbank, which the
-bank registry records as :attr:`.Bank.checksum_algo`. Of the 91 methods in use, ``schwifty``
-implements the 54 that cover about 98% of all active German bank codes. The check digits of bank
-codes whose method isn't implemented are accepted as they are.
+bank registry records as :attr:`.Bank.checksum_algo`. ``schwifty`` implements every method that the
+registry uses, so the check digits of every active German bank code are verified. A test fails if a
+registry update introduces a method that isn't implemented yet.
 
 Where a country's BBAN format declares national check digits, but ``schwifty`` has no algorithm for
-them, e.g. in Hungary, the digits are accepted as they are. The check that didn't happen is
+them, e.g. in Sweden, the digits are accepted as they are. The check that didn't happen is
 reported with the :class:`.NationalChecksumNotVerified` warning, which you can turn into an error
 if the check is mandatory for your use case:
 
@@ -122,7 +126,7 @@ if the check is mandatory for your use case:
   >>> import warnings
   >>> from schwifty.exceptions import NationalChecksumNotVerified
   >>> warnings.simplefilter("error", NationalChecksumNotVerified)
-  >>> BBAN("HU", "117730161111101800000000").validate_national_checksum()
+  >>> BBAN("SE", "50000000058398257466").validate_national_checksum()
   ...
-  NationalChecksumNotVerified: No national checksum algorithm is registered for HU: the national
+  NationalChecksumNotVerified: No national checksum algorithm is registered for SE: the national
   check digits were not verified

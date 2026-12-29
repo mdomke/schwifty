@@ -2,12 +2,13 @@
 
 The existing suite covers the German methods as well as the Belgian and
 Norwegian defaults in depth. This module covers the remaining registered
-algorithms (FR/MC, ES, HR, IT/SM, CZ/SK, EE, FI, IS, PL and the ISO 7064
+algorithms (FR/MC, ES, HR, HU, IT/SM, CZ/SK, EE, FI, IS, PL and the ISO 7064
 mod-97-10 group) plus the shared helpers in :mod:`schwifty.checksum`.
 """
 
 import pytest
 
+from schwifty import IBAN
 from schwifty import registry
 from schwifty.checksum import algorithms
 from schwifty.checksum import iso7064
@@ -53,6 +54,7 @@ def test_registered_non_german_algorithms() -> None:
         "FI",
         "FR",
         "HR",
+        "HU",
         "IS",
         "IT",
         "MC",
@@ -183,6 +185,27 @@ def test_croatian_bank_codes_have_a_valid_check_digit() -> None:
         assert algo.validate([bank.bank_code, "1863000160"], "") is True
 
 
+@pytest.mark.parametrize(
+    ("components", "check_digit"),
+    [
+        (["117", "7301", "6111110180000000"], "0"),  # 16 digits, example of the IBAN registry
+        (["100", "3200", "0010760190000000"], "0"),  # 16 digits, tax authority
+        (["100", "3200", "0060592390906005"], "6"),  # 24 digits, tax authority
+        (["109", "1800", "1000000047012000"], "8"),  # 24 digits, UniCredit
+    ],
+)
+def test_hungary_checksum(components: list[str], check_digit: str) -> None:
+    algo = algorithms["HU:default"]
+    assert algo.compute(components) == check_digit
+    assert algo.validate(components, check_digit) is True
+    assert algo.validate(components, str((int(check_digit) + 1) % 10)) is False
+    # The first digit of the account code is the check digit of the bank and branch code.
+    bank_code, branch_code, account_code = components
+    wrong = str((int(account_code[0]) + 1) % 10) + account_code[1:]
+    assert algo.validate([bank_code, branch_code, wrong], check_digit) is False
+    assert algo.solve([bank_code, branch_code, wrong]) == components
+
+
 def test_iceland_checksum() -> None:
     algo = algorithms["IS:default"]
     assert algo.accepts == [Component.ACCOUNT_HOLDER_ID]
@@ -190,6 +213,46 @@ def test_iceland_checksum() -> None:
     assert algo.compute(["5510730339"]) == "3"
     assert algo.validate(["5510730339"], "") is True
     assert algo.validate(["5510730349"], "") is False
+
+
+@pytest.mark.parametrize(
+    "account_holder_id",
+    [
+        # Test numbers without a check digit, published by Registers Iceland (Þjóðskrá)
+        "2811913049",
+        "0209804299",
+        "0404044400",
+        "1005148220",
+        "2412198560",
+        "3003228340",
+        # Example of the planned format for system ID numbers, published by Registers Iceland
+        "8923501739",
+        # The number of an individual that still has a check digit
+        "1201603389",
+    ],
+)
+def test_iceland_checksum_skips_individuals(account_holder_id: str) -> None:
+    assert algorithms["IS:default"].validate([account_holder_id], "") is True
+
+    iban = IBAN.generate(
+        "IS",
+        bank_code="0159",
+        account_type="26",
+        account_code="007654",
+        account_holder_id=account_holder_id,
+    )
+    assert iban.validate(validate_bban=True) is True
+
+
+@pytest.mark.parametrize(
+    "account_holder_id", ["4510730369", "5510730339", "6510730309", "7510730389"]
+)
+def test_iceland_checksum_checks_organisations(account_holder_id: str) -> None:
+    algo = algorithms["IS:default"]
+    wrong_digit = (int(account_holder_id[8]) + 1) % 10
+    invalid = f"{account_holder_id[:8]}{wrong_digit}{account_holder_id[9]}"
+    assert algo.validate([account_holder_id], "") is True
+    assert algo.validate([invalid], "") is False
 
 
 def test_iceland_checksum_solve() -> None:
@@ -201,9 +264,9 @@ def test_iceland_checksum_unsolvable_holder_id() -> None:
     # This holder id would require the check digit 10, which no single
     # digit can supply, so it can never validate and cannot be solved.
     algo = algorithms["IS:default"]
-    assert algo.compute(["0000000600"]) == "10"
-    assert algo.validate(["0000000600"], "") is False
-    assert algo.solve(["0000000600"]) is None
+    assert algo.compute(["4000000000"]) == "10"
+    assert algo.validate(["4000000000"], "") is False
+    assert algo.solve(["4000000000"]) is None
 
 
 def test_poland_checksum() -> None:
