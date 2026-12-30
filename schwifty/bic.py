@@ -544,11 +544,15 @@ class BIC(common.Base):
         Returns:
             str: The BIC type.
         """
-        if self.location_code[1] == "0":
+        # A short BIC created with allow_invalid has no location code; it
+        # carries no type marker either, like the other properties that
+        # return an empty value instead of raising for such a BIC.
+        marker = self.location_code[1:2]
+        if marker == "0":
             return "testing"
-        elif self.location_code[1] == "1":
+        elif marker == "1":
             return "passive"
-        elif self.location_code[1] == "2":
+        elif marker == "2":
             return "reverse billing"
         else:
             return "default"

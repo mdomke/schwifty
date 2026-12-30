@@ -48,3 +48,13 @@ def test_bic_type_and_formatted_for_eight_character_code() -> None:
     assert bic.type == "testing"
     assert bic.branch_code == ""
     assert bic.formatted == "GENO DE M0"
+
+
+@pytest.mark.parametrize("code", ["", "FOO", "FOOBARB"])
+def test_bic_type_for_short_allow_invalid_code(code: str) -> None:
+    # A BIC too short to have a location code has no type marker. Reading
+    # ``type`` must not raise IndexError, like the other properties that
+    # return an empty value for a short allow_invalid BIC.
+    bic = BIC(code, allow_invalid=True)
+    assert bic.location_code == ""
+    assert bic.type == "default"
