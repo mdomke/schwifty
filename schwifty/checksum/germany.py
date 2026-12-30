@@ -753,9 +753,22 @@ class Algorithm43(Algorithm01):
 
 @register
 class Algorithm44(Algorithm06):
+    """Method 06 over positions 5 to 9, but account codes starting with 92 to 99 are not checked.
+
+    The method itself knows no exception. IBAN rule 0049 01 of the Bundesbank adds it for the DZ
+    BANK, the only bank that uses the method: these account codes have no check digit.
+    """
+
     name = "44"
     positions = Positions(start=5, end=9, check_digit=10)
     weights: ClassVar[list[int]] = [2, 4, 8, 5, 10]
+
+    @override
+    def validate(self, components: list[str], expected: str) -> bool:
+        account_code = validate_account_code(components[0])
+        if 92 <= int(account_code[:2]) <= 99:
+            return True
+        return super().validate(components, expected)
 
 
 @register
