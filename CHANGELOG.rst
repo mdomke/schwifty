@@ -72,6 +72,10 @@ Fixed
 * The national check digits of Hungarian account numbers are validated. They were accepted without
   being looked at before, and ``IBAN.generate()`` left the last one at ``0`` instead of computing
   it. The 8th digit checks the bank and branch code, the 24th the account number.
+* The national check digits of Albanian and Angolan account numbers are validated. They were
+  accepted without being looked at before, and ``IBAN.generate()`` filled them with zeros instead
+  of computing them. In Albania the 8th digit checks the bank and branch code, in Angola the last
+  two digits check all the digits before them.
 * The German checksum methods 58 and 68 reject account codes with fewer than 6 digits, which the
   Bundesbank specification doesn't allow for these methods. Their check digits were checked like
   those of longer account codes before, so for example ``0000001430`` passed method 58.

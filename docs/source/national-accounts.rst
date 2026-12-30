@@ -75,10 +75,12 @@ The national check digits of the following countries are validated:
 
    * - Country
      - Algorithm
+   * - Albania
+     - Weights 9-7-3-1-9-7-3 over the bank and branch code
    * - Belgium
      - MOD 97 over the bank and account code
-   * - Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia, Portugal, Serbia, Slovenia,
-       Timor-Leste
+   * - Angola, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia, Portugal, Serbia,
+       Slovenia, Timor-Leste
      - ISO 7064 MOD 97-10 over the BBAN
    * - Czech Republic, Slovakia
      - Weighted MOD 11 over the account number prefix and the account number

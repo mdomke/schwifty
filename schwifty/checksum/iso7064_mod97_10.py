@@ -1,6 +1,7 @@
 from schwifty import checksum
 
 
+# Angola (AO)
 # Bosnia and Herzegovina (BA)
 # Montenegro (ME)
 # North Macedonia (MK)
@@ -9,6 +10,6 @@ from schwifty import checksum
 # Slovenia (SI)
 # East Timor (TL)
 # Kosovo (XK)
-@checksum.register("BA", "ME", "MK", "PT", "RS", "SI", "TL", "XK")
+@checksum.register("AO", "BA", "ME", "MK", "PT", "RS", "SI", "TL", "XK")
 class DefaultAlgorithm(checksum.ISO7064_mod97_10):
     name = "default"
