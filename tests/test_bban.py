@@ -77,9 +77,42 @@ def test_random_hungarian_bban_has_valid_national_checksum() -> None:
         assert BBAN.random("HU", random=random).validate_national_checksum() is True
 
 
-@pytest.mark.parametrize("country_code", ["AL", "SE"])
+def test_validate_albanian_national_checksum() -> None:
+    # Example of the Bank of Albania. The 8th digit checks the bank and branch code.
+    assert BBAN("AL", "212110090000000235698741").validate_national_checksum() is True
+    for corrupted in ("212110080000000235698741", "212110190000000235698741"):
+        with pytest.raises(InvalidBBANChecksum):
+            BBAN("AL", corrupted).validate_national_checksum()
+        with pytest.raises(InvalidBBANChecksum):
+            IBAN.from_bban("AL", corrupted, validate_bban=True)
+
+
+def test_validate_angolan_national_checksum() -> None:
+    assert BBAN("AO", "004400006729503010102").validate_national_checksum() is True
+    for corrupted in ("004400006729503010103", "004400006729503010202"):
+        with pytest.raises(InvalidBBANChecksum):
+            BBAN("AO", corrupted).validate_national_checksum()
+        with pytest.raises(InvalidBBANChecksum):
+            IBAN.from_bban("AO", corrupted, validate_bban=True)
+
+
+def test_generate_albanian_and_angolan_national_checksum() -> None:
+    iban = IBAN.generate("AL", bank_code="212", branch_code="1100", account_code="235698741")
+    assert iban == "AL47212110090000000235698741"
+    iban = IBAN.generate("AO", bank_code="0044", branch_code="0000", account_code="67295030101")
+    assert iban == "AO06004400006729503010102"
+
+
+@pytest.mark.parametrize("country_code", ["AL", "AO"])
+def test_random_bban_has_valid_national_checksum(country_code: str) -> None:
+    random = Random(42)  # noqa: S311
+    for _ in range(50):
+        assert BBAN.random(country_code, random=random).validate_national_checksum() is True
+
+
+@pytest.mark.parametrize("country_code", ["FO", "SE"])
 def test_validate_national_checksum_reports_a_missing_algorithm(country_code: str) -> None:
-    # Both countries declare a national check-digit field (AL: 7-8, SE: 19-20) but have no
+    # Both countries declare a national check-digit field (FO: 13-14, SE: 19-20) but have no
     # algorithm registered for it, so their check digits were accepted without being looked
     # at (#310). A missing algorithm must not reject an otherwise valid BBAN, but the pass is
     # no longer silent.

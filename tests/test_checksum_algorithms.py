@@ -2,7 +2,7 @@
 
 The existing suite covers the German methods as well as the Belgian and
 Norwegian defaults in depth. This module covers the remaining registered
-algorithms (FR/MC, ES, HU, IT/SM, CZ/SK, EE, FI, IS, PL and the ISO 7064
+algorithms (AL, FR/MC, ES, HU, IT/SM, CZ/SK, EE, FI, IS, PL and the ISO 7064
 mod-97-10 group) plus the shared helpers in :mod:`schwifty.checksum`.
 """
 
@@ -45,6 +45,8 @@ def test_iso7064_helper() -> None:
 
 def test_registered_non_german_algorithms() -> None:
     expected = {
+        "AL",
+        "AO",
         "BA",
         "BE",
         "CZ",
@@ -76,6 +78,30 @@ def test_registered_non_german_algorithms() -> None:
     # deliberately not registered anymore.
     assert "DE:default" not in algorithms
     assert "NL:default" not in algorithms
+
+
+@pytest.mark.parametrize(
+    ("components", "check_digit"),
+    [
+        (["212", "1100"], "9"),  # example of the Bank of Albania
+        (["202", "1000"], "5"),
+        (["202", "1005"], "0"),  # weighted sum is a multiple of 10
+    ],
+)
+def test_albania_checksum(components: list[str], check_digit: str) -> None:
+    algo = algorithms["AL:default"]
+    assert algo.accepts == [Component.BANK_CODE, Component.BRANCH_CODE]
+    assert algo.compute(components) == check_digit
+    assert algo.validate(components, check_digit) is True
+    assert algo.validate(components, str((int(check_digit) + 1) % 10)) is False
+
+
+def test_angola_checksum() -> None:
+    algo = algorithms["AO:default"]
+    components = ["0044", "0000", "67295030101"]
+    assert algo.compute(components) == "02"
+    assert algo.validate(components, "02") is True
+    assert algo.validate(components, "03") is False
 
 
 def test_france_checksum() -> None:
