@@ -34,6 +34,9 @@ Added
 
 Fixed
 ~~~~~
+* ``BIC.type`` no longer raises ``IndexError`` for a BIC that is too short to have a location
+  code, such as ``BIC("FOO", allow_invalid=True)``. It returns ``"default"``, since such a BIC
+  carries no type marker.
 * ``registry.get_banks_by_bic()`` and ``registry.get_sepa_schemes()`` now accept BICs with
   whitespace, such as the output of ``BIC.formatted``. Both lookups used to miss these BICs.
 * ``IBAN``, ``BIC`` and ``BBAN`` no longer convert non-string values with ``str()`` in ``==`` and
