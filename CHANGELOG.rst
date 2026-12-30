@@ -79,6 +79,10 @@ Fixed
   calculated check digit are no longer rejected when the BBAN is validated. Registers Iceland has
   issued the numbers of individuals without one since 2026-12-14. The numbers of organisations are
   still checked.
+* Account codes of the DZ BANK (bank codes ``30060010``, ``40060000`` and ``57060000``) that start
+  with ``92`` to ``99`` are no longer rejected when the BBAN is validated. According to IBAN rule
+  ``0049 01`` of the Bundesbank they have no check digit. The other account codes are still checked
+  with method ``44``.
 
 `2026.11.4`_ - 2026/11/23
 -------------------------

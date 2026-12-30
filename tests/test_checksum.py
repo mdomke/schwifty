@@ -134,7 +134,11 @@ from schwifty.exceptions import InvalidBBANChecksum
         ("0000889006", "DE:44"),
         ("2618040504", "DE:44"),
         # Positions 1 to 4 are not part of the calculation.
-        ("9999889006", "DE:44"),
+        ("9199889006", "DE:44"),
+        # Account codes starting with 92 to 99 have no check digit (IBAN rule 0049 01). The
+        # calculation would give 0 and 9 for these two.
+        ("9200001234", "DE:44"),
+        ("9911820001", "DE:44"),
         # The Bundesbank document has no test account numbers for method 48. Positions
         # 3 to 8 are weighted 7, 6, 5, 4, 3, 2 and the check digit is at position 9:
         # 3*7 + 4*6 + 5*5 + 6*4 + 7*3 + 8*2 = 131, 131 % 11 = 10, 11 - 10 = 1.
@@ -675,6 +679,8 @@ def test_german_checksum_success(account_code: str, algorithm_name: str) -> None
         ("9516893475", "DE:43"),
         # Method 44 with a wrong check digit.
         ("2618040505", "DE:44"),
+        # Account codes starting with 91 are still checked by method 44, which expects 0.
+        ("9100001234", "DE:44"),
         # Valid for method 33, but method 44 expects check digit 6.
         ("0000889008", "DE:44"),
         # Method 46 with a wrong check digit at position 8.
