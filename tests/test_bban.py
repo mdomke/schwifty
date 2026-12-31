@@ -16,6 +16,7 @@ from schwifty.domain import SEPAScheme
 from schwifty.exceptions import GenerateRandomOverflowError
 from schwifty.exceptions import InvalidAccountCode
 from schwifty.exceptions import InvalidBBANChecksum
+from schwifty.exceptions import InvalidStructure
 from schwifty.exceptions import NationalChecksumNotVerified
 from schwifty.exceptions import SchwiftyException
 
@@ -434,3 +435,23 @@ def test_sepa_schemes() -> None:
         SEPAScheme.B2B_DIRECT_DEBIT,
     }
     assert BBAN("DE", "123456780000000001").sepa_schemes == frozenset()
+
+
+@pytest.mark.parametrize(
+    ("country_code", "value", "expected"),
+    [
+        ("DE", "370400440532O13000", InvalidAccountCode),
+        ("DE", "700202700532O13000", InvalidAccountCode),
+        ("FR", "20041010050500013-02606", InvalidStructure),
+        ("IT", "X0542811101000000123-56", InvalidStructure),
+        ("FI", "12345600000-85", InvalidStructure),
+        ("NO", "860111179A7", InvalidStructure),
+        ("IS", "0159", InvalidBBANChecksum),
+        ("HU", "1003", InvalidBBANChecksum),
+    ],
+)
+def test_validate_national_checksum_malformed_bban_raises_schwifty_exception(
+    country_code: str, value: str, expected: type[SchwiftyException]
+) -> None:
+    with pytest.raises(expected):
+        BBAN(country_code, value).validate_national_checksum()

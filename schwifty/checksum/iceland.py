@@ -37,6 +37,8 @@ class DefaultAlgorithm(checksum.Algorithm):
     @override
     def validate(self, components: list[str], expected: str) -> bool:
         [account_holder_id] = components
+        if len(account_holder_id) <= CHECK_DIGIT_INDEX:
+            return False
         if account_holder_id[0] not in "4567":
             return True
         return self.compute(components) == account_holder_id[CHECK_DIGIT_INDEX]

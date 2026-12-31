@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from schwifty import checksum
+from schwifty import exceptions
 from schwifty._compat import override
 
 
@@ -45,7 +46,10 @@ numerics = {
 
 
 def numerify(value: str) -> int:
-    return int("".join(numerics[c] for c in value))
+    try:
+        return int("".join(numerics[c] for c in value))
+    except (KeyError, ValueError) as err:
+        raise exceptions.InvalidStructure(f"Invalid characters in '{value}'") from err
 
 
 # France (FR)

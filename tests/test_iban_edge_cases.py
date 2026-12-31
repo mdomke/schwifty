@@ -180,3 +180,33 @@ def test_aspirational_countries_are_not_in_official_registry() -> None:
         (Path(schwifty.__file__).parent / "iban_registry" / "generated.json").read_text()
     )
     assert not any(registry.get_iban_spec(country).aspirational for country in official)
+
+
+@pytest.mark.parametrize(
+    ("country_code", "bban"),
+    [
+        ("DE", "3704-0440532013000"),
+        ("D-", "370400440532013000"),
+    ],
+)
+def test_from_bban_invalid_characters_raise_invalid_structure(country_code: str, bban: str) -> None:
+    with pytest.raises(exceptions.InvalidStructure):
+        IBAN.from_bban(country_code, bban)
+    with pytest.raises(exceptions.InvalidStructure):
+        IBAN.from_bban(country_code, bban, allow_invalid=True)
+
+
+@pytest.mark.parametrize(
+    "args",
+    [
+        ("DE", "37040044", "0532-13000"),
+        ("NO", "1204", "12.345"),
+        ("FR", "20041", "0500013-026", "01005"),
+        ("IT", "05428", "000000123-56", "11101"),
+        ("FI", "123", "456000007-"),
+        ("BE", "539", "007547-"),
+    ],
+)
+def test_generate_invalid_characters_raise_invalid_structure(args: tuple[str, ...]) -> None:
+    with pytest.raises(exceptions.InvalidStructure):
+        IBAN.generate(*args)
