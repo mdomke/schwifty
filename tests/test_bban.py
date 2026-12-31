@@ -99,6 +99,20 @@ def test_validate_national_checksum_without_declared_check_digits_is_silent() ->
     assert BBAN("GB", "WEST12345698765432").validate_national_checksum() is True
 
 
+def test_validate_national_checksum_reports_an_unknown_german_bank_code() -> None:
+    # The German check digit is embedded in the account code and its method depends on the
+    # bank, so a bank code that is not in the registry leaves it unverified. That pass used
+    # to be silent, unlike a missing algorithm for a declared check-digit field.
+    iban = IBAN.from_bban("DE", "999999990000000001")
+    assert iban.bank is None
+    with pytest.warns(NationalChecksumNotVerified, match="DE"):
+        assert iban.bban.validate_national_checksum() is True
+    with pytest.warns(NationalChecksumNotVerified, match="DE"):
+        assert iban.validate(validate_bban=True) is True
+    with pytest.warns(NationalChecksumNotVerified, match="DE"):
+        IBAN(str(iban), validate_bban=True)
+
+
 @pytest.mark.filterwarnings("error")
 def test_random_does_not_report_an_unverifiable_national_checksum() -> None:
     # Generating a random BBAN is not a validation request: it neither reports a checksum it
