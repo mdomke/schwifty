@@ -3,6 +3,7 @@ from __future__ import annotations
 import string
 
 from schwifty import checksum
+from schwifty import exceptions
 from schwifty._compat import override
 
 
@@ -43,7 +44,10 @@ _ODDS: tuple[int, ...] = (
 
 
 def get_index(char: str) -> int:
-    return _CHAR_MAP[char]
+    try:
+        return _CHAR_MAP[char]
+    except KeyError as err:
+        raise exceptions.InvalidStructure(f"Invalid character '{char}'") from err
 
 
 @checksum.register("IT", "SM")

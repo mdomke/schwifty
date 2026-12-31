@@ -8,6 +8,7 @@ from importlib import import_module
 from pathlib import Path
 from typing import ClassVar
 
+from schwifty import exceptions
 from schwifty._compat import override
 from schwifty.domain import Component
 
@@ -17,7 +18,10 @@ _NUMERIFY_MAP: dict[str, str] = {c: str(i) for i, c in enumerate(_alphabet)}
 
 
 def numerify(value: str) -> int:
-    return int("".join(_NUMERIFY_MAP[c] for c in value))
+    try:
+        return int("".join(_NUMERIFY_MAP[c] for c in value))
+    except (KeyError, ValueError) as err:
+        raise exceptions.InvalidStructure(f"Invalid characters in '{value}'") from err
 
 
 def iso7064(
@@ -34,11 +38,17 @@ def weighted(
     mod: int,
     weights: Iterable[int],
 ) -> int:
-    return sum(n * int(c) for n, c in zip(weights, value, strict=False)) % mod
+    try:
+        return sum(n * int(c) for n, c in zip(weights, value, strict=False)) % mod
+    except ValueError as err:
+        raise exceptions.InvalidStructure("Non-digit character in checksum input") from err
 
 
 def luhn(value: str) -> str:
-    numerical = "".join(_NUMERIFY_MAP[n] for n in value)
+    try:
+        numerical = "".join(_NUMERIFY_MAP[n] for n in value)
+    except KeyError as err:
+        raise exceptions.InvalidStructure(f"Invalid characters in '{value}'") from err
     processed = "".join(str((2 - i % 2) * int(n)) for i, n in enumerate(reversed(numerical)))
     return str((10 - sum(int(n) for n in processed)) % 10)
 

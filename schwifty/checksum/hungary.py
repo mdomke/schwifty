@@ -42,6 +42,8 @@ class DefaultAlgorithm(checksum.Algorithm):
     @override
     def validate(self, components: list[str], expected: str) -> bool:
         [bank_code, branch_code, account_code] = components
+        if not account_code:
+            return False
         return (
             check_digit(bank_code + branch_code) == account_code[0]
             and self.compute(components) == expected

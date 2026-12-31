@@ -55,6 +55,8 @@ def validate_account_code(account_code: str) -> str:
         raise InvalidAccountCode(
             f"Account code must be {ACCOUNT_CODE_LENGTH} digits long, got {len(account_code)}"
         )
+    if not (account_code.isascii() and account_code.isdigit()):
+        raise InvalidAccountCode("Account code must only contain digits")
     return account_code
 
 
@@ -1019,8 +1021,6 @@ def validate_min_account_code(account_code: str, method: str) -> str:
     are invalid.
     """
     validate_account_code(account_code)
-    if not (account_code.isascii() and account_code.isdigit()):
-        raise InvalidAccountCode("Account code must only contain digits")
     if int(account_code) < MIN_SIX_DIGIT_ACCOUNT_CODE:
         raise InvalidBBANChecksum(f"Method {method} requires an account code of at least 6 digits")
     return account_code
@@ -1454,10 +1454,7 @@ class Algorithm95(Algorithm06):
 
     @override
     def validate(self, components: list[str], expected: str) -> bool:
-        [account_code] = components
-        if not account_code:
-            return False
-        number = int(account_code)
+        number = int(validate_account_code(components[0]))
         if (
             1 <= number <= 1_999_999
             or 9_000_000 <= number <= 25_999_999

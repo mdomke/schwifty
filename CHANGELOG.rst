@@ -34,6 +34,10 @@ Added
 
 Fixed
 ~~~~~
+* ``IBAN.from_bban()``, ``IBAN.generate()``, ``BBAN.from_components()`` and
+  ``BBAN.validate_national_checksum()`` now raise a ``SchwiftyException`` for separators, invalid
+  characters and truncated BBANs. They used to raise a plain ``KeyError``, ``ValueError`` or
+  ``IndexError``.
 * ``registry.get_banks_by_bic()`` and ``registry.get_sepa_schemes()`` now accept BICs with
   whitespace, such as the output of ``BIC.formatted``. Both lookups used to miss these BICs.
 * ``IBAN``, ``BIC`` and ``BBAN`` no longer convert non-string values with ``str()`` in ``==`` and
