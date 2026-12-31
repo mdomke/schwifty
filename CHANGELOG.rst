@@ -34,6 +34,10 @@ Added
 
 Fixed
 ~~~~~
+* Validating the national check digits of a German IBAN whose bank code is not in the registry
+  now emits a ``NationalChecksumNotVerified`` warning instead of passing silently. The German
+  check digit is embedded in the account code and its method depends on the bank, so an unknown
+  bank code leaves it unverified, like a missing algorithm for a declared check-digit field.
 * ``registry.get_banks_by_bic()`` and ``registry.get_sepa_schemes()`` now accept BICs with
   whitespace, such as the output of ``BIC.formatted``. Both lookups used to miss these BICs.
 * ``IBAN``, ``BIC`` and ``BBAN`` no longer convert non-string values with ``str()`` in ``==`` and
