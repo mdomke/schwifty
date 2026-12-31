@@ -318,17 +318,35 @@ class BBAN(common.Base):
             Where the country's BBAN specification declares national check digits but no
             algorithm is registered to verify them, the digits are accepted unchecked and a
             :class:`.NationalChecksumNotVerified` warning is emitted, since a missing
-            algorithm must not reject an otherwise valid BBAN. Turn the warning into an error
-            with ``warnings.simplefilter("error", NationalChecksumNotVerified)`` to fail
-            instead of passing.
+            algorithm must not reject an otherwise valid BBAN. The same applies where the
+            checksum method depends on the bank (such as the German methods) and the bank
+            code is not in the registry, so no method can be selected for it. Turn the
+            warning into an error with
+            ``warnings.simplefilter("error", NationalChecksumNotVerified)`` to fail instead
+            of passing.
         """
         algo = _get_national_checksum_algorithm(self.country_code, self.bank)
         if algo is None:
             position = self.spec.positions.get(Component.NATIONAL_CHECKSUM_DIGITS) or Range(0, 0)
-            if not position.is_empty:
+            # A country whose checksum methods are registered per bank (Germany) declares
+            # no national check-digit field, because the check digit is embedded in the
+            # account code. An unknown bank code still leaves the check digit unverified,
+            # so it is reported like a missing algorithm instead of passing silently.
+            has_registered_algorithms = any(
+                key.startswith(f"{self.country_code}:") for key in algorithms
+            )
+            if not position.is_empty or has_registered_algorithms:
+                if has_registered_algorithms:
+                    reason = (
+                        f"No checksum method is known for the bank code of this "
+                        f"{self.country_code} BBAN"
+                    )
+                else:
+                    reason = (
+                        f"No national checksum algorithm is registered for {self.country_code}"
+                    )
                 warnings.warn(
-                    f"No national checksum algorithm is registered for {self.country_code}: "
-                    "the national check digits were not verified",
+                    f"{reason}: the national check digits were not verified",
                     exceptions.NationalChecksumNotVerified,
                     stacklevel=2,
                 )
