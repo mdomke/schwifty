@@ -64,6 +64,11 @@ def _get_national_checksum_algorithm(country_code: str, bank: Bank | None) -> Al
     return algorithms.get(f"{country_code}:{algo_name}")
 
 
+def _has_registered_algorithm(country_code: str) -> bool:
+    """bool: Whether any national checksum algorithm is registered for a country."""
+    return any(key.startswith(f"{country_code}:") for key in algorithms)
+
+
 def compute_national_checksum(country_code: str, components: dict[Component, str]) -> str:
     algo = algorithms.get(f"{country_code}:default")
     if algo is None:
@@ -318,9 +323,12 @@ class BBAN(common.Base):
             Where the country's BBAN specification declares national check digits but no
             algorithm is registered to verify them, the digits are accepted unchecked and a
             :class:`.NationalChecksumNotVerified` warning is emitted, since a missing
-            algorithm must not reject an otherwise valid BBAN. Turn the warning into an error
-            with ``warnings.simplefilter("error", NationalChecksumNotVerified)`` to fail
-            instead of passing.
+            algorithm must not reject an otherwise valid BBAN. The same warning is emitted where
+            the country selects its algorithm per bank, as Germany does, and neither the bank
+            nor a method for it could be resolved, so no algorithm could be picked. Turn the
+            warning into an error with
+            ``warnings.simplefilter("error", NationalChecksumNotVerified)`` to fail instead of
+            passing.
         """
         algo = _get_national_checksum_algorithm(self.country_code, self.bank)
         if algo is None:
@@ -329,6 +337,15 @@ class BBAN(common.Base):
                 warnings.warn(
                     f"No national checksum algorithm is registered for {self.country_code}: "
                     "the national check digits were not verified",
+                    exceptions.NationalChecksumNotVerified,
+                    stacklevel=2,
+                )
+            elif _has_registered_algorithm(self.country_code):
+                # The country's algorithms are selected per bank (as in Germany) and neither the
+                # bank nor its checksum method could be resolved, so there was nothing to pick.
+                warnings.warn(
+                    f"No national checksum algorithm is registered for {self.country_code} "
+                    f"bank {self.bank_code}: the national check digits were not verified",
                     exceptions.NationalChecksumNotVerified,
                     stacklevel=2,
                 )

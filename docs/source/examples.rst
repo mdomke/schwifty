@@ -215,6 +215,15 @@ use case, turn the warning into an error:
    ...
    NationalChecksumNotVerified: No national checksum algorithm is registered for SE ...
 
+The same warning is reported where the country selects its checksum method per bank and no method
+could be selected, as for a German IBAN whose bank code is not in the registry:
+
+.. code-block:: pycon
+
+   >>> IBAN('DE23 8778 9328 9217 4218 09', validate_bban=True)
+   ...
+   NationalChecksumNotVerified: No national checksum algorithm is registered for DE bank 87789328 ...
+
 For BICs it is checked if the country-code and the length is valid and if the structure matches the
 ISO 9362 specification.
 
