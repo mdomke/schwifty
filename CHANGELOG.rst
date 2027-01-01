@@ -34,6 +34,11 @@ Added
 
 Fixed
 ~~~~~
+* ``IBAN.validate(validate_bban=True)`` and ``BBAN.validate_national_checksum()`` now report a
+  ``NationalChecksumNotVerified`` warning where the country selects its checksum method per bank
+  and no method could be selected, as for a German IBAN whose bank code is not in the registry or
+  whose entry names no method. The check digits of such an account code were never verified, and
+  the pass used to be silent even though the caller asked for BBAN validation (#409).
 * ``registry.get_banks_by_bic()`` and ``registry.get_sepa_schemes()`` now accept BICs with
   whitespace, such as the output of ``BIC.formatted``. Both lookups used to miss these BICs.
 * ``IBAN``, ``BIC`` and ``BBAN`` no longer convert non-string values with ``str()`` in ``==`` and

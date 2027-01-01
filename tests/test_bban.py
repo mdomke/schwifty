@@ -434,3 +434,31 @@ def test_sepa_schemes() -> None:
         SEPAScheme.B2B_DIRECT_DEBIT,
     }
     assert BBAN("DE", "123456780000000001").sepa_schemes == frozenset()
+
+
+def test_validate_national_checksum_reports_a_bank_without_a_method() -> None:
+    # Germany selects the checksum method per bank. With an unknown bank code there is no method
+    # to select, so the account code's check digit is never verified (#409). The caller asked for
+    # BBAN validation explicitly, so the unchecked pass must not be silent.
+    iban = IBAN.from_bban("DE", "999999990000000001")
+    assert iban.bank is None
+    with pytest.warns(NationalChecksumNotVerified, match="99999999"):
+        assert iban.bban.validate_national_checksum() is True
+    with pytest.warns(NationalChecksumNotVerified, match="99999999"):
+        assert iban.validate(validate_bban=True) is True
+
+
+def test_validate_national_checksum_reports_a_bank_whose_method_is_unresolved() -> None:
+    # 60651070 is a merged bank code whose registry entry names no concrete method, so there is
+    # nothing to verify the check digit with either (#409).
+    iban = IBAN.from_bban("DE", "606510700000000001")
+    assert iban.bank is not None
+    with pytest.warns(NationalChecksumNotVerified, match="60651070"):
+        assert iban.validate(validate_bban=True) is True
+
+
+def test_validate_national_checksum_stays_silent_without_check_digits() -> None:
+    # Great Britain has no national check-digit field and no registered algorithm, so there is
+    # nothing to report: the warning is for check digits that exist but were not looked at.
+    iban = IBAN.from_bban("GB", "NWBK60161331926819")
+    assert iban.validate(validate_bban=True) is True
