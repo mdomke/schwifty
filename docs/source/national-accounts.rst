@@ -84,9 +84,9 @@ The national check digits of the following countries are validated:
      - Weighted MOD 11 over the account number prefix and the account number
    * - Estonia
      - Weights 7-3-1 over the branch and account code
-   * - Finland
+   * - Finland, including the Åland Islands (``AX``)
      - Luhn algorithm over the bank and account code
-   * - France, Monaco
+   * - France, including its overseas territories (e.g. ``GP``, ``RE`` or ``NC``), Monaco
      - RIB key (*clé RIB*)
    * - Germany
      - The check digit method of each bank, as published by the Deutsche Bundesbank

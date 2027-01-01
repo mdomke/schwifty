@@ -1251,5 +1251,21 @@
         16
       ]
     }
+  },
+  "YT": {
+    "positions": {
+      "account_code": [
+        10,
+        21
+      ],
+      "branch_code": [
+        5,
+        10
+      ],
+      "national_checksum_digits": [
+        21,
+        23
+      ]
+    }
   }
 }

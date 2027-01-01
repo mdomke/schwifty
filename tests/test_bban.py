@@ -77,6 +77,40 @@ def test_random_hungarian_bban_has_valid_national_checksum() -> None:
         assert BBAN.random("HU", random=random).validate_national_checksum() is True
 
 
+# The SWIFT IBAN registry lists these territories with the account number format of France.
+FRENCH_TERRITORIES = ["BL", "GF", "GP", "MF", "MQ", "NC", "PF", "PM", "RE", "TF", "WF", "YT"]
+
+
+@pytest.mark.parametrize("country_code", FRENCH_TERRITORIES)
+def test_french_territories_use_the_french_account_numbers(country_code: str) -> None:
+    bban = IBAN.generate(
+        country_code, bank_code="20041", branch_code="01005", account_code="0500013M026"
+    ).bban
+    assert bban == "20041010050500013M02606"
+    assert bban.bank_code == "20041"
+    assert bban.branch_code == "01005"
+    assert bban.account_code == "0500013M026"
+    assert bban.national_checksum_digits == "06"
+    assert bban.validate_national_checksum() is True
+    with pytest.raises(InvalidBBANChecksum):
+        IBAN.from_bban(country_code, "20041010050500013M02607", validate_bban=True)
+
+
+def test_aland_islands_use_the_finnish_account_numbers() -> None:
+    iban = IBAN.generate("AX", bank_code="123", account_code="4560000078")
+    assert iban.bban == "12345600000785"
+    assert iban.validate(validate_bban=True) is True
+    with pytest.raises(InvalidBBANChecksum):
+        IBAN.from_bban("AX", "12345600000786", validate_bban=True)
+
+
+@pytest.mark.parametrize("country_code", ["AX", *FRENCH_TERRITORIES])
+def test_random_bban_of_territories_has_valid_national_checksum(country_code: str) -> None:
+    random = Random(42)  # noqa: S311
+    for _ in range(50):
+        assert BBAN.random(country_code, random=random).validate_national_checksum() is True
+
+
 @pytest.mark.parametrize("country_code", ["AL", "SE"])
 def test_validate_national_checksum_reports_a_missing_algorithm(country_code: str) -> None:
     # Both countries declare a national check-digit field (AL: 7-8, SE: 19-20) but have no
