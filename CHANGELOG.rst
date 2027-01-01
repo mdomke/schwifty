@@ -72,6 +72,12 @@ Fixed
 * The national check digits of Hungarian account numbers are validated. They were accepted without
   being looked at before, and ``IBAN.generate()`` left the last one at ``0`` instead of computing
   it. The 8th digit checks the bank and branch code, the 24th the account number.
+* The RIB keys of the French overseas territories (``BL``, ``GF``, ``GP``, ``MF``, ``MQ``, ``NC``,
+  ``PF``, ``PM``, ``RE``, ``TF``, ``WF`` and ``YT``) and the check digit of the Åland Islands
+  (``AX``) are validated like the ones of France and Finland, whose account numbers they use. They
+  were accepted without being looked at before, and ``IBAN.generate()`` filled them with zeros.
+* ``IBAN.branch_code`` is no longer empty for Mayotte (``YT``), and ``IBAN.account_code`` no longer
+  contains the branch code and the RIB key.
 * The German checksum methods 58 and 68 reject account codes with fewer than 6 digits, which the
   Bundesbank specification doesn't allow for these methods. Their check digits were checked like
   those of longer account codes before, so for example ``0000001430`` passed method 58.

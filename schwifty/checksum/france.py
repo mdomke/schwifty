@@ -48,9 +48,23 @@ def numerify(value: str) -> int:
     return int("".join(numerics[c] for c in value))
 
 
-# France (FR)
+# France (FR), including its overseas territories, which use the French account numbers:
+#   Saint Barthélemy (BL)
+#   French Guiana (GF)
+#   Guadeloupe (GP)
+#   Saint Martin (MF)
+#   Martinique (MQ)
+#   New Caledonia (NC)
+#   French Polynesia (PF)
+#   Saint Pierre and Miquelon (PM)
+#   Réunion (RE)
+#   French Southern Territories (TF)
+#   Wallis and Futuna (WF)
+#   Mayotte (YT)
 # Monaco (MC)
-@checksum.register("FR", "MC")
+@checksum.register(
+    "BL", "FR", "GF", "GP", "MC", "MF", "MQ", "NC", "PF", "PM", "RE", "TF", "WF", "YT"
+)
 class DefaultAlgorithm(checksum.ISO7064_mod97_10):
     name = "default"
 

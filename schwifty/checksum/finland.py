@@ -7,7 +7,9 @@ from schwifty._compat import override
 from schwifty.domain import Component
 
 
-@checksum.register("FI")
+# Finland (FI)
+# Åland Islands (AX)
+@checksum.register("AX", "FI")
 class DefaultAlgorithm(checksum.Algorithm):
     name = "default"
     accepts: ClassVar[list[Component]] = [
